@@ -1,0 +1,758 @@
+{
+ "listing_date": "2026-12-01",
+ "no_update": false,
+ "total_new_unseen": 156,
+ "passed_prefilter": 41,
+ "candidates": [
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "title": "Helical Inflationary Magnetogenesis through the Dark Photon Portal",
+   "link": "https://arxiv.org/abs/2611.41484",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41484v1 Announce Type: new Abstract: We investigate inflationary helical magnetogenesis through a kinetic portal connecting visible and dark Abelian gauge fields. An inflaton-driven Chern-Simons interaction amplifies the dark gauge field, while kinetic mixing controls its interaction with charged matter. For a given canonical dark-field amplification in the constant-mixing approximation, the visible magnetic power scales quadratically with the effective mixing, whereas Schwinger-induced dissipation scales cubically within the steady-state conductivity approximation. This distinct parametric dependence allows Schwinger dissipation to be suppressed more efficiently than visible magnetic power, without introducing a parametrically small gauge kinetic eigenvalue. We derive analytical consistency conditions and illustrate the framework through coupled gauge-field evolution in a Starobinsky inflationary background. Adopting unity as the nominal threshold for significant background backreaction and cumulative dissipation, we identify representative parameter choices yielding indicative present-day magnetic amplitudes of order $10^{-16}\\,{\\rm G}$ with sub-parsec wavelengths for instantaneous reheating. Current-free estimates approach $10^{-15}\\,{\\rm G}$ near the onset of background backreaction, but exceed the adopted threshold for significant Schwinger dissipation. For an intervening matter-dominated reheating phase, the estimates scale as $T_{\\rm reh}^{1/3}$. The surviving magnetic amplitudes depend on current-induced damping, magnetic survival through reheating and subsequent helical magnetohydrodynamic evolution. The framework also provides potential connections to dark radiation, baryogenesis and chiral gravitational waves.",
+   "authors": "Debottam Nandi (VIT Chennai)",
+   "id": "2611.41484",
+   "version": "2611.41484",
+   "kscore": 10,
+   "ktags": [
+    "宇宙学",
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Phantom crossing and cosmological constraints in a Hu-Sawicki-inspired f(Q) model",
+   "link": "https://arxiv.org/abs/2611.41832",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41832v1 Announce Type: new Abstract: We propose an extension of nonlinear symmetric teleparallel gravity inspired by the Hu-Sawicki model, $f(Q)=Q+2\\Lambda+\\alpha\\mu^2(x-1)/(1+x)^2$, with $x=Q/\\mu^2$ where a single dimensionless parameter $\\alpha$ controls the departure from $\\Lambda$CDM. The effective dark-energy equation of state crosses the phantom divide at $x_\\pm=3\\pm2\\sqrt2$ whatever the value of $\\alpha$, as happens for any deformation linear in $\\alpha$, while the redshift of the crossing is fixed by the scale $\\eta=\\mu/H_0$. For $\\alpha$ > 0 the crossing is from phantom to quintessence-like behaviour, in the same direction as the DESI fits. Asking for a regular background for every $Q$ ($f_Q>0$ and an invertible Friedmann constraint) limits the deformation to $-1/3<\\alpha<0.962$. We test the background expansion against cosmic chronometers, DESI DR2 baryon acoustic oscillations, Planck distance priors and supernovae (Pantheon+, DES-Y5 with the Dovekie recalibration, and Union3), and include $f\\sigma_8$ data only as an exploratory extension. Among the one-parameter extensions considered ($w$CDM, power-law and exponential $f(Q)$) the model gives the largest improvement, between a sixth and a quarter of that of the two-parameter $w_0w_a$ description. The analysis does not address the strong coupling of $f(Q)$ perturbations, and lunar laser ranging requires a screening mechanism not yet known for $f(Q)$.",
+   "authors": "Giovanni Tuccio, Giovanni Montani, Alessandro Melchiorri",
+   "id": "2611.41832",
+   "version": "2611.41832",
+   "kscore": 9,
+   "ktags": [
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "On the Gravitational Casimir Effect at Finite Temperature for Gravitational Waves",
+   "link": "https://arxiv.org/abs/2611.38180",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38180v1 Announce Type: new Abstract: The article deals with the gravitational Casimir effect in a weak plane-wave background. The calculation combines the gravitational energy-momentum tensor of the teleparallel equivalent of general relativity with a Green-function prescription based on Thermo Field Dynamics. At zero temperature, the stress tensor is evaluated for three spatial compactifications: one along the propagation axis and one along each transverse axis. To linear order in the wave amplitudes, the difference between the transverse mean pressures at the same coordinate period selects the + polarization. The longitudinal mean pressure is insensitive to the wave at this order, and the x polarization enters the off-diagonal stresses rather than the mean pressure. The finite-temperature calculation is restricted to longitudinal compactification. In this case, neither polarization enters the energy density at linear order, and the sum of the thermal, vacuum Casimir, and mixed terms crosses from negative to positive at $Td \\simeq 0.32893$, where $T$ is the temperature and $2d$ is the spatial period in natural units.",
+   "authors": "S. C. Ulhoa, A. F. Santos, R. G. G. de Amorim, G. H. S. Vasconcelos",
+   "id": "2611.38180",
+   "version": "2611.38180",
+   "kscore": 8,
+   "ktags": [
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Holographic dark energy in the generalized mass-to-horizon cosmology",
+   "link": "https://arxiv.org/abs/2611.38681",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38681v1 Announce Type: new Abstract: We investigate a holographic dark energy (HDE) model based on generalized mass-to-horizon entropy (GMHE), incorporating the entropy corrections simultaneously into the Friedmann equation and the dark-energy density. Two infrared (IR) cutoffs are examined: the Hubble radius and the Granda--Oliveros (GO) scale. For the Hubble-radius cutoff, non-interacting HDE behaves as pressureless matter and cannot drive acceleration, whereas a dark-sector interaction allows accelerated expansion. For the GO cutoff, the analysis covers dark-energy-dominated, non-interacting, and interacting regimes. We derive analytical solutions in the dark-energy-dominated limit and examine the evolution of the dark-energy density parameter, equation of state, and deceleration parameter in the two-component scenarios. For suitable parameter choices, the GO model reproduces a transition from decelerated to accelerated expansion at $z\\approx 0.6$. The squared-sound-speed analysis shows that the stability results are sensitive to the GO cutoff parameters and interaction strength; divergences occur for some parameter choices. The statefinder diagnostic further reveals that departures from $\\Lambda$CDM depend on the entropy modification, the GO cutoff parameters, and the dark-sector interaction. Some trajectories approach the $\\Lambda$CDM reference point at the present epoch while retaining distinct behavior at earlier times. These results show that the GO cutoff produces a wider range of background evolution in the GMHE framework, motivating further tests of its observational viability.",
+   "authors": "H. Aghanoor Ashtiani, A. Sheykhi, Amir A. Khodahami",
+   "id": "2611.38681",
+   "version": "2611.38681",
+   "kscore": 8,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Entanglement from quantum massless spin-2 perturbations during inflation",
+   "link": "https://arxiv.org/abs/2611.38825",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38825v1 Announce Type: new Abstract: We investigate the generation of quantum entanglement between scalar field modes induced by quantized massless tensor perturbations during inflation. Unlike semiclassical approaches, in which metric perturbations act as classical external sources, we quantize both the tensor perturbations and the scalar field, while treating the de Sitter background classically. We describe the tensor perturbation within linearized gravity theory and show, through a scalar-vector-tensor decomposition, that only the two transverse-traceless graviton polarizations represent physical propagating degrees of freedom. We then consider the process $h\\rightarrow\\phi\\phi$, where the scalar particle production represents the source of quantum correlations in momentum space, and derive the corresponding first-order transition amplitude. This process may provide a second-order quantum correction to the gravitational particle production mechanism. We compute the number density of produced particles by selecting only super-Hubble scales, regularizing the production and improving the predictability of the model for the classical particle background. We then study the particle number spectrum in terms of both initial and final particle states. Differently, the entanglement analysis considers scalar modes lying on opposite sides of the Hubble horizon. We compute the reduced density matrices of the resulting tripartite system and distinguish the entanglement of one scalar sector with the remaining degrees of freedom from the scalar--scalar entanglement associated with the particle production process. We quantify the former through the von Neumann entropy density, and the latter considering the negativity. Our results provide a perturbative framework for studying momentum space quantum correlations generated by quantized gravitational perturbations during inflation.",
+   "authors": "Mattia Dubbini, Orlando Luongo, Stefano Mancini, Tommaso Mengoni",
+   "id": "2611.38825",
+   "version": "2611.38825",
+   "kscore": 8,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Thermal bubble nucleation with Gentile statistics",
+   "link": "https://arxiv.org/abs/2611.40783",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40783v1 Announce Type: new Abstract: We investigate thermal bubble nucleation when a canonical scalar order parameter is coupled to an equilibrium particle bath obeying Gentile statistics. We derive an exact representation of the thermal free energy in terms of ordinary bosonic thermal integrals and show that the cubic mass contribution cancels for every finite occupation bound at high temperatures. Although this removes a conventional mechanism for generating metastability, it does not exclude first-order transitions. We consider a quartic scalar model with no prescribed barrier and construct its occupation-dependent phase diagram. When the vacuum contribution of the bath is omitted, the residual quartic logarithm can generate metastability and an exponentially small discontinuity in the order parameter. Including the conventional fermionic vacuum contribution restores a continuous transition near the symmetric spinodal in the fermionic limit. Formal nucleation and false vacuum conversion thresholds are reached before the spinodal, although the quasistatic approximation breaks down in the fermionic limit, while infrared scalar corrections indicate a loss of perturbative control for the first three occupation bounds. We also investigate a sextic model with an independently generated barrier, deriving analytical expressions for coexistence conditions and thermal properties. Increasing the occupation bound decreases the critical and nucleation temperatures while increasing the latent heat, interface tension and fractional supercooling. The resulting transitions remain weak and rapid. Finally, we discuss the contribution of a surviving relativistic Gentile population to the effective number of neutrino species.",
+   "authors": "Orlando Luongo, Hernando Quevedo",
+   "id": "2611.40783",
+   "version": "2611.40783",
+   "kscore": 8,
+   "ktags": [
+    "引力热力学",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "Non-Linear Schr\\\"odinger and Korteweg-de Vries from 4d Chern-Simons Theory",
+   "link": "https://arxiv.org/abs/2611.39230",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39230v1 Announce Type: new Abstract: We realise the non-linear Schr\\\"odinger and Korteweg-de Vries equations as reductions of four-dimensional Chern-Simons theory with gauge group $\\mathrm{SL}_2(\\mathbb{C})$, spectral curve $\\mathbb{CP}^1$ and meromorphic one-form $\\mathrm{d}z$. The construction uses singular boundary conditions at the double pole at infinity, together with compensating source terms that give a well-defined variational problem. We derive the Lax connections and two-dimensional actions of both models and identify compatible real structures. We then introduce a broader family of singular boundary conditions determined by a rank-one nilpotent endomorphism of $T^*\\Sigma$. Under suitable reality and non-degeneracy assumptions, we show that these variational problems are locally equivalent to the NLS or KdV constructions.",
+   "authors": "Roland Bittleston",
+   "id": "2611.39230",
+   "version": "2611.39230",
+   "kscore": 8,
+   "ktags": [
+    "宇称破缺/双折射",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Geometric selection of a single Weyl sector from symplectic orientation and a local causal record",
+   "link": "https://arxiv.org/abs/2611.41109",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41109v1 Announce Type: new Abstract: Why elementary fermionic degrees of freedom appear in inequivalent Lorentz-chiral representations is not answered by representation theory alone. We investigate a conditional geometric mechanism that selects one Weyl carrier without assigning electroweak gauge charges. Smooth unitary accessibility and regular characteristic reduction provide a four-dimensional symplectic quotient, whose orientation is stable under specified unitary and antiunitary observer transitions. An independently postulated local signed surface record is assumed to have a tensorial flux density and a leading, derivative-free, phase-invariant spinor bilinear in a restricted pre-Hodge Clifford-degree-three operator class. This bilinear has the established tensor structure of the variational Dirac spin current; the proposed identification with an operational record and its sign restriction remain physical hypotheses. Its Hodge dual is an axial flux. Under a nonzero leading coefficient and Lorentz-invariant complex-linear closure of elementary amplitudes, future-flux non-negativity selects exactly one Weyl subbundle. We also prove a convex-amplitude sufficient condition and give counterexamples showing why positivity alone does not select chirality. Parity-related realizations leave the absolute handedness label undetermined. We distinguish flux positivity from irreversible production, and describe independent implementation tests and failure criteria. This is the first structural step of a proposed research programme, not a derivation of Standard Model parity violation, gauge representations, or an experimentally verified record law.",
+   "authors": "Alexey Sergeevich Osipov, Alexander Mettalinovich Tishin",
+   "id": "2611.41109",
+   "version": "2611.41109",
+   "kscore": 8,
+   "ktags": [
+    "宇称破缺/双折射",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "title": "Evolution of Cosmological Magnetic Fields from Ultralight Dark Matter",
+   "link": "https://arxiv.org/abs/2611.41800",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41800v1 Announce Type: new Abstract: We investigate the possible evolution paths of cosmological magnetic fields generated from ultralight dark matter after recombination. We consider a model in which the Chern-Simons coupling between the electromagnetic field tensor and an oscillating light pseudoscalar induces a tachyonic instability in the electromagnetic field, generating a magnetic field with a narrow peak at the critical resonant scale. By taking account of magnetohydrodynamic effects, we find that this peak is preserved through reionization until present cosmic time for a large region of parameter space, while turbulent decay beginning at generation constitutes a second large region. We also identify parameter values for which turbulent decay is delayed until reionization or the field remains in the overdamped regime from the time of its generation. From their imprints on large-scale structure and other cosmological observables, these evolution paths can be used to distinguish post-recombination from pre-recombination models of magnetogenesis.",
+   "authors": "Abdias Aires",
+   "id": "2611.41800",
+   "version": "2611.41800",
+   "kscore": 8,
+   "ktags": [
+    "宇称破缺/双折射",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Charged Soliton/Black Hole Phase Transitions in Higher-Order Lovelock Gravities",
+   "link": "https://arxiv.org/abs/2611.39300",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39300v1 Announce Type: new Abstract: We investigate the thermodynamics and phase structure of charged black holes in arbitrary-dimensional Lovelock--Maxwell theory. Using the covariant phase space formalism, we derive the conserved charges associated with spacetime symmetries and compute the thermodynamic quantities of static, spherically symmetric black hole solutions, including the temperature, Wald entropy, and the thermodynamic potentials conjugate to the Lovelock coupling constants and electric charge. We verify the first law of black hole thermodynamics and obtain the corresponding Smarr relation. We then study the phase transition between planar charged AdS black holes and AdS soliton solutions. The soliton geometry is constructed through a double analytic continuation of the planar black hole metric, accompanied by an analytic continuation of the electromagnetic charge. Working in the grand-canonical ensemble, we evaluate the Euclidean free energies of the competing configurations and analyze their dependence on the temperature, electric potential, and magnetic flux. Our results demonstrate the existence of black hole--soliton phase transitions and identify the regions of parameter space in which each phase is thermodynamically preferred.",
+   "authors": "Seyed Naseh Sajadi, Robert B. Mann, Petarpa Boonserm",
+   "id": "2611.39300",
+   "version": "2611.39300",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Entanglement Across A Conformal Interface Is Bounded Below By Energy Transmission",
+   "link": "https://arxiv.org/abs/2611.39186",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39186v1 Announce Type: new Abstract: We prove the inequality $c_{LR}\\leq c_{\\mathrm{eff}}$ for generic conformal interfaces in any compact unitary conformal field theory in two dimensions. It relates the energy transmission coefficient $c_{LR}$ and the effective central charge $c_{\\mathrm{eff}}$, which measures the entanglement across an interface. With a known upper bound for $c_{\\mathrm{eff}}$, it gives $c_{LR}\\leq c_{\\mathrm{eff}}\\leq\\min(c_L,c_R)$, where $c_L$ and $c_R$ are the central charges on either side. The key step is relating $c_{LR}$ to the mixed second derivative of the entanglement entropy with respect to the endpoints of intervals symmetric about the interface, and applying strong subadditivity.",
+   "authors": "Elisa Gramaglia, Andreas Karch, Hirosi Ooguri, Mianqi Wang",
+   "id": "2611.39186",
+   "version": "2611.39186",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Constraining large $N$ CFTs from holographic entanglement",
+   "link": "https://arxiv.org/abs/2611.41674",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41674v1 Announce Type: new Abstract: We prove that for general $d$-dimensional conformal field theories, the validity of a family of holographic entropy inequalities at large $N$ for any thermal state implies that the theory's vacuum free energy dominates for every $\\beta > \\pi \\frac{\\text{Vol}(\\mathbb{S}^{d-1})}{\\text{Vol}(\\mathbb{S}^{d-2})} > \\beta_{\\text{HP}}$, where $\\beta_{\\text{HP}}$ is the Hawking-Page phase transition threshold. Our argument makes no assumption on the theory's spectrum, so we interpret it as a purely entropic understanding of spectrum sparsity in holographic theories. As an application of this result, we show that it predicts a phase transition in the mutual information for two disjoint ball regions in any dimension. Specializing to $d = 3$, we also prove that validity of the same family of inequalities at large $N$ for the vacuum implies an upper bound on the ratio $C_T/F_0$ between the stress-tensor two-point function coefficient and the sphere free energy $\\frac{C_T}{F_0} \\leq \\frac{3}{\\pi^3} \\approx 0.09675$. We use both constraints to give support and refine the conjecture that holographic entropy inequalities are a property of large $N$ field theories, by checking them against weakly coupled $3d$ ABJM theory and $4d$ $N = 4$ SYM.",
+   "authors": "Guglielmo Grimaldi",
+   "id": "2611.41674",
+   "version": "2611.41674",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "A veiled BKL singularity and its holographic probes",
+   "link": "https://arxiv.org/abs/2611.41791",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41791v1 Announce Type: new Abstract: We analyse an M-theory realisation of BKL chaos in the interior of a black hole dual to nonzero-temperature ABJM theory. We show that BKL bounces in the interior lead to complex extremal surfaces which we call holographic veils. Holographic veils effectively hide the physical, real black hole interior from boundary two-point correlation functions, which instead are governed by a complex Reissner-Nordstr\\\"om-like singularity. We demonstrate, however, that the real black hole interior can be probed by analytically continued entanglement entropy and by a model for the one-point function of heavy operators. In this way we are able to read off the locations of veils, bounces and interior Kasner exponents.",
+   "authors": "Sean A. Hartnoll, Alexander Zhiboedov",
+   "id": "2611.41791",
+   "version": "2611.41791",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Coleman-Weinberg potential, unimodular scalar-tensor gravity and cosmic inflation in Einstein frame",
+   "link": "https://arxiv.org/abs/2611.38262",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38262v1 Announce Type: new Abstract: We study Coleman--Weinberg inflation in unimodular gravity, retaining the integration constant associated with the unimodular constraint. The scalar field has a vacuum-shifted nonminimal curvature coupling in the original formulation which after transformation to the Einstein frame the gravitational sector becomes minimally coupled. We derive the Einstein-frame scalar kinetic factor and establish the constancy of the Lagrange multiplier using the scalar equation and the contracted Bianchi identity. We investigate both large- and small-field inflationary branches using the potential slow-roll approximation. Our work is optimized for $N=50$, $60$, and $70$, and the integration constant is varied with the scalar amplitude renormalized self-consistently at each point. We compare the resulting predictions with the weighted Planck, ACT-lite, BICEP/Keck, lensing, and BAO posterior samples used in this analysis and try to find out how the variation of unimodular integration constant can modify inflationary parameters.",
+   "authors": "Amirhossein Firouzi, Hossein Ghaffarnejad",
+   "id": "2611.38262",
+   "version": "2611.38262",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Emergent gravity from entropy",
+   "link": "https://arxiv.org/abs/2611.40067",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40067v1 Announce Type: new Abstract: Emergence, the ability of effective field theories to capture a system's phenomenology at different scales, is a central theme in theoretical physics and statistical mechanics. In this work, Quantum Gravity from Entropy (QGfE) is proposed as the high-energy completion of the Emergent Gravity from Entropy (EGfE) and thus, in the weak-field limit, General Relativity (GR) itself. In QGfE, the quantum gravity quest is addressed by introducing the geometry-field (GF), a quantum field of dimension one that shadows the true metric. Specifically, the GF admits a non-zero fundamental state describing the geometry of the manifold by means of the GF-tetrad and GF-connection. The curvature and the matter fields appear in the QGfE action only through their individual coupling with the fluctuations of the GF. Close to the fundamental state, the fluctuations of the GF are massive with a mass given by the Planck mass, while at the same time, the QGfE preserves a massless graviton. The Emergent Gravity from Entropy (EGfE) action, which is expressed in terms of the Gravity from Entropy (GfE) action, is the effective theory of QGfE, obtained for energy scales of the GF much lower than the Planck scale. The proposed QGfE provides a quantum gravity framework to derive EGfE and thus, in its weak-field limit, classical GR, from an underlying quantum field theory. The introduction of the GF emerges as a key element to achieve this goal, with its massive fluctuations providing insights for the interpretation of the dark sector.",
+   "authors": "Ginestra Bianconi",
+   "id": "2611.40067",
+   "version": "2611.40067",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "The spacetime/matter-dichotomy in the early universe: conventionalist temptation through idealization",
+   "link": "https://arxiv.org/abs/2611.41769",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41769v1 Announce Type: new Abstract: Can the boundary between \"spacetime\" and \"matter\" be redrawn merely by changing mathematical representation? A striking case concerns the formal equivalences between f(R)-gravity and its Brans-Dicke scalar-tensor formulations - the (in)famous Jordan and Einstein frames. Under standard GR textbook coordinations, the theory's additional scalar degree of freedom is interpreted as representing spacetime curvature; after transformation to the Einstein frame, however, that same degree of freedom appears as an ordinary scalar matter field. This apparent equivalence has invoked conventionalist temptations to reject the conceptual spacetime/matter-dichotomy, especially in inflationary cosmology, where that scalar dominates observables. After classifying the conventionalist positions and reconstructing the formal relations between f(R)-gravity and the Jordan and Einstein frames, this chapter first rejects the claim (D\\\"urr 2021) that the scalar field should be eliminated on grounds of parsimony. It is then pointed out that the deeper problem is not ontological extravagance but rather incompleteness through idealization. Exact equivalence holds only in an isolated \"pure-gravity\" sector, but once known matter fields are restored - illustrated here via Higgs sector completion - using standard heuristics of canonical normalization and minimal coupling, the putative equivalence crumbles, giving way to approximation (in Norton's (2012) sense). The general lesson is that model-building practices often employ idealizations that obscure ontologically salient features, making the viability of conventionalism about conceptual dichotomies merely scope relative.",
+   "authors": "Ruward A. Mulder",
+   "id": "2611.41769",
+   "version": "2611.41769",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "hep-ph"
+   ],
+   "title": "Gravitational-Wave Fingerprints of White Dwarfs Ignited by Primordial Black Holes",
+   "link": "https://arxiv.org/abs/2611.38144",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38144v1 Announce Type: new Abstract: An asteroid-mass primordial black hole (PBH) transiting a white dwarf can ignite a thermonuclear runaway, leading to a Type Ia supernova. We show that gravitational waves (GWs) can distinguish this channel from the standard astrophysical ones: a double-degenerate merger is preceded by a milli- to decihertz inspiral, while a single-degenerate explosion, ignited near the center, leaves only a weak GW memory. Using hydrodynamical simulations, we find that a white dwarf ignited off-center by an asteroid-mass PBH produces a GW memory $\\sim$ ten times larger than in the single-degenerate channel, detectable by DECIGO out to $\\simeq 280$ kpc, which covers the Galactic halo and its satellite galaxies. Should such an event be observed, it would point to asteroid-mass PBHs as constituting all of the dark matter. By contrast, we find that the stochastic GW background is undetectable, even assuming that the entire cosmological population of Type Ia supernovae is PBH-triggered.",
+   "authors": "Loris Del Grosso, Alexander Kusenko, Shing-Chi Leung, Surjeet Rajendran",
+   "id": "2611.38144",
+   "version": "2611.38144",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Dipolar Perturbations of Black Holes in DHOST Theories",
+   "link": "https://arxiv.org/abs/2611.38741",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38741v1 Announce Type: new Abstract: We study the dipolar sector of polar perturbations of static black holes with primary hair. These solutions arise in a subfamily of degenerate higher-order scalar-tensor (DHOST) theories, and this work extends the analysis initiated for the monopole in 2606.25972. We recast the equation of motion of the dipolar degree of freedom as a Schr\\\"odinger-like wave equation, and show that the associated effective metric of the dipole, defined from spatial infinity down to the central singularity, is identical to that of the monopole. We also confirm that this effective metric is preserved by disformal transformations. For a class of hairy black holes, we show that, depending on the boundary condition imposed at the central singularity, the spectrum of both the monopole and the dipole is either positive or contains exactly one negative eigenvalue. The transition occurs at a critical boundary condition, characterised by the existence of a static zero mode, which we determine explicitly for the monopole and numerically for the dipole. We finally examine stealth black hole solutions, with either a non-constant or a constant kinetic density, as well as the black hole of 4D Einstein-Gauss-Bonnet (4DEGB) gravity. For the stealth solution with a non-constant kinetic density and for the 4DEGB black hole, the effective metric degenerates and there is no propagating dipolar degree of freedom at linear order. For the stealth solution with a constant kinetic density, we identify a stable dipolar degree of freedom, except for special values of the coupling constants of the theory.",
+   "authors": "Simon Iteanu",
+   "id": "2611.38741",
+   "version": "2611.38741",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Black Holes and Quasinormal Modes in Scalar-Tensor Effective Field Theory",
+   "link": "https://arxiv.org/abs/2611.39472",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39472v1 Announce Type: new Abstract: We study black hole solutions and quasinormal modes in a covariant scalar-tensor effective field theory with scalar-curvature operators up to mass dimension eight, focusing on black hole perturbations and their implications for ringdown. We construct static and slowly rotating black hole solutions and examine how these interactions affect the black hole geometry. We then analyze the coupled scalar and gravitational perturbations of the static solutions, examining how different interactions modify the quasinormal mode spectrum. For a light scalar, we give an example in which the background remains Schwarzschild but the coupled mode frequencies depend on the scalar mass. In the heavy scalar limit, we show how integrating out the scalar generates higher curvature terms in an effective field theory of pure gravity. We also investigate how mixing between scalar and gravitational modes affects the tensor polarization of black hole ringdown and how a linear conformal coupling to matter allows these modes to contribute to the breathing polarization.",
+   "authors": "Shin'ichi Hirano, Masashi Kimura, Masahide Yamaguchi",
+   "id": "2611.39472",
+   "version": "2611.39472",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Geodesic stability in Schwarzschild black hole with string cloud background",
+   "link": "https://arxiv.org/abs/2611.39770",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39770v1 Announce Type: new Abstract: In the present work, the stability of timelike and null geodesics is studied in the vicinity of a Schwarzschild black hole with a string cloud (SCSBH) background. For this purpose, we employ the Lyapunov exponent criterion to examine the effect of the string cloud parameter on geodesic stability. We begin by analysing the dynamics of test particles around the Schwarzschild string cloud spacetime. The effective potential for timelike and null geodesics is examined for different values of the string cloud parameter. Each fixed point is characterised according to its Lyapunov stability. Furthermore, the circular geodesics at these fixed points are classified as either stable centres or unstable saddle points, which are illustrated through the corresponding phase portraits. Additionally, we compare the results obtained for the SCSBH with those of the Schwarzschild black hole (SBH) in the limit of vanishing string cloud parameter.",
+   "authors": "Shobhit Giri, Hemwati Nandan, Amare Abebe, Saswati Roy, Asifa Ashraf",
+   "id": "2611.39770",
+   "version": "2611.39770",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "title": "Extrinsic curvature as a source of time-dependent effective dark energy",
+   "link": "https://arxiv.org/abs/2611.39841",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39841v1 Announce Type: new Abstract: We extend the extrinsic curvature cosmological scenario based on Nash-Greene embeddings beyond the constant equation of state (EoS) approximation. {We replace} the vacuum Ricci-flat Einstein-Gupta closure {with} a sourced auxiliary relation, {so that} the FLRW background {can be expressed in terms of} a single bending function $\\alpha(a)=d\\ln b/d\\ln a$, which maps exactly onto a dynamical effective EoS, $w(a)=[1-2\\alpha(a)]/3$, without introducing a dark energy (DE) fluid or scalar field. At the linear level, a phenomenological scalar extrinsic response, with amplitude $\\beta_0$, induces a scale-dependent modification of the metric response. We confront the model with Planck CMB, DESI DR2 BAO, and the PantheonPlus, Union3, and DES-Dovekie supernova samples, considering two cases for the effective EoS: a constant $w$ ($w$CDM) and the CPL parametrization ($w_0w_a$CDM) of the bending history. The constant-$w$ extrinsic sector is consistent with the data, but is not favored over $\\Lambda$CDM. {For the CPL parametrization, the data favor} a phantom divide crossing at $z\\simeq0.4$ - $0.5$, with a moderate, supernova-dependent preference over $\\Lambda$CDM for Union3 and DES-Dovekie, {but no corresponding preference} for PantheonPlus or CMB+DESI alone. The scalar amplitude is bounded by $\\beta_0\\lesssim0.3$ at 95\\% CL, {without evidence for a nonzero amplitude}, mainly because the modification acts near the horizon scale.",
+   "authors": "Abra\\~{a}o J. S. Capistrano, Emanuelly Silva, Rafael C. Nunes, Orlando Luongo, Suresh Kumar",
+   "id": "2611.39841",
+   "version": "2611.39841",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "title": "Can model-agnostic signal reconstruction unmask eccentricity disguised as precession in IMBH mergers?",
+   "link": "https://arxiv.org/abs/2611.39966",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.39966v1 Announce Type: new Abstract: Orbital eccentricity in compact binary mergers serves as a smoking gun for dynamical formation. Massive binary black holes (BBHs), especially with remnant/component as an intermediate-mass black hole provide a suitable testbed for probing these signatures. One such candidate event was GW190521, whose merger produced a remnant intermediate-mass black hole (IMBH). However, analysing high-mass eccentric BBHs in the ground-based interferometric detector network with quasi-circular precessing waveform models poses challenges, as it can introduce severe biases in the inferred binary parameters, especially due to their short duration in the ground-based detector bands. In this work, we systematically investigate the eccentricity--precession degeneracy using a suite of non-spinning numerical relativity (NR) simulations with GW190521-like source-frame total mass spanning three mass ratios, eccentricities $e_{\\text{10Hz}} \\le 0.32$ and inclinations $\\iota \\in \\{0^\\circ, 90^\\circ\\}$ under both real O4a noise ($\\text{SNR} = 14.5$) and projected O5 noise ($\\text{SNR} \\approx 35$). To break this degeneracy, we use the unmodeled cWB algorithm as a model-agnostic waveform consistency test. Additionally, we introduce a tail fraction statistic, $\\eta_{0.05}$ derived from the cWB waveform consistency test to quantify the resolvability of the mismatches between the reconstructed eccentric signal and quasi-circular, precessing parameter estimation (PE) samples. The PE results show that in realistic noise scenarios, eccentricity can be masked as spin precession, particularly for loud asymmetric systems with high eccentricity and prominent higher-order-mode content. We demonstrate that the waveform consistency test fails to capture this bias and unmask eccentricity in O4 noise scenarios. In higher SNR scenarios, the test is effective in breaking this degeneracy, given the presence of higher-order mode content.",
+   "authors": "Shubhagata Bhaumik, Johann Fernandes, Archana Pai",
+   "id": "2611.39966",
+   "version": "2611.39966",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Beyond Recoherence: Non-Markovianity and Operational Information Recovery in Two-Field Inflation",
+   "link": "https://arxiv.org/abs/2611.40765",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40765v1 Announce Type: new Abstract: We investigate the dynamical correspondence between cosmological recoherence and operational information recovery in the reduced dynamics of primordial curvature perturbations during two-field inflation. In particular, we examine its dependence on the physical wave number of the curvature mode relative to the Hubble scale at the epoch of curvature-entropic interaction. At quadratic order in cosmological perturbations, the coupled curvature-entropic dynamics admits an exact Gaussian-channel description of the reduced curvature evolution. Within this framework, we employ revivals of trace distance and displacement-encoded quantum Fisher information (QFI) as complementary witnesses of information recovery, alongside reduced-state purity and CP divisibility. Our results reveal qualitatively distinct behavior across the super-Hubble, near-Hubble, and sub-Hubble interaction regimes. For the benchmark background, curvature-entropic entanglement is most pronounced near Hubble crossing, whereas sub-Hubble modes can exhibit an almost complete transient suppression of displacement sensitivity despite retaining nearly pure reduced states. The diagnostics further exhibit distinct temporal signatures and dependencies on the entropic mass, the turn amplitude of the background field-space trajectory, and the phase-space orientation of the initial Gaussian displacement encoding. These findings reveal a scale-dependent separation between cosmological recoherence, operational information recovery, and quantum non-Markovianity, demonstrating that the accessibility of initially encoded information during inflation cannot be inferred from reduced-state purity alone.",
+   "authors": "Amritendu Banerjee, Anirban Chatterjee,  Atreya, Abhijit Bandyopadhyay",
+   "id": "2611.40765",
+   "version": "2611.40765",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th",
+    "quant-ph"
+   ],
+   "title": "Bouncing neutrons, Equivalence Principle and Unruh-like radiation",
+   "link": "https://arxiv.org/abs/2611.40772",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40772v1 Announce Type: new Abstract: We take a fresh look at the so-called bouncing neutron experiments, and we study the quantum dynamics of ultra-cold neutrons above a reflecting horizontal mirror from the point of view of the Equivalence Principle of General Relativity. The starting point is the gravitationally bound-state problem: the neutron occupies discrete Airy-function states in the Earth's gravitational field, and a periodic vertical displacement of the mirror induces transitions between them. We formulate this effect in a non-inertial frame, using the equivalence principle to represent the mirror motion as a time-dependent fictitious gravitational potential. This allows us to quantitatively explain some features of the neutron bouncing experiments. We then ask a logically subsequent question: the same prescribed boundary motion, treated at the level of quantum field theory in the non-inertial frame, can generate electromagnetic radiation through the dynamics of the field in the accelerated frame. This radiation is non-thermal and is therefore distinct from the thermal spectrum associated with the standard Unruh effect. Since the neutron is electrically neutral but carries a magnetic dipole moment, the resulting electromagnetic field may nevertheless couple to its spin. We estimate the acceleration required for this effect to become measurable; for neutrons this lies far beyond laboratory capabilities, but the scaling laws we derive locate the threshold and suggest that electrons in laser wakefields may be more suitable probes.",
+   "authors": "Domenec Espriu",
+   "id": "2611.40772",
+   "version": "2611.40772",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "What Schwarzschild Ringdown Can and Cannot Reveal about Gravity",
+   "link": "https://arxiv.org/abs/2611.40829",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40829v1 Announce Type: new Abstract: Even a complete quasinormal-mode (QNM) spectrum need not determine the gravitational action. For parity-invariant algebraic curvature interactions in four-dimensional vacuum gravity, the leading and subleading real-frequency responses in the first-order eikonal expansion distinguish all independent Schwarzschild curvature responses at each degree above two, at fixed ADM mass and overtone. At degree six, a numerical calculation shows that the two quadrupolar fundamental modes already determine these responses. Nevertheless, a sixth-degree interaction leaves the linearized vacuum equations unchanged while generating a nonzero on-shell mixed-helicity six-graviton amplitude. Thus even an exact linear spectrum cannot recover all physical information in the action.",
+   "authors": "Xing-Hui Feng, Jun Peng",
+   "id": "2611.40829",
+   "version": "2611.40829",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Minimal coupling before or after quantization: a 2PN comparison in Schwarzschild spacetime",
+   "link": "https://arxiv.org/abs/2611.40992",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40992v1 Announce Type: new Abstract: In curved spacetime, single-particle quantum dynamics can depend on whether minimal coupling is introduced before or after quantization. Here, we compare two single-particle prescriptions in a static Schwarzschild exterior. The canonical prescription quantizes the positive-energy Hamiltonian after minimal coupling, with an operator-ordering ambiguity between the lapse and the spatial energy root. The Klein--Gordon construction introduces the flat-spacetime squared-energy operator before minimal coupling of its covariant wave equation, then takes the positive spectral root. Both prescriptions are formulated with the same classical Hamiltonian, scalar product, time normalization and boundary to isolate their differences directly. Their Newtonian and first post-Newtonian terms agree, while the local second post-Newtonian~(2PN) difference is a tidal double commutator. The 2PN level shifts change spectral gaps and rule out unitary equivalence up to a common energy shift for the retained radial spectral series, and unexpanded finite-dimensional root spectra provide a separate numerical check. More generally, the $j$PN differences ($j\\geq2$) require kinetic coefficients and, for matched simple levels, state corrections only through order $j-2$. With the same additive optical potential, the vertical motional frequency difference in a reference $^{88}\\mathrm{Sr}$ tweezer is about $-1.9\\times10^{-54}\\,\\mathrm{Hz}$ at 2PN order.",
+   "authors": "Hanjun Zou, Jingming He, Meng Xu, Zhoujian Cao",
+   "id": "2611.40992",
+   "version": "2611.40992",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Multidimensional scalar-tensor theory with nonminimal coupling: Spherically-symmetric solutions in the metric with internal Ricci-flat space",
+   "link": "https://arxiv.org/abs/2611.41347",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41347v1 Announce Type: new Abstract: We study spherically-symmetric solutions in a \\((4+n)\\)-dimensional scalar-tensor theory with nonminimal coupling, where the internal \\(n\\)-dimensional subspace is Ricci-flat. Using the orthonormal-frame formalism, we derive the curvature components, the Ricci tensor, and the scalar curvature for a metric containing an internal Ricci-flat space. The Ricci-flatness condition on the internal space reduces to a second-order differential equation for the internal scale factor \\(D(u)=e^{2\\sigma(u)}\\), which couples the internal geometry to the four-dimensional part. We then construct exact solutions for the Schwarzschild black hole and the Ellis-Bronnikov wormhole metrics. For both cases we obtain the internal metric component explicitly, solve the equation for the nonminimal coupling function \\(f(\\phi)\\), determine the kinetic function \\(h(\\phi)\\), and show that the scalar potential vanishes, \\(U(\\phi)=0\\). The scalar field and coupling functions are found as explicit functions of the radial coordinate $u$. We also perform a conformal transformation to the Einstein frame and analyze the sign of the kinetic term. For the Schwarzschild solution the Einstein-frame scalar field exhibits logarithmic behaviour near the horizon, while for the Ellis-Bronnikov wormhole the model interpolates between canonical and phantom regimes. The role of the integration constants is clarified: \\(C_1\\) controls the dynamical evolution of the internal space, \\(C_2\\) fixes its asymptotic size, and \\(C_3\\) normalizes the nonminimal coupling.",
+   "authors": "K. K. Ernazarov",
+   "id": "2611.41347",
+   "version": "2611.41347",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Comment on \"Quantum electron clouds near black holes: Black atoms and molecules\"",
+   "link": "https://arxiv.org/abs/2611.41386",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41386v1 Announce Type: new Abstract: We revisit the curvature-dependent Schr\\\"odinger equation employed by Iseki, Sasaki, and Shiozawa [Phys. Rev. D \\textbf{113}, 025015 (2026)] to describe quantum electron clouds in black-hole geometries. Restoring the missing inverse-mass factor in the curvature coupling and consistently enforcing the positive sign prescription of that work alters the radial equation in the Reissner--Nordstr\\\"om background. On domains reaching the central singularity, the shifted inverse-square potential crosses the critical Hardy coupling: the overextremal radial operator of that work is unbounded from below and has no ground state, whereas the corrected Hamiltonian admits a semibounded Friedrichs extension. We further identify the continuum threshold associated with the extremal throat, showing that the reported $3p$ energy lies within the throat continuum and thus cannot support a normalizable exterior bound state. Finally, accounting for the radial integration measure clarifies the physical picture of spatial localization. In the multicenter Majumdar--Papapetrou geometry, the corrected curvature term survives the formal small-mass limit at fixed background, while the spheroidal separation requires modifications that affect the separated far-field solutions. These findings suggest that the spectral interpretation of atomic and molecular configurations in the original nonrelativistic model should be reassessed.",
+   "authors": "Khireddine Nouicer",
+   "id": "2611.41386",
+   "version": "2611.41386",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Optical appearance of radially stable quantum-improved thin-shell wormholes supported by cosmic Chaplygin gases",
+   "link": "https://arxiv.org/abs/2611.41726",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41726v1 Announce Type: new Abstract: We study the optical appearance and radial support of symmetric thin-shell wormholes built from quantum-improved Schwarzschild exteriors. Two proper-time prescriptions of asymptotically safe gravity, B and C, supply the running Newton couplings used to improve the metric with a common infrared scale identification. Their distinct treatments of gravitational fluctuations enter classical light propagation through the effective metric. The supporting generalized and modified cosmic Chaplygin gases are phenomenological surface fluids, with real negative-density branches and material calibration fixed during each perturbation. In the respective parameter slices studied, the generalized gas admits throats with linear radial stability between the seed photon sphere and innermost stable circular orbit, whereas stable modified-gas sectors lie below the photon sphere. At equal mass and normalized deformation, C shifts the orbital and critical scales farther inward than B. Ray tracing of celestial sources and orbiting disks resolves this prescription dependence. For a matched outer cut, C loses a celestial source-image order accessible in B. With an inclined observer-side disk truncated at the innermost stable circular orbit, a throat below the photon sphere reproduces the image of the black hole with the same exterior. An outer cut can remove returning disk contributions, while illuminating a second disk adds internal arcs along transmitted rays. A central dark region can persist without a horizon. Radially supported examples realize both optical regimes. The combined analysis connects the quantum-running dependence of the geometry to material viability and source-dependent image structure.",
+   "authors": "Jonathan A. Rebou\\c{c}as, Edson Otoniel",
+   "id": "2611.41726",
+   "version": "2611.41726",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "quant-ph"
+   ],
+   "title": "Python's Lunch hidden in the entanglement shadow",
+   "link": "https://arxiv.org/abs/2611.38020",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38020v1 Announce Type: new Abstract: A Python's Lunch geometry makes decoding information hidden behind a nonminimal extremal surface exponentially hard. Here, we relate this decoding complexity to the entanglement shadow --- the bulk region untouched by any Ryu--Takayanagi (RT) surface. We show that if the complexity of decoding a bulk point exceeds a critical bound, the point must lie inside the entanglement shadow unless the geometry realizes a specific ``throats-on-both-sides'' configuration. We prove this theorem in both the classical RT regime and the semiclassical regime with quantum corrections. Together, these bounds link bulk degrees of freedom that are hard to decode to those hidden from boundary spatial entanglement probes.",
+   "authors": "Libo Jiang, Yan Liu",
+   "id": "2611.38020",
+   "version": "2611.38020",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math.GT",
+    "math.QA",
+    "math.RT",
+    "math.SG"
+   ],
+   "title": "Knot Categorification from Mirror Symmetry, Part III: String Theory Origin",
+   "link": "https://arxiv.org/abs/2611.38377",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38377v1 Announce Type: new Abstract: In Parts I and II of this series, I provided two geometric approaches to the categorification of Chern-Simons link invariants associated to an arbitrary simply laced Lie algebra $\\mathfrak{g}$: one based on B-type branes, or coherent sheaves, the other on A-branes, or Lagrangians, related by homological mirror symmetry. The resulting theory is explicitly solvable. In this paper, I describe the string-theory origin of the theory. It arises from self-dual strings of the six-dimensional $(2,0)$ theory in the abelianized phase. A link $K$ comes from self-dual string defects supported on $K\\times\\mathbb{R}$, and its homology is the space of BPS states in their presence. The two approaches originate from two descriptions of the self-dual string world-sheet theory, related by T-duality. The six-dimensional origin makes it manifest that the homology groups are invariants of links. The theory generalizes to non-simply laced Lie algebras and to links in $\\Sigma\\times\\mathbb{R}$, where $\\Sigma$ is an arbitrary open surface. The category of A-branes is equivalent to the derived category of modules of the KLRW algebra of $\\Sigma$, defined in upcoming joint work with LePage, Shende and Zhou. The equivalence categorifies a key step of the quantum geometric Langlands correspondence.",
+   "authors": "Mina Aganagic",
+   "id": "2611.38377",
+   "version": "2611.38377",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Swampland diagnostics and CMB bounds on high-energy brane chaotic inflation",
+   "link": "https://arxiv.org/abs/2611.41151",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41151v1 Announce Type: new Abstract: High-energy Randall-Sundrum type-II inflation modifies the relation between the inflaton potential, expansion rate, and tensor amplitude, changing the tension between simple inflation and Swampland criteria. We reassess monomial brane inflation, we derive its leading-order scalar and tensor predictions, and we compare them with Planck and ACT-era constraints. We find that the scalar tilt, tensor amplitude, and e-fold number obey a simple relation. Moreover, we show that the four-dimensional relations between CMB observables and potential derivatives fail in the high-energy regime, where they also involve the energy scale relative to the brane tension. Thus, the tensor amplitude alone does not determine the potential slope. The scalar weak gravity conjecture and its strong version yield exact, finite field-space intervals, which the scalar normalization translates into brane-tension bounds. Higher-tilt ACT-era data allow a broader range of monomial powers below unity than Planck, whose compatible region is concentrated at smaller e-fold numbers. Additionally, sub-Planckian excursion and the local Swampland criteria can hold together in a finite region that meets the high-energy condition. Finally, the trans-Planckian censorship conjecture is far more restrictive, namely alongside the lower limit on the brane tension from five-dimensional gravity it leaves only a corner with about 32 e-folds and powers below 0.04. Our results identify phenomenological compatibility within the effective brane description without establishing a complete ultraviolet realization.",
+   "authors": "Saeed Noori Gashti, Behnam Pourhassan, Izzet Sakalli, Emmanuel N. Saridakis",
+   "id": "2611.41151",
+   "version": "2611.41151",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "MHV graviton amplitudes at and near tree zeros in maximal supergravity",
+   "link": "https://arxiv.org/abs/2611.41342",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41342v1 Announce Type: new Abstract: We study loop corrections to tree-level MHV graviton zeros in four-dimensional maximal supergravity. Near a split-signature zero where the positive-helicity square spinors align, individual box contributions can appear below the generic tree power at six or more points. We prove that these terms cancel in the full one-loop finite part. At the first allowed power the double logarithm cancels, and the single-logarithm coefficient is the leading tree coefficient times a purely imaginary factor fixed by the hard invariants. In real Lorentzian $2\\to n-2$ scattering with $n\\ge5$, every regular MHV tree zero is planar. There the one-loop amplitude is infrared finite and nonzero for every choice of the negative-helicity pair. Other energy assignments admit symmetry-enforced common zeros. We also construct split-signature paths on which the tree vanishes arbitrarily many powers faster than the one-loop finite part. For each such power gap we compare two paths at the same subtraction scale and hard invariant. On at least one of them the two-loop finite part starts at or below the one-loop power.",
+   "authors": "Zhen Bi, Yaobo Zhang",
+   "id": "2611.41342",
+   "version": "2611.41342",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+   "link": "https://arxiv.org/abs/2611.38373",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.38373v1 Announce Type: new Abstract: We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration. Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective $\\chi^2$ lies $16.2$ above the \\LCDM{} minimum, while axion-like early dark energy lies $8.7$ below it. Planck polarization at $200\\le\\ell<400$ accounts for most of the penalty in the thermo-coupled model. The scaling symmetry, realized with a mirror dark sector and correlated changes in the fine-structure constant $\\alpha$ and the electron mass, admits fits at H_0\\simeq72--75\\kms after refitting the cosmological parameters. At the scaling benchmark $\\lambda=1.077$, the synchronous and exact-copy dark-atom models give a cosmic age of $12.75$\\,Gyr. Relative to \\LCDM{}, their effective $\\chi^2$ changes by $-1.7$ and $-3.3$ without SH0ES, and by $-31.4$ and $-33.0$ with SH0ES. For a thermal mirror sector present during nucleosynthesis at this benchmark, the best-fit change in $\\alpha$ is $-2.43\\%$ when only $\\alpha$ varies and $-3.65\\%$ at fixed hydrogen binding energy, for our baseline inputs. Both shifts have the opposite sign to the recombination shift. Electron--positron annihilation can drive the latter through a scalar field. Equivalence-principle tests then require a switch of the coupling, here a second field. In this two-field example the origin of the damping remains open, as does the origin of the mirror baryon asymmetry if the sector is produced after nucleosynthesis. The data thus do not exclude the scaling symmetry, but a complete model that realizes it is still missing.",
+   "authors": "Asantha Cooray, Alessandro Melchiorri",
+   "id": "2611.38373",
+   "version": "2611.38373",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "title": "A tale of two forests -- I. Finding broad 21-cm forest troughs with a Ly$\\alpha$-informed matched filter",
+   "link": "https://arxiv.org/abs/2611.40125",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40125v1 Announce Type: new Abstract: Increasing evidence for late reionization suggests that extended \"islands\" of neutral intergalactic medium persist below $z{\\sim}6$. These islands can imprint broad 21-cm forest troughs towards radio-bright sources, but the shallow features are easily masked or mimicked by noise and systematic residuals. Here, we demonstrate how to robustly identify such troughs combining (i) a multiscale matched filter, which efficiently identifies localized features in noisy data; and (ii) a mask using the Ly$\\alpha$ forest, which penalizes spurious detections by requiring genuine radio troughs are also dark in Ly$\\alpha$. We showcase the performance of our method on mock spectra varying radio noise, systematic residuals, gas spin temperature, and optical signal-to-noise in the Ly$\\alpha$ forest. Without heating and systematics, the radio-only search recovers 2/3 of the troughs at 0.1mJy channel noise, roughly corresponding to an 18-hr observation with the upgraded Giant Metrewave Radio Telescope. The Ly$\\alpha$ mask raises the purity from 82% to 93% with almost no loss of completeness. Sinusoidal residuals with periods of a few MHz create up to ${{\\sim}}10$ false positives per spectrum at the thermal-noise level. The mask halves this contamination, outperforming the common polynomial continuum fitting that either leaves more false positives or removes additional genuine troughs. Heating leaves almost no troughs deeper than 5%. Recovering shallower troughs at 10--20K requires a thermal noise of 0.05--0.1mJy, achievable with ${\\lesssim}$10-hr integration using the Square Kilometre Array. Our results illustrate a promising new avenue of using multi-wavelength information to map reionization morphology at late stages.",
+   "authors": "Yuxiang Qin, Andrei Mesinger, Gianni Bernardi, Valentina D'Odorico, Chanasorn Kongprachaya, Tom\\'a\\v{s} \\v{S}oltinsk\\'y",
+   "id": "2611.40125",
+   "version": "2611.40125",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Fast finite-width CMB B modes from narrow primordial spectra",
+   "link": "https://arxiv.org/abs/2611.40222",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40222v1 Announce Type: new Abstract: Direct calculation of the cosmic microwave background (CMB) $B$-mode spectrum sourced by high-wavenumber primordial gravitational waves requires resolving rapidly oscillating tensor evolution and projection kernels, making extensions to higher wavenumbers computationally expensive. We derive analytic expressions for the response to a narrow primordial band using a thin-recombination-layer approximation and the Wentzel--Kramers--Brillouin (WKB) approximation, obtaining the low-multipole scaling $D_\\ell\\propto\\ell(\\ell+1)k_c^{-4}$. We extend this treatment to a semi-analytic calculation that retains the finite width of recombination and the relative phase between the tensor wave and the projection kernel, allowing rapid evaluation at high multipoles. For five bands centered at $k_c=0.78$--$7.81\\,{\\rm Mpc}^{-1}$, the spectra agree with refined CLASS calculations to within 3.8\\% over $2\\leq\\ell\\leq5000$. With precomputed backgrounds, single-thread generation takes 2.6--3.2 CPU seconds per band, corresponding to estimated speedups of $1.5\\times10^3$--$5.8\\times10^4$ relative to CLASS costs inferred from representative subbands. This reduction in computational cost enables us to extend the spectra to $k_c\\simeq140\\,{\\rm Mpc}^{-1}$, where direct calculations are expensive. A conditional application to BICEP/Keck data through the 2015 season illustrates how the high-wavenumber extrapolation affects amplitude bounds.",
+   "authors": "Yuki Inoue",
+   "id": "2611.40222",
+   "version": "2611.40222",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "title": "Narrow-band constraints on primordial gravitational waves from CMB temperature and polarization",
+   "link": "https://arxiv.org/abs/2611.40269",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40269v1 Announce Type: new Abstract: We calculate the cosmic microwave background (CMB) response to finite wavenumber bands and derive observational constraints over a broad range of scales without assuming a global shape for the primordial gravitational-wave spectrum. We generalize the semi-analytic EE and BB formalism to TT, TE, and the deflection curl, and combine it with direct CLASS calculations to evaluate 25 bands. The maximum band center, $k_c\\simeq139\\,\\mathrm{Mpc}^{-1}$, extends the numerical analysis of Namikawa et al., whose maximum center is approximately $7.8\\,\\mathrm{Mpc}^{-1}$, by a factor of about 18. We retain the TT-TE-EE correlations in the public Planck, ACT, and SPT covariance matrices and combine five experiments, including BICEP/Keck and POLARBEAR. Assuming independence between experiments, the strongest combined 95\\% credible upper limit on the band-averaged density is $\\langle\\Omega_{\\rm GW}\\rangle_{k,95}h^2=2.9\\times10^{-16}$ at $k_c\\simeq7.8\\times10^{-3}\\,\\mathrm{Mpc}^{-1}$, a factor of about 2.6 tighter than the published BB limit of Namikawa et al. Near $k\\sim1\\,\\mathrm{Mpc}^{-1}$, the limit reaches $1.6\\times10^{-12}$ in the band centered at $k_c\\simeq0.78\\,\\mathrm{Mpc}^{-1}$, a factor of about 52 tighter than their published TT limit. These comparisons include differences in data, likelihoods, and density-conversion conventions. Maximizing the five-experiment upper limit within a specified common-correlation family, $0\\le\\rho\\le0.95$, gives limits 1.0-1.5 times those obtained under independence. These conditional limits quantify the temperature and polarization sensitivity to localized primordial gravitational waves up to high wavenumber.",
+   "authors": "Yuki Inoue, Masashi Hazumi, Hsiang-Yu Huang",
+   "id": "2611.40269",
+   "version": "2611.40269",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "title": "Spectator fields in the post-inflationary Starobinsky model after ACT",
+   "link": "https://arxiv.org/abs/2611.40399",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40399v1 Announce Type: new Abstract: We investigate the post-inflationary dynamics of the conventional Starobinsky model in light of the recent ACT results, focusing on its preheating mechanism. We adopt a matter-dominated era with $w=0$, as naturally predicted by the quadratic scalaron potential near its minimum. Although this scenario lies at the edge of the ACT-LB constraints, it is excluded by P-ACT-LB, which instead favors $w\\simeq 0.5$. Nevertheless, we retain $w=0$ to study preheating within the conventional Starobinsky model. We consider a two-stage preheating scenario: the first stage is driven by scalaron oscillations, while the second is dominated by the spectator field. In the first stage, tachyonic preheating provides an efficient energy transfer from the inflaton. We also investigate the spectator field as a dark matter candidate and constrain its coupling to obtain a viable scenario. Furthermore, we examine primordial black hole formation and find that it occurs predominantly during the early stages of preheating, consistent with previous studies. In the second stage, the quartic spectator-field potential drives the universe into a radiation-dominated era and determines the reheating temperature. This process involves Higgs particle production at the first zero crossing of the spectator field, followed by perturbative decay into $b\\bar{b}$ pairs.",
+   "authors": "Norma Sidik Risdianto, Romy Hanang Setya Budhi, Muhammad Abdan Syakura",
+   "id": "2611.40399",
+   "version": "2611.40399",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
+   "link": "https://arxiv.org/abs/2611.40843",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.40843v1 Announce Type: new Abstract: We discuss the indications of evolving dark energy from fits to DESI baryon acoustic oscillation (BAO) measurements, compressed CMB data and the DES-SN5YR supernova sample. In fits using first-year DESI BAO data, excluding supernovae at $z<0.1$ substantially weakens the preference for evolving dark energy. The three-year DESI BAO measurements, however, favour a departure from $\\Lambda$CDM when combined with CMB data alone. Both truncated parametrizations and canonical scalar-field models fit the combined data well without requiring a phantom phase. To explore the implications for the future expansion of the Universe, we consider a simple scalar-field model with a Higgs-like potential that accommodates a recent decrease in the dark energy density. Given the adopted datasets and priors, the posterior probability of a negative potential minimum is $93.8\\%$. Such a minimum would eventually lead to a reversal of the expansion and cosmological collapse.",
+   "authors": "Ioannis D. Gialamas",
+   "id": "2611.40843",
+   "version": "2611.40843",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "title": "Gravitational waves from corrugated bubble walls",
+   "link": "https://arxiv.org/abs/2611.41070",
+   "announce_type": "new",
+   "abstract": "arXiv:2611.41070v1 Announce Type: new Abstract: We study the production of gravitational waves during a first-order cosmological phase transition, taking into account a hydrodynamic instability that occurs when the velocity of a bubble wall is below a critical threshold. This instability causes exponential growth of wall deformations on a length scale much smaller than the bubble radius. Additionally, fluid perturbations grow within a thin region next to the bubble wall. We assume that the perturbations stop growing once they become nonlinear. While the gravitational wave spectrum from bubble collisions peaks at a frequency related to the bubble separation, the instability causes an additional peak at a higher frequency, related to the corrugation scale. Wall corrugation also affects the gravitational wave spectrum from bubble collisions, causing it to decrease faster beyond the new scale. We discuss the possibility of observing these effects with future gravitational wave observatories.",
+   "authors": "Ariel Megevand, Federico Agustin Membiela",
+   "id": "2611.41070",
+   "version": "2611.41070",
+   "kscore": 5,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  }
+ ],
+ "errors": []
+}

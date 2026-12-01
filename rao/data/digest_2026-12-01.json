@@ -1,0 +1,364 @@
+{
+ "listing_date": "2026-12-01",
+ "generated_at": "2026-12-01T20:23:31+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 156,
+  "candidates": 41,
+  "core": 2,
+  "radar": 10,
+  "keyword": 5
+ },
+ "papers": [
+  {
+   "id": "2611.39300",
+   "title": "Charged Soliton/Black Hole Phase Transitions in Higher-Order Lovelock Gravities",
+   "cn_title": "高阶 Lovelock 引力中的带电孤子/黑洞相变",
+   "authors": "Seyed Naseh Sajadi, Robert B. Mann, Petarpa Boonserm",
+   "link": "https://arxiv.org/abs/2611.39300",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "作者用协变相空间方法计算任意维 Lovelock–Maxwell 黑洞的 Wald 熵与共轭势，并证明平面带电 AdS 黑洞与 AdS 孤子之间存在巨正则系综相变。",
+   "cn_summary": "Lovelock 引力是 Einstein 引力在高维下唯一保持二阶场方程的推广，其热力学第一定律与 Smarr 关系此前多在低阶（Gauss–Bonnet）或特定维数下验证，任意阶耦合常数对应的共轭热力学势缺乏系统处理；同时，AdS 孤子作为与平面黑洞同渐近结构的竞争相，其带电版本与相变结构在高阶修正下尚未厘清。本文用协变相空间形式从时空对称性导出守恒荷，对静态球对称 Lovelock–Maxwell 解计算温度、Wald 熵以及共轭于各 Lovelock 耦合常数与电荷的热力学势，显式验证第一定律并得到 Smarr 关系；随后对平面带电 AdS 黑洞度规作双重解析延拓（同时解析延拓电磁荷）构造带电 AdS 孤子，在巨正则系综下计算两者的欧氏自由能，分析其对温度、电势与磁通的依赖，给出黑洞相与孤子相各自热力学占优的参数区域。",
+   "cn_review": "【创新点】把 Wald 熵与共轭于高阶 Lovelock 耦合的热力学势在任意维、任意阶下统一纳入协变相空间框架并显式验证第一定律与 Smarr 关系，再把带电孤子作为竞争相纳入巨正则比较，比以往限于 Gauss–Bonnet 或中性孤子的处理更完整。【局限性】孤子由平面黑洞的双重解析延拓构造，只覆盖平面视界与特定渐近（AdS）背景，结论对球面/双曲视界与高阶耦合符号的依赖未讨论；相变判据仅基于欧氏自由能比较，未做热容/稳定性或涨落分析。【对 Rao 的意义】Wald 熵与协变荷的推导流程可直接对接 Rao 的几何熵与协变荷研究线；巨正则自由能比较是黑洞化学中 P-V 临界之外的另一类相变判据，可与 P2 的 P-V 临界允许性分析对照。",
+   "learn": "可借用两点：一是协变相空间下把 Lovelock 耦合常数当作热力学变量、写出共轭势并凑出 Smarr 关系的标准做法（Smarr 关系里耦合常数项带 1/(D−2) 类系数，容易漏项）；二是“双重解析延拓 + 电荷解析延拓”构造带电孤子的具体操作，注意延拓后电势与磁通的符号约定，以及巨正则系综下固定的是电势而非电荷。",
+   "topics": "与 P2 衔接：把 f(Q) 宇宙学中 P-V 临界点的判据换成巨正则自由能比较，检验在非度规耦合下带电孤子类解是否存在；第一步是写出 f(Q) 静态球对称解的欧氏作用量并做解析延拓，难度中等偏高。"
+  },
+  {
+   "id": "2611.40067",
+   "title": "Emergent gravity from entropy",
+   "cn_title": "从熵中涌现的引力",
+   "authors": "Ginestra Bianconi",
+   "link": "https://arxiv.org/abs/2611.40067",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "Bianconi 提出 QGfE：引入量纲为一的几何场，其普朗克质量量级涨落与无质量引力子共存，并在低能下导出 EGfE 及弱场 GR。",
+   "cn_summary": "从熵导出引力（GfE/EGfE）此前是现象学层面的有效框架，用熵与信息几何重构 Einstein 方程，但缺少一个能给出其紫外 completion 的量子场论出发点，也没有说明无质量引力子与暗部门如何在同一框架内出现。本文提出 Quantum Gravity from Entropy（QGfE）：引入量纲为一的几何场（GF）作为“影子度规”，GF 具有非零基态，通过 GF-tetrad 与 GF-connection 描述流形几何；作用量中曲率与物质场只通过各自与 GF 涨落的耦合出现。作者论证在基态附近 GF 涨落获得普朗克质量量级的质量，同时理论仍保留无质量引力子，并把 EGfE（进而弱场 GR）识别为能量远低于普朗克标度时的有效理论，还指出 GF 的大质量涨落可为暗部门提供解释线索。",
+   "cn_review": "【创新点】把“引力从熵涌现”从有效层面提升为具有显式场论变量的框架：GF 作为量纲为一的影子度规，其非零基态加涨落的结构同时承担几何与暗部门角色，这是 EGfE 系列此前没有的构造。【局限性】摘要只给出框架与定性论证，未给出可检验的微扰谱、耦合常数取值或与观测的定量对比；GF 与真实度规的关系、无质量引力子与有质量涨落如何在同一作用量中解耦，需要看正文的约束分析才能判断是否自洽。【对 Rao 的意义】属于引力热力学↔场方程纲领的“熵→引力”一支，与 Jacobson 纲领同源但走的是信息几何路线；对 P3（非绝热扰动与视界熵响应）只有概念层面的参考，方法上暂不可直接迁移。",
+   "learn": "可留意其“影子度规 + 涨落”的变量组织方式：把几何自由度拆成基态背景与涨落两部分，再让曲率只通过涨落耦合——这与 SVT 分解中把度规扰动按自旋扇区拆开的思路可对照；同时警惕其量纲约定（GF 量纲为一）与常规度规微扰 h_μν 的换算，否则质量项系数会差量纲因子。",
+   "topics": "暂无。"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2611.41832",
+   "title": "Phantom crossing and cosmological constraints in a Hu-Sawicki-inspired f(Q) model",
+   "cn_title": "受 Hu-Sawicki 启发的 f(Q) 模型中的幻影穿越与宇宙学约束",
+   "authors": "Giovanni Tuccio, Giovanni Montani, Alessandro Melchiorri",
+   "link": "https://arxiv.org/abs/2611.41832",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "teleparallel/f(T)",
+    "f(Q)/STG",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文提出单参数 f(Q)=Q+2Λ+αμ²(x−1)/(1+x)² 模型，证明幻影穿越红移仅由 η=μ/H₀ 固定，并用宇宙钟、DESI DR2 BAO、Planck 距离先验与三类超新星数据约束 α。",
+   "cn_summary": "f(Q) 对称 teleparallel 引力是当前修正引力宇宙学的活跃分支，其背景方程只含 Q 与 f_Q，结构比 f(T) 简单，但能同时给出幻影穿越、又与 DESI 暗能量偏好方向一致的可行模型仍不多。Hu-Sawicki 型 f(R) 的 f(Q) 类比此前少有系统处理，尤其是背景正则性（f_Q>0、Friedmann 约束可逆）对参数空间的限制尚未明确。\n该文取 f(Q)=Q+2Λ+αμ²(x−1)/(1+x)²，x=Q/μ²，α 为唯一无量纲偏离参数。作者解析证明：对任何线性于 α 的形变，有效暗能量状态方程在 x±=3±2√2 处穿越幻影分界，与 α 无关；穿越红移由 η=μ/H₀ 固定；α>0 时穿越方向为幻影→精质，与 DESI 拟合方向一致。要求对所有 Q 背景正则给出 −1/3<α<0.962。数据检验用宇宙钟、DESI DR2 BAO、Planck 距离先验、Pantheon+/DES-Y5(Dovekie)/Union3 超新星，fσ₈ 仅作探索性扩展。",
+   "cn_review": "【创新点】把 Hu-Sawicki 的屏蔽型形变搬到 f(Q) 框架，并给出解析结论：幻影穿越点 x±=3±2√2 与 α 无关、穿越红移只由 μ/H₀ 控制，这比数值扫描更有约束力；同时用 f_Q>0 与 Friedmann 约束可逆性把 α 限制在 (−1/3, 0.962)。\n【局限性】只做背景膨胀拟合，未涉及扰动层（有效牛顿常数、σ₈ 仅探索性使用），因此无法判断模型在结构增长上是否仍与 ΛCDM 简并；正则性条件只是背景层面的必要条件，未讨论强耦合或联络分支。\n【对 Rao 的意义】直接对应 P2（f(Q) 宇宙学 P-V 临界点的物理允许性与允许变分）：该文的 f_Q>0 与可逆 Friedmann 约束正是 P2 中“允许变分”的背景判据，其幻影穿越解析点可作为 P2 临界点分析的对照案例。现象学拟合类，方法新意有限，但参数空间约束可直接借用。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.38180",
+   "title": "On the Gravitational Casimir Effect at Finite Temperature for Gravitational Waves",
+   "cn_title": "有限温度下引力波的引力 Casimir 效应",
+   "authors": "S. C. Ulhoa, A. F. Santos, R. G. G. de Amorim, G. H. S. Vasconcelos",
+   "link": "https://arxiv.org/abs/2611.38180",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "teleparallel/f(T)",
+    "高维统一"
+   ],
+   "one_liner": "该文用 TEGR 引力能量动量张量与热场动力学 Green 函数，计算弱平面波背景下三种空间紧致化的引力 Casimir 压强，发现横向压强差在零温下可选出 + 偏振，有限温下能量密度在 Td≈0.32893 处由负转正。",
+   "cn_summary": "引力 Casimir 效应是检验量子引力真空能与边界条件相互作用的桌面式理论问题，此前多在静态背景或标量场类比下讨论，弱平面引力波背景下的偏振选择性尚不清楚。若引力波能通过 Casimir 压强区分偏振，则对随机引力波背景的探测与 TEGR 的能量局域化方案都有直接含义。\n该文在弱平面波背景中组合 TEGR 引力能量动量张量与基于热场动力学的 Green 函数处方。零温下对三种空间紧致化（沿传播轴、沿两个横向轴）计算应力张量：在线性阶，同一坐标周期下横向平均压强之差可选出 + 偏振；纵向平均压强在该阶对波不敏感，x 偏振只进入非对角应力而非平均压强。有限温计算限于纵向紧致化：此时两种偏振在线性阶都不进入能量密度，热项、真空 Casimir 项与混合项之和在 Td≈0.32893 处由负转正。",
+   "cn_review": "【创新点】首次在弱平面波背景中把 TEGR 能量动量张量与热场动力学 Green 函数结合，给出偏振选择性的具体判据（横向平均压强差选 + 偏振），并给出有限温符号转变的数值 Td≈0.32893。\n【局限性】只在线性阶、弱波近似下成立；有限温部分仅处理纵向紧致化，横向紧致化的热效应未涉及；TEGR 能量动量张量的局域化歧义未讨论，结果对该选择的依赖性不明。\n【对 Rao 的意义】与 Rao 的 teleparallel 研究线相关：TEGR 能量动量张量的具体使用方式可作为 f(T)/f(Q) 中能量局域化讨论的参照；偏振选择性结论与 Rao 的引力波双折射/手征 GW 线有间接联系，但背景是平面波而非宇宙学，迁移性有限。同领域参考。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.38741",
+   "title": "Dipolar Perturbations of Black Holes in DHOST Theories",
+   "cn_title": "DHOST 理论中黑洞的偶极扰动",
+   "authors": "Simon Iteanu",
+   "link": "https://arxiv.org/abs/2611.38741",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "mimetic/标量-张量"
+   ],
+   "one_liner": "该文把 DHOST 有毛静态黑洞的偶极扰动化为 Schrödinger 型方程，证明偶极有效度规与单极完全相同且被 disformal 变换保持，并发现谱的正定性取决于中心奇点边界条件，转变点由静态零模标定。",
+   "cn_summary": "DHOST 理论中的有毛黑洞是检验退化标量-张量理论稳定性的重要场所。此前 2606.25972 已分析单极扇区，但偶极扇区是否共享同一有效度规、谱是否稳定尚未回答；若偶极出现负模，则这类解在物理上不可接受。\n该文研究带 primary hair 的静态黑洞在 DHOST 子族中的极性扰动偶极扇区。作者把偶极自由度的运动方程改写为 Schrödinger 型波方程，证明从空间无穷远到中心奇点的偶极有效度规与单极相同，并确认该有效度规在 disformal 变换下不变。对一类有毛黑洞，谱的正定性依赖中心奇点处边界条件：或全为正，或恰含一个负本征值；转变发生在临界边界条件处，其特征是存在静态零模，作者对单极显式求出、对偶极数值求出该零模。",
+   "cn_review": "【创新点】把单极分析推广到偶极，并给出“偶极有效度规 = 单极有效度规”且 disformal 不变的结论，这简化了 DHOST 有毛黑洞的稳定性判据；临界边界条件与静态零模的显式/数值确定使正定谱与含一个负模的转变可操作。\n【局限性】只处理静态球对称背景的极性偶极扇区，未涉及轴向（奇宇称）扰动与旋转；负模是否意味着物理不稳定仍取决于边界条件的物理解释，摘要未给出判据。\n【对 Rao 的意义】与 Rao 的 DHOST/标量-张量线及 Q1（静态球对称分支与无毛条件审计）相关：有效度规与 disformal 不变性的论证可借用于审计 NYTG 静态球对称分支的扰动稳定性；静态零模方法可作为判断分支是否物理允许的工具。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.39472",
+   "title": "Black Holes and Quasinormal Modes in Scalar-Tensor Effective Field Theory",
+   "cn_title": "标量-张量 EFT 中的黑洞与准正模",
+   "authors": "Shin'ichi Hirano, Masashi Kimura, Masahide Yamaguchi",
+   "link": "https://arxiv.org/abs/2611.39472",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "mimetic/标量-张量"
+   ],
+   "one_liner": "该文在含至质量维八的标量-曲率算符的协变标量-张量 EFT 中构造静态与慢转黑洞解，计算耦合标量-引力扰动的准正模，发现轻标量时背景仍为 Schwarzschild 但模频依赖标量质量，重标量极限下积掉标量生成高阶曲率项。",
+   "cn_summary": "标量-张量 EFT 是系统组织修改引力对黑洞铃宕（ringdown）修正的框架，但此前多停留在单算符或特定阶，缺少对至质量维八的完整算符集下背景解与准正模谱的系统比较。铃宕偏振内容是检验这类算符的潜在观测窗口。\n该文在含标量-曲率算符至质量维八的协变标量-张量 EFT 中构造静态与慢转黑洞解，考察各相互作用如何改变几何；随后分析静态解的耦合标量与引力扰动，比较不同算符对 QNM 谱的修正。轻标量情形给出背景仍为 Schwarzschild、但耦合模频依赖标量质量的例子；重标量极限下展示积掉标量后生成纯引力 EFT 的高阶曲率项。作者还研究标量与引力模混合如何影响铃宕的张量偏振，以及线性共形耦合使这些模贡献呼吸偏振。",
+   "cn_review": "【创新点】在至质量维八的完整算符集下同时给出背景解与耦合 QNM 谱，并给出“轻标量背景为 Schwarzschild 但模频依赖标量质量”这一可观测特征；重标量极限下积掉标量生成高阶曲率项的对应关系也较具体。\n【局限性】只到慢转、线性扰动阶；QNM 谱的算符依赖未与具体观测灵敏度对比，呼吸偏振的振幅估计缺失；EFT 截断在强场区的收敛性未讨论。\n【对 Rao 的意义】与 Rao 的标量-张量/DHOST 线及引力波双折射（偏振）线相关：标量-引力模混合产生呼吸偏振的机制可迁移到 NYTG 标量-张量纠缠（P1）的偏振分配讨论；重标量积掉生成高阶曲率项的做法可作为 EFT 匹配的参照。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.38262",
+   "title": "Coleman-Weinberg potential, unimodular scalar-tensor gravity and cosmic inflation in Einstein frame",
+   "cn_title": "Coleman-Weinberg 势、unimodular 标量-张量引力与 Einstein 标架下的宇宙暴胀",
+   "authors": "Amirhossein Firouzi, Hossein Ghaffarnejad",
+   "link": "https://arxiv.org/abs/2611.38262",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 4.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "mimetic/标量-张量",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文在保留积分常数的 unimodular 标量-张量引力中研究 Coleman-Weinberg 暴胀，证明 Lagrange 乘子为常数，并对 N=50/60/70 扫描积分常数，与 Planck、ACT-lite、BICEP/Keck、透镜和 BAO 后验比较。",
+   "cn_summary": "unimodular 引力把宇宙学常数变为积分常数，这一自由度在暴胀阶段如何影响标量谱指数与张标比尚不清楚。Coleman-Weinberg 势是非最小耦合暴胀的经典模型，把它放进 unimodular 框架并保留积分常数，可检验暴胀预言对“常数漂移”的敏感性。\n该文在 unimodular 标量-张量引力中研究 Coleman-Weinberg 暴胀，标量场带真空平移的非最小曲率耦合，变换到 Einstein 标架后引力扇区变为最小耦合。作者导出 Einstein 标架标量动能因子，并利用标量方程与缩并 Bianchi 恒等式证明 Lagrange 乘子为常数。随后用势慢滚近似分析大场与小场两支，取 N=50、60、70，在每个点自洽重整化标量振幅并变化积分常数，与加权 Planck、ACT-lite、BICEP/Keck、透镜和 BAO 后验样本比较，考察积分常数如何改变暴胀参数。",
+   "cn_review": "【创新点】把 unimodular 积分常数作为暴胀阶段的额外参数，并给出 Lagrange 乘子为常数的证明；在 Einstein 标架下自洽重整化标量振幅、逐点扫描积分常数的做法比固定常数的分析更完整。\n【局限性】只用势慢滚近似，未做完整扰动与 reheating 分析；与数据的比较是后验加权而非全局拟合，积分常数的可观测效应量级未量化。\n【对 Rao 的意义】与 Rao 的标量-张量/暴胀扰动线相关：Einstein 标架动能因子的推导与 Lagrange 乘子为常数的论证可借用于 P1 中 NYTG 标量-张量变换的标架处理；unimodular 积分常数作为有效宇宙学常数的处理与 P2 的允许变分讨论有间接联系。现象学类，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.41347",
+   "title": "Multidimensional scalar-tensor theory with nonminimal coupling: Spherically-symmetric solutions in the metric with internal Ricci-flat space",
+   "cn_title": "含非最小耦合的多维标量-张量理论：内部 Ricci 平坦度规中的球对称解",
+   "authors": "K. K. Ernazarov",
+   "link": "https://arxiv.org/abs/2611.41347",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 4.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "mimetic/标量-张量"
+   ],
+   "one_liner": "在内部空间 Ricci 平坦的 (4+n) 维非最小耦合标量-张量理论中，构造出 Schwarzschild 黑洞与 Ellis-Bronnikov 虫洞的精确解，并显式求出耦合函数与动能函数。",
+   "cn_summary": "多维标量-张量理论是 Kaluza-Klein 型统一与修正引力的常见框架，但内部空间取 Ricci 平坦时，内部标度因子与四维几何如何耦合、能否给出可积的精确解，一直缺少系统处理。该问题值得做，因为内部几何的 Ricci 平坦条件往往把高维场方程化为对内部标度因子的二阶约束，若能显式积分，就能为高维黑洞/虫洞解提供可检验的模板。\n\n作者用正交标架形式推导含内部 Ricci 平坦子空间的度规的曲率分量、Ricci 张量与标量曲率，把内部平坦条件化为内部标度因子 $D(u)=e^{2\\sigma(u)}$ 的二阶微分方程，该方程把内部几何与四维部分耦合起来。随后对 Schwarzschild 黑洞与 Ellis-Bronnikov 虫洞两类背景构造精确解：显式给出内部度规分量，解出非最小耦合函数 $f(\\phi)$ 与动能函数 $h(\\phi)$，并证明标量势为零 $U(\\phi)=0$；标量场与耦合函数均写成径向坐标 $u$ 的显式函数。摘要末尾还提到做了共形变换（内容被截断）。",
+   "cn_review": "【创新点】把内部 Ricci 平坦条件约化为内部标度因子的单个二阶方程，并在此约束下对 Schwarzschild 与 Ellis-Bronnikov 两种四维背景同时给出 $f(\\phi)$、$h(\\phi)$ 的显式解，且证明 $U(\\phi)=0$，这比只给数值解或只讨论单一背景的工作更完整。\n\n【局限性】标量势被迫为零，说明解空间被强约束，物理上等价于无质量标量场；且只处理球对称与静态内部空间，未讨论微扰稳定性、BD 参数约束或与 PPN 的对照。摘要未体现解的渐近行为与参数范围。\n\n【对 Rao 的意义】属高维统一与标量-张量方向，与 Rao 的 Kaluza-Klein/高维宇称破缺线相邻，但未涉及挠率、宇称或热力学；正交标架下曲率分解的写法可作技术参考。同领域参考。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.38825",
+   "title": "Entanglement from quantum massless spin-2 perturbations during inflation",
+   "cn_title": "暴胀期间量子无质量自旋-2 扰动产生的纠缠",
+   "authors": "Mattia Dubbini, Orlando Luongo, Stefano Mancini, Tommaso Mengoni",
+   "link": "https://arxiv.org/abs/2611.38825",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "把张量扰动与标量场同时量子化，计算暴胀期间 $h\\to\\phi\\phi$ 过程在超视界尺度上产生的标量模纠缠与粒子数密度。",
+   "cn_summary": "暴胀中引力粒子产生通常用半经典方法处理：度规扰动作为经典外源，标量场在其上量子化。但若张量扰动本身也被量子化，引力子与标量场之间会出现真正的量子关联，这一二阶修正此前少有系统计算。该问题值得做，因为它关系到暴胀期间量子纠缠与粒子产生机制的完备性。\n\n作者在线性化引力框架下量子化无质量张量扰动，通过标量-矢量-张量分解确认只有两个横无迹引力子极化是物理传播自由度；随后考虑 $h\\to\\phi\\phi$ 过程，把标量粒子产生作为动量空间量子关联的来源，推导一阶跃迁振幅。计算中只选取超视界尺度并对产生做正则化，得到产生粒子数密度，并讨论其对引力粒子产生机制的二阶量子修正。摘要未给出具体数值结果。",
+   "cn_review": "【创新点】把张量扰动从经典外源提升为量子化场，给出 $h\\to\\phi\\phi$ 的一阶振幅与超视界粒子数密度，是对半经典引力粒子产生图像的二阶量子修正。\n\n【局限性】只保留线性化引力与一阶振幅，未做更高阶或非微扰处理；只取超视界尺度，近视界与再进入阶段的关联未讨论；de Sitter 背景为经典固定，反作用未计入。摘要未给出可观测量的数值估计。\n\n【对 Rao 的意义】与 Rao 的 P3（非绝热扰动/相对熵模对视界熵的响应）和曲时空 QFT 线相关：其“量子化张量模 + 高斯态关联”的处理方式可作 P1 高斯协方差方法的对照。现象学类，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.40765",
+   "title": "Beyond Recoherence: Non-Markovianity and Operational Information Recovery in Two-Field Inflation",
+   "cn_title": "超越再相干：双场暴胀中的非马尔可夫性与操作信息恢复",
+   "authors": "Amritendu Banerjee, Anirban Chatterjee,  Atreya, Abhijit Bandyopadhyay",
+   "link": "https://arxiv.org/abs/2611.40765",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "quant-ph"
+   ],
+   "score": 6.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "在双场暴胀的曲率-熵扰动高斯通道中，用迹距离复活与位移编码 QFI 刻画信息恢复，发现近 Hubble 交叉处纠缠最强、亚视界模可近完全转移。",
+   "cn_summary": "暴胀原初扰动的约化动力学中，曲率模与熵模耦合会导致退相干，但“再相干”是否等价于操作意义上的信息恢复、以及它如何依赖模的物理波数与 Hubble 尺度之比，此前没有系统对照。该问题值得做，因为它把量子信息判据（迹距离、QFI、纯度、CP 可分性）引入暴胀扰动分析。\n\n作者在宇宙学微扰二阶近似下，利用曲率-熵耦合动力学的精确高斯通道描述约化曲率演化，以迹距离复活与位移编码量子 Fisher 信息作为信息恢复的互补见证，同时考察约化态纯度与 CP 可分性。结果显示超视界、近视界、亚视界三种相互作用区间行为定性不同：在基准背景下，曲率-熵纠缠在 Hubble 交叉附近最显著，而亚视界模可表现出几乎完全的转移。",
+   "cn_review": "【创新点】把迹距离复活与位移编码 QFI 同时用作暴胀扰动信息恢复的见证，并给出按波数/Hubble 尺度分区的定性差异，比单纯用纯度或退相干因子更操作化。\n\n【局限性】限于二阶微扰与精确高斯通道，非高斯性被排除；结论依赖单一基准背景，未扫描模型参数；CP 可分性只是必要判据，不能完全排除非马尔可夫性。摘要未给出可观测谱的修正。\n\n【对 Rao 的意义】与 P3（相对熵模对视界熵的有限波长响应）和 P1 的高斯协方差方法直接相邻：其高斯通道 + 迹距离/QFI 的判据组合可迁移到 P3 的有限波长响应分析。现象学类，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.38681",
+   "title": "Holographic dark energy in the generalized mass-to-horizon cosmology",
+   "cn_title": "广义质量-视界宇宙学中的全息暗能量",
+   "authors": "H. Aghanoor Ashtiani, A. Sheykhi, Amir A. Khodahami",
+   "link": "https://arxiv.org/abs/2611.38681",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 5.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "把广义质量-视界熵修正同时写入 Friedmann 方程与暗能量密度，发现 Hubble 截断下非相互作用 HDE 无法加速，而 Granda-Oliveros 截断可在 $z\\approx0.6$ 实现减速-加速转变。",
+   "cn_summary": "全息暗能量（HDE）的红外截断选择与熵修正形式直接决定背景演化。广义质量-视界熵（GMHE）此前多用于黑洞热力学，把它同时代入 Friedmann 方程与 $\\rho_{DE}$ 的 HDE 框架、并系统比较 Hubble 半径与 Granda-Oliveros（GO）两种截断，尚属空白。\n\n作者考察 Hubble 半径与 GO 两种红外截断：Hubble 截断下非相互作用 HDE 表现为无压物质、不能驱动加速，只有引入暗扇区相互作用才可加速；GO 截断则覆盖暗能量主导、非相互作用与相互作用三种情形。作者给出暗能量主导极限的解析解，分析两组分情形下 $\\Omega_{DE}$、状态方程与减速参数的演化，发现合适参数下 GO 模型在 $z\\approx0.6$ 重现减速到加速的转变；声速平方分析表明稳定性对 GO 截断参数与相互作用敏感。",
+   "cn_review": "【创新点】把 GMHE 熵修正同时放入 Friedmann 方程与 HDE 密度，并给出两种截断下解析解与 $z\\approx0.6$ 转变点，比只改熵或只改密度的做法更自洽。\n\n【局限性】纯背景层面分析，未做微扰增长或 CMB/BAO 拟合；稳定性结论对截断参数与相互作用形式高度敏感，参数选择有事后调参之嫌。摘要未给出与观测数据的对比。\n\n【对 Rao 的意义】与 Rao 的引力热力学线（视界熵修正 → 宇宙学）方法同源，可作 P2（f(Q) P-V 临界点）中熵修正如何进入背景方程的对照案例。现象学类，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2611.41484",
+   "title": "Helical Inflationary Magnetogenesis through the Dark Photon Portal",
+   "cn_title": "通过暗光子门户的螺旋暴胀磁生成",
+   "authors": "Debottam Nandi (VIT Chennai)",
+   "link": "https://arxiv.org/abs/2611.41484",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "宇称破缺引力",
+    "引力重子/轻子生成",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "用可见与暗 Abelian 规范场间的动能混合门户，在 Starobinsky 暴胀背景上实现螺旋磁生成，并给出可见磁功率与 Schwinger 耗散的参数依赖一致性条件。",
+   "cn_summary": "暴胀磁生成需要打破共形不变并产生足够大的种子场，螺旋（helical）磁生成还能同时提供重子生成所需的 Chern-Simons 型螺旋度。通过暗光子动能混合把暗扇区的放大转移到可见磁场的方案，其可见磁功率与 Schwinger 耗散的参数竞争关系此前未系统分析。\n\n作者考虑可见与暗 Abelian 规范场间的动能混合门户：暴胀子驱动的 Chern-Simons 相互作用放大暗规范场，动能混合控制其与带电物质的耦合。在常数混合近似下，可见磁功率随有效混合平方增长，而 Schwinger 感生耗散在稳态电导近似下随混合立方增长；这一参数依赖差异使耗散可比磁功率更有效被压低，而无需引入参数上很小的规范动能本征值。作者给出解析一致性条件，并在 Starobinsky 暴胀背景上演示耦合规范场演化，以 1 为显著反作用与累积耗散的阈值，给出代表性参数选择。",
+   "cn_review": "【创新点】利用可见磁功率（$\\propto$ 混合平方）与 Schwinger 耗散（$\\propto$ 混合立方）的不同标度，给出无需微小平行本征值即可压低耗散的条件，是对暗光子门户磁生成参数空间的一个具体筛选机制。\n\n【局限性】采用常数混合与稳态电导近似，未处理混合的时间演化与强反作用区；只在 Starobinsky 背景上演示，未给出最终磁场强度与相干长度的观测对照。摘要未给出数值谱。\n\n【对 Rao 的意义】与 Rao 的宇称破缺引力/手征 GW 与引力重子生成线相邻：Chern-Simons 放大 + 螺旋度转移的结构可与其手征分配课题（P1）中的手征算符处理对照。现象学类，方法新意有限。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2611.39841",
+   "title": "Extrinsic curvature as a source of time-dependent effective dark energy",
+   "cn_title": "外在曲率作为含时有效暗能量之源",
+   "authors": "Abra\\~{a}o J. S. Capistrano, Emanuelly Silva, Rafael C. Nunes, Orlando Luongo, Suresh Kumar",
+   "link": "https://arxiv.org/abs/2611.39841",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "matched_keywords": [
+    "暗能量"
+   ],
+   "one_liner": "把 Nash-Greene 嵌入的外在曲率弯折函数映射为有效状态方程，用 Planck、DESI DR2 与三类超新星样本检验，常数 w 情形与数据相容但不优于 ΛCDM。",
+   "cn_summary": "Nash-Greene 嵌入方案把四维时空视为高维平直空间的曲面，其外在曲率（弯折函数）可充当几何性的暗能量来源，从而避免引入暗能量流体或标量场。此前该框架只在常数状态方程近似下讨论，弯折函数随尺度因子如何演化、能否被数据区分，都还没有系统检验，而这正是判断该方案是否只是重新参数化 ΛCDM 的关键。\n本文用带源的辅助关系替换真空 Ricci 平坦的 Einstein-Gupta 闭合，使 FLRW 背景只由一个弯折函数 $\\alpha(a)=d\\ln b/d\\ln a$ 描述，并精确对应有效状态方程 $w(a)=[1-2\\alpha(a)]/3$；在线性层面再引入幅度为 $\\beta_0$ 的标量外在响应，产生尺度相关的度规修正。作者用 Planck CMB、DESI DR2 BAO 以及 PantheonPlus、Union3、DES-Dovekie 超新星样本，分别拟合常数 $w$ 与 CPL 的 $w_0w_a$ 两种弯折历史。结果：常数 $w$ 的外在曲率扇区与数据相容，但不优于 ΛCDM；CPL 参数化下数据偏好（摘要在此截断）非平凡的弯折演化。",
+   "cn_review": "【创新点】把嵌入几何的弯折函数与有效状态方程建立精确映射 $w=[1-2\\alpha]/3$，使“几何即暗能量”的方案第一次能以标准 $w_0w_a$ 语言与观测直接对话，并给出线性尺度相关的修正参数 $\\beta_0$。\n【局限性】常数 $w$ 情形不被数据偏好，说明该扇区目前只是 ΛCDM 的再参数化；线性外在响应是现象学引入，缺少从嵌入度规微扰出发的第一性推导，也未讨论该响应对引力波传播与结构增长的独立约束。\n【对 Rao 的意义】属修正引力宇宙学现象学类，方法新意有限，但“几何量直接充当有效暗能量、无需额外自由度”的构造思路与 P2 中 f(Q) 联络方程依赖的讨论同构，可作雷达层跟踪。"
+  },
+  {
+   "id": "2611.40843",
+   "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
+   "cn_title": "DESI 之后的演化暗能量：近邻超新星与 AdS 未来",
+   "authors": "Ioannis D. Gialamas",
+   "link": "https://arxiv.org/abs/2611.40843",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "matched_keywords": [
+    "暗能量"
+   ],
+   "one_liner": "分析表明 DESI 对演化暗能量的偏好依赖低红移超新星，三年 BAO 加 CMB 仍偏离 ΛCDM，Higgs 型势模型给出 93.8% 后验概率的负势极小值，将导致宇宙最终坍缩。",
+   "cn_summary": "DESI 的 BAO 数据与 CMB、超新星联合拟合近来给出偏离 ΛCDM 的迹象，偏好 $w_0>-1$、$w_a<0$ 的演化暗能量。但这些迹象对超新星样本的低红移截断、参数化形式与先验都很敏感，究竟是数据系统误差还是真实物理，尚无定论；同时演化暗能量若持续下降，其势能是否会出现负值并改变宇宙终局，也是可检验的推论。\n本文用 DESI BAO（一年与三年）、压缩 CMB 数据与 DES-SN5YR 超新星做拟合。发现使用一年 DESI BAO 时，剔除 $z<0.1$ 的超新星会显著削弱对演化暗能量的偏好；而三年 DESI BAO 仅与 CMB 联合就已偏好偏离 ΛCDM。截断参数化与正则标量场模型都能很好拟合联合数据，且不需要 phantom 相。作者进一步考虑带 Higgs 型势的标量场模型以容纳暗能量密度近期下降，在所用数据与先验下，势的负极小值后验概率为 $93.8\\%$，该极小值最终会导致膨胀反转与宇宙坍缩。",
+   "cn_review": "【创新点】把“演化暗能量偏好”拆解到数据子集层面，明确指出低红移超新星截断是偏好强弱的关键开关；并给出可证伪的终局推论——负势极小值概率 $93.8\\%$，把拟合问题转成宇宙学终局问题。\n【局限性】结论强烈依赖数据集组合与先验选择，$93.8\\%$ 是后验概率而非模型比较的贝叶斯因子；Higgs 型势是特设选择，未讨论该势在早期宇宙（暴胀或相变）是否自洽。\n【对 Rao 的意义】现象学类，方法新意有限，但“暗能量密度下降→负势→坍缩”的链条与 P2 中 f(Q) 宇宙学临界点稳定性、以及视界热力学中宇宙学终局（de Sitter 与 AdS 视界）的讨论可对照，属雷达层风向。"
+  },
+  {
+   "id": "2611.41500",
+   "title": "Is Dark Energy Dynamical? A Symbolic Regression Analysis",
+   "cn_title": "暗能量是动力学的吗？符号回归分析",
+   "authors": "Andressa Mouta, Agripino Sousa-Neto, Jailson Alcaniz",
+   "link": "https://arxiv.org/abs/2611.41500",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "matched_keywords": [
+    "暗能量"
+   ],
+   "one_liner": "用穷举符号回归在物理约束下搜索暗能量密度随红移的解析表达式，按最小描述长度准则，常数解 $X(z)=1$ 仍被偏好，但多种非恒定形式仍与数据相容。",
+   "cn_summary": "近期观测对动力学暗能量的暗示多建立在 $w_0w_a$ 等固定参数化之上，结论可能受函数形式选择的影响。要判断“暗能量是否真的演化”，需要不预设函数形式、直接在数据驱动下搜索解析表达式的非参数方法，并给出复杂度与拟合优度之间的公平权衡。\n本文用穷举符号回归（ESR）研究归一化暗能量密度 $X(z)=\\rho_{\\rm DE}(z)/\\rho_{\\rm DE,0}$ 的红移依赖，在给定的数学算子空间与符号复杂度内系统枚举解析表达式，施加物理动机约束，再用 Ia 型超新星、BAO 与 CMB 数据约束，并以最小描述长度（MDL）原则评估统计性能与复杂度。在所探索的符号空间与 MDL 准则下，常数密度解 $X(z)=1$ 被偏好，同时若干非恒定表达式仍保持观测上可行，说明当前宇宙学数据区分暗能量演化的能力有限。",
+   "cn_review": "【创新点】把符号回归与 MDL 结合用于暗能量密度函数本身（而非 $w(z)$），在“不预设形式”的前提下给出“常数仍最优、但非恒定未被排除”的定量陈述，比单一参数化拟合更诚实。\n【局限性】结论受限于预设的算子空间与复杂度惩罚强度，ESR 搜索到的表达式未必对应任何物理模型；且未纳入 DESI 三年 BAO 全协方差与超新星系统误差，区分能力估计偏保守。\n【对 Rao 的意义】现象学类，方法新意有限，但 MDL 式的“模型复杂度—数据拟合”权衡可作为 P2 中 f(Q) 模型与 ΛCDM 比较时的模型选择工具参考，属雷达层风向。"
+  },
+  {
+   "id": "2611.38207",
+   "title": "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis",
+   "cn_title": "面向 DESI DR2 分析的弱透镜巡天直接测光红移定标",
+   "authors": "Abigail V. Fisher, Johannes U. Lange, Chris Blake, Xinyi Chen, Zihao Chen, Jean Choppin Haudry de Janvry, Sven Heydenreich, Alex Krolewski, Anna Porredon, Rossana Ruggeri, Agne Semenaite, Zhiwei Shao, Arghavan Souki, Yunhe Wang, Wenshuo Xu, Jessica Nicole Aguilar, Steven Ahlen, Alejandro Aviles, Florian Beutler, Davide Bianchi, David Brooks, Aurelio Carnero Rosell, Francisco Javier Castander, Edmond Chaussidon, Todd Claybaugh, Andrei Cuceu, Axel de la Macorra, Biprateep Dey, Peter Doel, Andreu Font-Ribera, Jaime E. Forero-Romero, Enrique Gazta\\~naga, Satya Gontcho A Gontcho, Gaston Gutierrez, Boryana Hadzhiyska, ChangHoon Hahn, Hiram K. Herrera-Alcantar, Klaus Honscheid, Stephanie Juneau, Tanveer Karim, David Kirkby, Anthony Kremin, Ofer Lahav, Claire Lamman, Martin Landriau, Laurent Le Guillou, Alexie Leauthaud, Michael Levi, Marc Manera, Aaron Meisner, Ramon Miquel, John Moustakas, Adam Myers, Seshadri Nadathur, Jeffrey A. Newman, Enrique Paillas, Will Percival, Francisco Prada, Ignasi P\\'erez-R\\`afols, Corentin Ravoux, Graziano Rossi, Lado Samushia, Eusebio Sanchez, Christoph Saulder, David Schlegel, Michael Schubnell, Ma{\\l}gorzata Siudek, Gregory Tarl\\'e, Rajeev Vaisakh, Benjamin Alan Weaver",
+   "link": "https://arxiv.org/abs/2611.38207",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "matched_keywords": [
+    "暗能量"
+   ],
+   "one_liner": "首次把 DECADE 纳入并更新 HSC Y3、KiDS-Legacy，用 DESI 光谱红移与神经网络重要性权重对四大 stage-III 弱透镜巡天做统一定标，红移偏差不确定度约 $\\sigma_{\\bar z}\\approx0.01$。",
+   "cn_summary": "弱引力透镜是探测暗能量与结构增长的主力手段，但其宇宙学结论高度依赖测光红移的精度：红移分布 $n(z)$ 的偏差会直接偏置宇宙学参数。此前 Lange 等（2026）已用 DESI 光谱红移与神经网络重要性权重为 DES、HSC、KiDS 建立定标框架，但未覆盖 DECADE，且 HSC、KiDS 的数据版本已更新，光谱定标样本也需扩充。\n本文给出 DECADE、DES、HSC、KiDS 四个 stage-III 弱透镜巡天的统一测光红移定标：首次纳入 DECADE，把 HSC 与 KiDS 更新至 HSC Y3 与 KiDS-Legacy 最新公开版本，在光谱定标样本中加入 zCOSMOS-bright 星表，并估计因红移样本选择带来的系统不确定度。所得 $n(z)$ 约束的统计红移不确定度约为 $\\sigma_{\\bar z}\\approx0.01$，为 DESI DR2 的弱透镜宇宙学分析提供统一输入。",
+   "cn_review": "【创新点】把四个 stage-III 巡天放在同一 DESI 光谱定标框架下统一处理，首次纳入 DECADE 并更新至 HSC Y3、KiDS-Legacy，同时显式给出红移样本选择引起的系统误差，这是此前定标工作缺失的一环。\n【局限性】纯观测定标工作，不涉及理论；$\\sigma_{\\bar z}\\approx0.01$ 是统计量级，系统误差（测光零点、星表完备性、样本间相关）的联合传播未在摘要中量化。\n【对 Rao 的意义】纯巡天数据处理，属降权类，与引力热力学、修正引力理论均无直接接口，仅作背景了解。"
+  },
+  {
+   "id": "2611.38373",
+   "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+   "cn_title": "ACT DR6 与 DESI DR2 之后：能量注入与标度对称作为哈勃张力解决方案",
+   "authors": "Asantha Cooray, Alessandro Melchiorri",
+   "link": "https://arxiv.org/abs/2611.38373",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "matched_keywords": [
+    "暗能量"
+   ],
+   "one_liner": "用 Planck、ACT DR6、CMB 透镜、DESI DR2 BAO 与 Pantheon+ 比较早期暗能量能量注入与镜像暗区标度对称两种方案，后者在重拟合后可给出 $H_0\\simeq72$–$75\\,\\mathrm{km/s/Mpc}$。",
+   "cn_summary": "哈勃张力——CMB 推断的 $H_0$ 与 SH0ES 本地测量相差约 $5\\sigma$——仍是宇宙学最尖锐的问题之一。解决途径大致两类：在复合前注入能量（早期暗能量）抬高声视界，或引入某种标度对称使各宇宙学观测量协同变换。ACT DR6 与 DESI DR2 的新数据为区分这两类方案提供了更紧的约束，此前少有工作在同一数据组合下公平比较二者。\n本文用 Planck、ACT DR6、CMB 透镜、DESI DR2 BAO 与 Pantheon+，分含与不含 SH0ES 标定两种情形检验两类方案。不含 SH0ES 时，最小热耦合早期暗能量最佳拟合给出 $H_0=69.2\\,\\mathrm{km/s/Mpc}$；在 $H_0=71\\,\\mathrm{km/s/Mpc}$ 处其有效 $\\chi^2$ 比 ΛCDM 极小值高 $16.2$，而轴子型早期暗能量则低 $8.7$；Planck 在 $200\\le\\ell<400$ 的偏振数据贡献了热耦合模型的大部分惩罚。标度对称方案（镜像暗区，$\\alpha$ 与电子质量协同变化）在重拟合宇宙学参数后可容纳 $H_0\\simeq72$–$75\\,\\mathrm{km/s/Mpc}$；在基准 $\\lambda=1.077$ 处，同步与精确复制暗原子模型给出 $12.75\\,\\mathrm{Gyr}$ 的宇宙年龄。",
+   "cn_review": "【创新点】在同一数据组合下并列比较“能量注入”与“标度对称”两条完全不同的解决路径，并定位到 Planck 中低 $\\ell$ 偏振（$200\\le\\ell<400$）是热耦合早期暗能量受罚的主要来源，这一诊断比单纯报 $H_0$ 更有信息量。\n【局限性】标度对称方案需引入镜像暗区与基本常数协同变化，自由度多、先验依赖强；$12.75\\,\\mathrm{Gyr}$ 的宇宙年龄与球状星团年龄下限的张力未讨论；摘要未给出模型比较的贝叶斯证据。\n【对 Rao 的意义】现象学类，方法新意有限，但“基本常数协同变化＋镜像暗区”的构造与 Rao 在研的宇称破缺/手征分配及标量—张量纠缠（P1）在“修改基本常数与暗区耦合”层面有方法上的邻近性，属雷达层风向。"
+  }
+ ]
+}
