@@ -1,0 +1,303 @@
+{
+ "listing_date": "2026-12-03",
+ "no_update": false,
+ "total_new_unseen": 87,
+ "passed_prefilter": 15,
+ "candidates": [
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "cs.AI",
+    "cs.NE",
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Agentic program search for primordial black hole models in single-field inflation",
+   "link": "https://arxiv.org/abs/2612.03968",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03968v1 Announce Type: new Abstract: A single-field model of inflation responsible for primordial black hole (PBH) dark matter while remaining consistent with the cosmic microwave background (CMB) is difficult to construct. In this paper, we automate this construction with AgenticEvolve (arXiv:2610.31326), our evolutionary program search framework driven by large language model (LLM) agents. Each run consists of several parallel searches, called islands, and on each island an agent carries out the search in a persistent session. The agents can propose models from their knowledge of published models and revise them through numerical experiments that they design and run themselves. Here, we extend AgenticEvolve so that a task can provide a computational interface for the agents' analysis scripts. In our task, the interface is the numerical solver used by the evaluator, and the solver computes the inflationary background, the power spectrum of curvature perturbations and the mass function of PBHs. The agents found dozens of potentials that generate asteroid-mass PBH dark matter under both the Planck and Atacama Cosmology Telescope (ACT) DR6 constraints on the spectral index $n_s$ at CMB scales. We discuss the implications of our results.",
+   "authors": "Ze-Yu Peng, Qing-Yu Lan, Zhan-He Wang, Gen Ye, Jun Zhang, Yun-Song Piao",
+   "id": "2612.03968",
+   "version": "2612.03968",
+   "kscore": 10,
+   "ktags": [
+    "宇宙学",
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Gravitational production of a spectator scalar and pair-number Krylov complexity across prescribed inflationary exits",
+   "link": "https://arxiv.org/abs/2612.03284",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03284v1 Announce Type: new Abstract: We study a massive spectator scalar across the end of inflation, an oscillatory preheating interval, and a radiation-like continuation. The main background is a prescribed curvature-scalar \\(f(R,\\phi)\\) history. A prescribed vacuum \\(F(R)\\) history provides a reference. We use the same spectator action and initial vacuum in both backgrounds. One calculation evolves the Bogoliubov coefficients and gives the mode occupation \\(n^{(B)}_{\\mathsf M,k}=|\\beta_{\\mathsf M,k}|^2\\). A separate calculation evolves a two-mode squeezed state and gives the pair-number Krylov complexity \\(C_{\\mathsf M,k}=\\sinh^2r^{(S)}_{\\mathsf M,k}\\). Both routes show growth near the inflationary exit, phase-sensitive oscillations during preheating, and slower evolution on the radiation-like continuation. The selected mode has a larger late response in the curvature-scalar benchmark. We also integrate the independently computed spectra over the same finite interval in dimensionless momentum. The independently computed finite-band integrals agree numerically in both prescribed backgrounds. Their maximum absolute differences over the plotted histories are $1.69\\times10^{-14}$ for $f(R,\\phi)$ and $1.71\\times10^{-15}$ for $F(R)$. The late-time curves form finite-band plateaus on the displayed interval. For the same exact vacuum Gaussian state and mode basis, their parametrizations obey \\(C_{\\mathsf M,k}=n^{(B)}_{\\mathsf M,k}\\). A stable out spectrum supplies the input for a comoving particle number. For a stable species, that number and the radiation entropy determine a yield and a relic-density parameter. Energy transfer from a decaying species instead enters the radiation density. For the same vacuum Gaussian state and mode basis, a full out spectrum of pair-number Krylov complexity can be mapped to the particle spectrum that enters a relic-abundance or radiation-energy calculation.",
+   "authors": "Tao Li, Hai-Bing Fu, Lei-Hua Liu",
+   "id": "2612.03284",
+   "version": "2612.03284",
+   "kscore": 8,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-ph",
+    "hep-th"
+   ],
+   "title": "Gravitational-to-electromagnetic conversion by near-extremal Kerr--Newman black holes",
+   "link": "https://arxiv.org/abs/2612.02618",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.02618v1 Announce Type: new Abstract: More than half of an incident gravitational wave's power can return to infinity as electromagnetic radiation in our scattering solutions for a highly charged, near-extremal Kerr--Newman black hole. For a circularly polarized quadrupole, that fraction reaches $55\\%$ at the threshold of rotational superradiance, where no net energy crosses the horizon. A nonrotating black hole with the same surface gravity converts $21\\%$ of the same wave and absorbs most of its power. Two damped oscillations of the rotating black hole coalesce at an exceptional point, and we find numerical evidence of a double pole in the outgoing electromagnetic amplitude. Strong conversion persists when the modes separate. Among the incident wave patterns we studied, the maximum threshold efficiency rises from $58\\%$ at coalescence to $59\\%$ on a nearby black hole. These rotating efficiencies follow from the reduced radiative equations. Their physical interpretation requires solutions of the full linearized Einstein--Maxwell equations with the prescribed incident waves.",
+   "authors": "Kyriakos Destounis",
+   "id": "2612.02618",
+   "version": "2612.02618",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Exact dyonic black holes in bumblebee gravity with Chern-Simons electrodynamics",
+   "link": "https://arxiv.org/abs/2612.03613",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03613v1 Announce Type: new Abstract: We construct exact static and spherically symmetric dyonic black holes in metric bumblebee gravity with a gauge invariant Chern-Simons interaction generated by the vector norm. At nonzero curvature coupling, the field equations determine $B_\\mu B^\\mu=s+c/r$ and a supporting polynomial potential with a degenerate local minimum. Direct integration in the fixed reconstructed action establishes completeness within the closed mixed sector and fixes secondary mass and charge relations. The resulting lapse has inverse fourth and fifth power corrections with nonzero electric and magnetic Coulomb amplitudes. In the identified sign domain, the metric has a unique simple horizon with $r_h>2M$. We obtain real exteriors approaching timelike, spacelike, and nonzero null vacua, including asymptotically flat timelike solutions, and construct their smooth future metric horizon extension. The radial tensor characteristics identify propagation horizons distinct from the metric horizon, while the covariant surface charge determines the conserved energy at fixed asymptotic data. Moreover, an exact dimensionless relation isolates the Lorentz violating horizon correction from the secondary mass scale. A separate minimal quadratic model embeds the known quasitopological electromagnetic dyon in a dynamical bumblebee configuration with an independent vector field strength charge and an explicit exterior optical domain.",
+   "authors": "A. A. Ara\\'{u}jo Filho",
+   "id": "2612.03613",
+   "version": "2612.03613",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Horizon geometry from the photon counts of an oriented falling atom",
+   "link": "https://arxiv.org/abs/2612.04160",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.04160v1 Announce Type: new Abstract: We calculate the joint probability that a freely falling atom is excited and a Maxwell photon reaches infinity in a static, spherically symmetric black hole exterior. A radial dipole and a transverse dipole of equal strength interact with the Boulware vacuum during the same finite interval. At fixed photon frequency and angular multipole, transmission cancels from the ratio of radial to transverse coincidences. Near the horizon, the first correction to this ratio depends on the curvature of the radial spacetime and the variation of the areal radius. For Reissner-Nordstr\\\"om and Simpson-Visser black holes with equal horizon area and temperature, instantaneous sampling gives the same ratio through this order at $2\\kappa R_0=1/5$, where $\\kappa$ is the surface gravity and $R_0$ the horizon areal radius. For the known common area and temperature, two photon frequencies separate the two geometric coefficients. From the calculated ratios at two window centers we recover the horizon Ricci scalar in each exterior. For counts integrated over a frequency band, the transmission spectrum also enters the ratio. At $2\\kappa R_0=0.4$, narrowing the detector band reverses the ordering of the two count ratios at fixed atomic gap.",
+   "authors": "A. A. Ara\\'{u}jo Filho, N. Heidari, P. H. M. Barros",
+   "id": "2612.04160",
+   "version": "2612.04160",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Topology Change and Black Hole Interior Volume in Penington--Witten Gauge",
+   "link": "https://arxiv.org/abs/2612.02592",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.02592v1 Announce Type: new Abstract: We study the effects of topology change on black hole interiors by constructing an isometric map from the boundary thermal states to the bulk Hilbert space using the Penington--Witten (PW) gauge. In a spacetime with topology change, different spatial slices can represent the same physical state, even when their topologies differ. Infinitely many such choices of slice must be accounted for when constructing the bulk resolution of identity and bulk observables. The PW timeslice is relevant since it has the minimal total length among the admissible geodesic candidates, removing the above gauge redundancies and allowing us to construct the bulk resolution of identity. We compute the conditioned wavefunctions through genus one using the Weil--Petersson volume of the region in moduli space where the chosen timeslice is minimal. Once a PW timeslice is selected, we define the interior volume as the length $L_{\\mathrm{con}}$ of its open component, which joins the asymptotic boundaries. In the leading boundary WKB approximation, the disk contribution is $T$. In this approximation, the time-averaged length through genus one at large microcanonical energy $E$ and late times is \\begin{align*} \\overline{\\langle L_{\\mathrm{con}}\\rangle}&=T-\\frac{e^{-2S_0}}{30E}T^5, \\end{align*} where $T:=2\\sqrt{E}\\,t-\\log(4E)$ is the renormalized semiclassical interior volume, and the overline for time-average on rapid oscillations. This result implies that the effects of topology change become significant at $t=O(e^{S_0/2})$, well before the Heisenberg time $T_{\\mathrm H}=O(e^{S_0})$. The $T^5$ dependence differs from the $T^3$ correction obtained from the boundary Krylov state complexity, suggesting a correspondence with novel probe for late time chaotic dynamics.",
+   "authors": "Masamichi Miyaji, Kotaro Shinmyo, Shunta Takahashi, Yusuke Taki",
+   "id": "2612.02592",
+   "version": "2612.02592",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "astro-ph.HE",
+    "gr-qc",
+    "hep-ph",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes",
+   "link": "https://arxiv.org/abs/2612.04341",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.04341v1 Announce Type: new Abstract: The two corotating vector dipole fundamentals of a massive Proca field on a Kerr black hole exchange their lifetime ordering infinitely often as extremality is approached for $M\\mu=0.1$ and $0.2$, first near $a/M=0.996$. Building upon our prior studies of the extended Heun equations, we derive a Seiberg--Witten connection formula for all three polarizations. Near extremality its instanton expansion organizes the corrections in powers of the Hawking temperature, fixing the first reversal, and its prepotential yields the reflection residues. Combining its two fusion channels, the same formula gives the superradiant bound states.",
+   "authors": "Peng Yang, Masataka Matsumoto, Xian-Hui Ge, Kilar Zhang",
+   "id": "2612.04341",
+   "version": "2612.04341",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Phantom dark energy does not necessarily imply a Big Rip",
+   "link": "https://arxiv.org/abs/2612.03097",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03097v1 Announce Type: new Abstract: The possibility of a future Big Rip singularity is one of the most dramatic consequences proposed for phantom dark energy models with an equation of state parameter $w<-1$. In the standard homogeneous and isotropic Friedmann--Lema\\^{i}tre--Robertson--Walker (FLRW) framework, phantom equation of state leads to divergence of the expansion rate and the energy density of dark energy, resulting in the Big Rip. However, this conclusion relies on the assumption that the Universe remains perfectly homogeneous and isotropic at late times. In this work, we investigate whether $w<-1$ necessarily implies a Big Rip when inhomogeneous cosmic degrees of freedom are included. Using a silent-universe framework, we examine the influence of shear and Weyl curvature on the future evolution of phantom cosmologies. We find that sufficiently large inhomogeneities can alter the late-time dynamics and prevent the divergence associated with a Big Rip, even when the effective equation of state remains in the phantom regime. Our results demonstrate that measurements of $w<-1$ alone is not sufficient to determine the ultimate fate of the Universe. Instead, the occurrence of a Big Rip depends on the interplay between dark-energy dynamics and the evolution of cosmic inhomogeneities. These findings highlight the importance of going beyond homogeneous FLRW models when considering the long-term fate of phantom cosmologies.",
+   "authors": "Gawain Simpson, Krzysztof Bolejko, Stephen Walters",
+   "id": "2612.03097",
+   "version": "2612.03097",
+   "kscore": 6,
+   "ktags": [
+    "宇宙学",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "title": "Dynamic growth and formation of massive scalar hair in scalar Gauss-Bonnet gravity",
+   "link": "https://arxiv.org/abs/2612.02885",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.02885v1 Announce Type: new Abstract: We investigate the formation of massive scalar field condensates nonminimally coupled to gravity through the Gauss-Bonnet invariant around rotating black holes. Therefore, we present a suite of numerical relativity simulations in the decoupling approximation across a range of scalar field masses and black-hole spins. We examine how the massive scalar field modifies the typical Gauss-Bonnet hair and analyze its late-time behavior. We observe the formation of long-lived, oscillating Gauss-Bonnet \"hair,\" and find that its frequency is given by the scalar's mass parameter and its amplitude is inversely proportional to it. We see that the scalar mass tends to confine the stationary component of the hair closer to the hole; outside this region the hair transitions to an oscillating phase. The massive scalar field exhibits four types of behavior: (i) for very small masses, the scalar hair follows a radial fall-off similar to that in massless scalar Gauss-Bonnet gravity; (ii) for small masses, the scalar multipoles are well described by an intermediate-time, oscillating power-law; (iii) for intermediate masses, we observe the formation of massive quasibound states whose evolution exhibits beating patterns; and (iv) for large masses, the scalar multipoles follow a late-time, oscillating power-law tail, $\\Phi\\propto t^{-5/6}\\sin(\\mu t)$. The latter has the same universal exponent as found previously for different types of massive perturbations on four-dimensional, asymptotically flat black-hole solutions in General Relativity. Here, we find the same universal behavior but in massive scalar Gauss-Bonnet gravity.",
+   "authors": "Noora Ghadiri, Chloe Richards, Helvi Witek",
+   "id": "2612.02885",
+   "version": "2612.02885",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "title": "Black Holes in Thermal Environments: From Primordial to Supermassive",
+   "link": "https://arxiv.org/abs/2612.03606",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03606v1 Announce Type: new Abstract: We study Hawking evaporation of black holes immersed in a thermal bath rather than in the quantum vacuum. We identify a critical mass above which black holes grow without bound, and below which they eventually evaporate. Primordial black holes formed during the radiation era are born much colder than the bath, but strikingly close to this threshold, by an amount set by the collapse efficiency. Thus, they initially grow, reach a maximum mass, and evaporate only much later. This substantially extends their lifetime and may provide seeds for supermassive black holes.",
+   "authors": "Dimitrios Kranas, Emmanouil Bougioukoglou, Vincent Vennin",
+   "id": "2612.03606",
+   "version": "2612.03606",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th",
+    "physics.plasm-ph",
+    "quant-ph"
+   ],
+   "title": "Detecting the Unruh effect with Landau levels at a magnetically stabilized laser node",
+   "link": "https://arxiv.org/abs/2612.04303",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.04303v1 Announce Type: new Abstract: We study the Unruh effect for an electron driven by a laser standing wave and confined by a strong uniform magnetic field, whose Landau levels act as the detector. The detector obeys a Markovian master equation whose rates are given by a function of the orbit. For the orbit that a sinusoidal laser force actually produces, given in closed form by Jacobi elliptic functions, we evaluate this function with an exact average over the oscillation period. At weak coupling the result reproduces the exactly solved oscillator detector where the parameters overlap, and the temperature exceeds the Unruh value when the detector frequency is comparable to or larger than the proper oscillation frequency. The magnetic node of the standing wave, on which the orbit relies, is unstable for a free electron; the field stabilizes it only within bands of a Hill equation set by the proper acceleration and the cyclotron frequency. A CO$_2$ laser at a peak proper acceleration of $7\\times10^{22}$ m/s$^2$ with a field of 1000 T stays in a stable band throughout a 3 ps pulse, at an Unruh temperature of about 300 K. With the electromagnetic coupling of the Landau dipole the pulse excites $2.5\\times10^{-8}$ of the electrons, about seven times the scalar-model value, while the parametric excitation by the motion itself is reversible and more than ten orders of magnitude smaller, as nonlinear simulations of an electron sheet confirm. Keeping the electrons on the node requires a focal radius of 0.5--1 mm, or 70--290 J per beam, and then gives 10 to 70 excitations per pulse from $3\\times10^8$ to $2\\times10^9$ electrons. The remaining requirements are single-pulse energies ten times those of present picosecond CO$_2$ lasers, transverse optical access to the field, laser timing to 0.1 $\\mu$s, axial confinement of the electrons, electrons cooled well below 77 K, and gated detection of the 10.7 $\\mu$m photons.",
+   "authors": "Charles H. -T. Wang, Gianluca Gregori, Robert Bingham, Aidan Tarras",
+   "id": "2612.04303",
+   "version": "2612.04303",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "From Light-Ray Supersymmetry to $\\mathcal{L}_{\\Lambda}w_{1+\\infty}$ Algebras",
+   "link": "https://arxiv.org/abs/2612.04022",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.04022v1 Announce Type: new Abstract: We show that three-dimensional $\\mathcal{N}=1,2$ interacting superconformal field theories in which the lowest twist operators are the identity and the stress tensor multiplet, contain a supersymmetric $\\mathcal{L}_{\\Lambda}w_{1+\\infty}$ algebra. It includes the global superconformal algebra as a subalgebra and is generated by the supersymmetric light ray operator defined in [2609.39691] whose anticommutator is the averaged null energy operator, together with its superconformal descendants and their graded commutators. This analysis provides the supersymmetric completion of the construction by Strominger and Wei presented in [2603.26459]. We then show at first order in perturbation theory in a cosmological constant expansion of the AdS String theory Virasoro-Shapiro amplitude, that this algebra is realized by the conformally soft modes of the positive helicity graviton multiplet. Finally, as an application of this construction, we derive an infinite set of positivity conditions, one of which coincides with the averaged null energy condition.",
+   "authors": "Dhruva K. S",
+   "id": "2612.04022",
+   "version": "2612.04022",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Unveiling the Dark Ages: A New Pathway Using Tomographical 21cm-CMB Cross-correlations",
+   "link": "https://arxiv.org/abs/2612.02578",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.02578v1 Announce Type: new Abstract: The cosmic Dark Ages are comovingly adjacent to the last-scattering surface, and this proximity, in conjunction with the spectral redness of the primordial potential, makes the CMB and the Dark Ages measurably correlated on the largest scales. We present simulated all-sky 21 cm maps of the associated density fluctuations in the Dark Ages at $z < 200$ and provide tomographical deconstructions of (foreground-contaminated) 21cm fluctuation maps that we correlate with mock CMB maps of primordial temperature fluctuations. We find that utilizing all tomographic information of a Dark Ages survey allows us to improve the variance of the 21 cm--CMB cross-correlation by several orders of magnitude over the case of 21 cm auto-correlations with foregrounds. Inclusion of cross-correlations suppresses the foreground mean and transforms the contaminating foreground into a variance term that averages down with mode count. Our results pioneer a pathway towards ultrahigh precision cosmology of the Dark Ages via low-frequency lunar far-side radio arrays.",
+   "authors": "Joshua J. Hibbard, Joseph Silk",
+   "id": "2612.02578",
+   "version": "2612.02578",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "title": "Employing realistic baryonic feedback and adding cross-boundary pairs for primordial non-Gaussianity measurements using kinematic Sunyaev-Zel'dovich tomography with DESI DR2 and ACT DR6",
+   "link": "https://arxiv.org/abs/2612.02595",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.02595v1 Announce Type: new Abstract: Recent measurements of local primordial non-Gaussianity, $f_{\\rm NL}$, using the galaxy-velocity power spectrum $P_{gv}$ via kinematic Sunyaev-Zel'dovich (kSZ) tomography have underperformed forecasts, mainly because of the low velocity reconstruction bias, $b_v$, which is most likely due to strong baryonic feedback compared with standard assumptions. We attempt to improve the kSZ $f_{\\rm NL}$ analysis in two ways. First, we optimize the measurement by employing realistic feedback modeling from fitting the kSZ stacking estimator, rather than using a fiducial gas profile from a weaker-feedback model, together with fitting HODs to the real galaxy clustering, to obtain a realistic filter for the measurement. Second, we include cross-boundary pairs, formed by galaxies from outside the CMB footprint cross-correlated with reconstructed velocities inside it, to add more $f_{\\rm NL}$ information. We use DESI DR2 LRG and BGS samples and ACT DR6 temperature maps. We find consistent results between $b_v$ and the stacking measurements for both samples, with lower $b_v$ for BGS than LRG relative to a Battaglia gas profile. We find no improvement in $f_{\\rm NL}$ precision using a realistic gas profile over the weaker profile, due to statistical fluctuations under a non-Gaussian posterior and a large $\\sigma(f_{\\rm NL})$. We show theoretically that a small improvement is expected. A more optimal measurement thus does not materially improve $f_{\\rm NL}$ precision, although this also shows that the measurement is relatively robust to astrophysics mis-specification. Including cross-boundary pairs increases $f_{\\rm NL}$ precision by a modest 8% in LRG and 6% in BGS in this realization. These mild improvements would not relieve the degradation due to strong feedback facing kSZ tomography, so measurements with the current generation of surveys remain challenging, although future surveys are more promising.",
+   "authors": "Xinyi Chen (DESI Collaboration), Edmond Chaussidon (DESI Collaboration), Selim C. Hotinli (DESI Collaboration), Hanyu Zhang (DESI Collaboration), Simone Ferraro (DESI Collaboration), Ashley J. Ross (DESI Collaboration), Michael Rashkovetskyi (DESI Collaboration), Jessica Nicole Aguilar (DESI Collaboration), Steven Ahlen (DESI Collaboration), Uendert Andrade (DESI Collaboration), Alejandro Aviles (DESI Collaboration), Florian Beutler (DESI Collaboration), Davide Bianchi (DESI Collaboration), David Brooks (DESI Collaboration), Aurelio Carnero Rosell (DESI Collaboration), Todd Claybaugh (DESI Collaboration), Andrei Cuceu (DESI Collaboration), Axel de la Macorra (DESI Collaboration), Peter Doel (DESI Collaboration), Andreu Font-Ribera (DESI Collaboration), Jaime E. Forero-Romero (DESI Collaboration), Enrique Gazta\\~naga (DESI Collaboration), Satya Gontcho A Gontcho (DESI Collaboration), Gaston Gutierrez (DESI Collaboration), Boryana Hadzhiyska (DESI Collaboration), Hiram K. Herrera-Alcantar (DESI Collaboration), Klaus Honscheid (DESI Collaboration), Mustapha Ishak (DESI Collaboration), Stephanie Juneau (DESI Collaboration), Tanveer Karim (DESI Collaboration), Robert Kehoe (DESI Collaboration), David Kirkby (DESI Collaboration), Anthony Kremin (DESI Collaboration), Claire Lamman (DESI Collaboration), Martin Landriau (DESI Collaboration), Laurent Le Guillou (DESI Collaboration), Michael Levi (DESI Collaboration), Marc Manera (DESI Collaboration), Aaron Meisner (DESI Collaboration), Ramon Miquel (DESI Collaboration), Seshadri Nadathur (DESI Collaboration), Enrique Paillas (DESI Collaboration), Nathalie Palanque-Delabrouille (DESI Collaboration), Will Percival (DESI Collaboration), Francisco Prada (DESI Collaboration), Ignasi P\\'erez-R\\`afols (DESI Collaboration), Corentin Ravoux (DESI Collaboration), Graziano Rossi (DESI Collaboration), Rossana Ruggeri (DESI Collaboration), Lado Samushia (DESI Collaboration), Eusebio Sanchez (DESI Collaboration), Christoph Saulder (DESI Collaboration), David Schlegel (DESI Collaboration), Ma{\\l}gorzata Siudek (DESI Collaboration), Gregory Tarl\\'e (DESI Collaboration), Benjamin Alan Weaver (DESI Collaboration)",
+   "id": "2612.02595",
+   "version": "2612.02595",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "The temperature of neutral patches in the Universe at reionization constrained by the dark 21-cm forest",
+   "link": "https://arxiv.org/abs/2612.03315",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.03315v1 Announce Type: new Abstract: During the epoch of reionization, the gas in ionized regions is photo-ionized and heated to above $10^4$ K, while the temperature of neutral patches remains poorly constrained. The 21-cm forest, the absorption lines produced by neutral hydrogen against distant radio sources, has emerged as a powerful probe for the thermal state of gas before the end of reionization. Interpreting this signal requires thoroughly understanding of how the smallest structures and various heating processes affect the absorbing gas. Here we use high-resolution hydrodynamical simulations to investigate this problem. Shocks induced by gravitational collapse preferentially heat denser gas. As a consequence, cold, mildly overdense gas dominates the absorption in the absence of X-ray heating. However, X-rays from early galaxies heat such cold gas and suppress its absorption. Based on the non-detection of 21-cm forest toward a source at $z=5.84$ in the latest analysis with data from the upgraded Giant Metrewave Radio Telescope, we obtain constraints on the mean temperature of the neutral gas along this specific line of sight. In the case with a mean neutral hydrogen fraction of 0.1, temperatures below 46.2~K are strongly disfavored by the null detection at 95% level, which is the tightest constraint so far. Within our model framework, this limit disfavors shock heating alone, highlighting the requirement of additional heating of the neutral gas, probably from X-rays produced by early galaxies.",
+   "authors": "Chen Zhang, Meng Zhou, Bin Yue, Yidong Xu, Wenkai Hu, Xuelei Chen",
+   "id": "2612.03315",
+   "version": "2612.03315",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  }
+ ],
+ "errors": []
+}
