@@ -27,8 +27,6 @@ on:
   # 若前一天傍晚的运行失败，它会补推前一天批次）。
   schedule:
     - cron: '43 10 * * 1-5'
-  schedule:
-    - cron: '23 5 * * 1-5'
 
 concurrency:
   group: arxiv-daily-digest
