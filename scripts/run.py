@@ -999,9 +999,10 @@ def main():
     os.makedirs(args.out, exist_ok=True)
 
     # ── STEP 0: 等待最新批次发布 ──
-    # 批次在美东 Sun~Thu 的 20:00 发布（= 北京次日早上 8:00 EDT / 9:00 EST）。
-    # 若运行过早（listing 仍是上一批），轮询等待最多 --wait-minutes，
-    # 避免漏推/重复推。
+    # 批次公告在美东 Sun~Thu 的 20:00（= 北京次日 08:00 EDT / 09:00 EST），
+    # RSS feed 公告时即翻页；listing 页翻页晚几个小时（2026-12 实测美东 03:10 仍未翻，
+    # 与 9 月“午夜前翻页”的实测不同——以 RSS 为时效权威，listing 作内容主源）。
+    # 若两个通道都还是上一批，轮询等待最多 --wait-minutes，避免漏推/重复推。
     probe_cat = args.cats[0] if args.cats else "gr-qc"
     expected = _expected_label()
     print(f"Expected batch label: {expected}")
@@ -1032,23 +1033,45 @@ def main():
 
     if not label:
         waited = 0
+        prefer_rss = False
         while not args.date:
-            label = scrape_listing(probe_cat)["label"]
-            if label == expected:
+            # 双通道探测：RSS 在公告时即翻页（美东 20:00 = 北京约 09:00），
+            # listing 页翻页要晚几个小时（实测 2026-12-08 美东 03:10 仍未翻）。
+            # 以“当天推当天”为目标：RSS 已到当天而 listing 滞后时，走 RSS 全量通道。
+            lst_label, rss_label = "", ""
+            try:
+                lst_label = _scrape_listing_html(probe_cat)["label"]
+            except Exception as e:
+                print(f"  [WARN] listing probe failed: {e}", file=sys.stderr)
+            try:
+                rss_label = _scrape_listing_rss(probe_cat)["label"]
+            except Exception as e:
+                print(f"  [WARN] RSS probe failed: {e}", file=sys.stderr)
+            if lst_label == expected:
+                break                     # listing 已翻页：走常规 listing+API 通道
+            if rss_label == expected:
+                prefer_rss = True         # RSS 已翻页、listing 滞后：走 RSS 全量通道
+                print(f"  RSS shows batch {expected} while listing still "
+                      f"{lst_label or '?'} — using RSS-only channel")
                 break
             if waited >= args.wait_minutes:
-                print(f"[WARN] listing still shows {label} (expected {expected}) after {waited}min — proceeding anyway")
+                print(f"[WARN] batch {expected} not seen after {waited}min "
+                      f"(listing={lst_label or '?'}, rss={rss_label or '?'}) — proceeding anyway")
                 break
-            print(f"  Batch {expected} not published yet (listing shows {label}), waiting 10min ...")
+            print(f"  Batch {expected} not published yet "
+                  f"(listing={lst_label or '?'}, rss={rss_label or '?'}), waiting 10min ...")
             time.sleep(600)
             waited += 10
 
-        # ── STEP 1: Fetch（listing 为权威来源，label 即批次日期）──
+        # ── STEP 1: Fetch（label 即批次日期；listing 优先，RSS 兜底/直取）──
         label = ""
         for cat in args.cats:
             print(f"\n--- Fetching {cat} ---")
             try:
-                papers, cat_label = fetch_category(cat)
+                if prefer_rss:
+                    papers, cat_label = _fetch_category_rss(cat)
+                else:
+                    papers, cat_label = fetch_category(cat)
                 if cat_label and not label:
                     label = cat_label
                 all_data[cat] = papers
@@ -1069,7 +1092,10 @@ def main():
             for cat in failed:
                 print(f"\n--- Retrying {cat} ---")
                 try:
-                    papers, cat_label = fetch_category(cat)
+                    if prefer_rss:
+                        papers, cat_label = _fetch_category_rss(cat)
+                    else:
+                        papers, cat_label = fetch_category(cat)
                     if papers:
                         if cat_label and not label:
                             label = cat_label
