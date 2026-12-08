@@ -17,6 +17,13 @@ on:
         required: false
         type: boolean
         default: true
+  # 主触发器：工作日 13:23 北京时间（05:23 UTC）= 美东当日 00:23。
+  # 此时当日批次的 listing 已完成翻页（实测美东午夜前完成），当天推当天。
+  # 注意：12:00 北京 = 美东前一天 23:00，当日批次尚未翻页，只能推到前一天的
+  # 批次（这正是之前推送整体晚一天、周一无推送的原因）。
+  # 原 cron-job.org 12:00 触发保留作兜底（多为"已推过"空跑，几分钟即退）。
+  schedule:
+    - cron: '23 5 * * 1-5'
 
 concurrency:
   group: arxiv-daily-digest
@@ -133,7 +140,7 @@ jobs:
                       '%s %s(%s)\u6ca1\u66f4\u65b0</p>' % (emoji, name, cat))
 
           lines.append('<hr><p style="color:#999;font-size:12px">'
-              '\u6bcf\u65e5 12:00 \u81ea\u52a8\u63a8\u9001 &middot; '
+              '\u5de5\u4f5c\u65e5 13:23 \u81ea\u52a8\u63a8\u9001 &middot; '
               '<a href="%s">\u67e5\u770b\u62a5\u544a</a><br>'
               '\U0001f4a1 \u9875\u9762\u53ef\u80fd\u9700\u8981 1 \u5206\u949f\u5237\u65b0</p>' % base)
 
