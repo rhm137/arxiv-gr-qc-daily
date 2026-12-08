@@ -34,14 +34,24 @@ def main():
 
     data, label = {}, ""
     for cat in CATS:
-        papers, cat_label = run.fetch_category(cat)
+        # RSS 在公告时即翻页（美东 20:00 = 北京约 08:00–09:00），listing 页要晚
+        # 数小时（2026-12 实测北京 17:20 仍未翻）。本地网络 RSS 可用，故 RSS 优先；
+        # RSS 失败再回退 listing（兜底场景不挑时效）。
+        try:
+            papers, cat_label = run._fetch_category_rss(cat)
+        except Exception as e:
+            print(f"  [WARN] RSS path failed for {cat}: {e} — falling back to listing")
+            papers, cat_label = run.fetch_category(cat)
         data[cat] = papers
         label = label or cat_label
         print(f"  {cat}: {len(papers)} papers ({cat_label})")
 
     if label != expected:
-        print(f"[WARN] listing batch {label} != expected {expected} — "
-              f"缓存仍会写入，但 run.py 仅在 label==expected 时才使用它")
+        # 注意：北京上午跑这个脚本时美东还是前一天，expected 算的是前一天的
+        # 标签，而 RSS 已是当天批次（美东昨晚 20:00 公告）——这个 WARN 是正常的，
+        # run.py 在下午消费缓存时美东已是当天，label 会匹配上。
+        print(f"[WARN] fetched batch {label} != ET-today expected {expected} — "
+              f"上午本地抓取时属正常；run.py 仅在 label==其运行时的期望标签时才用缓存")
 
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump({"label": label, "data": data}, f, ensure_ascii=False)
