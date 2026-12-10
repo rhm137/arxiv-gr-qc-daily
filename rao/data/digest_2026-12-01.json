@@ -7,7 +7,7 @@
   "candidates": 41,
   "core": 2,
   "radar": 10,
-  "keyword": 5
+  "keyword": 1
  },
  "papers": [
   {
@@ -275,90 +275,21 @@
  "radar_note": null,
  "keyword": [
   {
-   "id": "2611.39841",
-   "title": "Extrinsic curvature as a source of time-dependent effective dark energy",
-   "cn_title": "外在曲率作为含时有效暗能量之源",
-   "authors": "Abra\\~{a}o J. S. Capistrano, Emanuelly Silva, Rafael C. Nunes, Orlando Luongo, Suresh Kumar",
-   "link": "https://arxiv.org/abs/2611.39841",
-   "source": "gr-qc",
+   "id": "2611.41109",
+   "title": "Geometric selection of a single Weyl sector from symplectic orientation and a local causal record",
+   "cn_title": "由辛定向与局域因果记录几何地选出单一 Weyl 扇区",
+   "authors": "Alexey Sergeevich Osipov, Alexander Mettalinovich Tishin",
+   "link": "https://arxiv.org/abs/2611.41109",
+   "source": "hep-th",
    "categories": [
-    "gr-qc",
-    "astro-ph.CO"
+    "hep-th"
    ],
    "matched_keywords": [
-    "暗能量"
+    "宇称破缺"
    ],
-   "one_liner": "把 Nash-Greene 嵌入的外在曲率弯折函数映射为有效状态方程，用 Planck、DESI DR2 与三类超新星样本检验，常数 w 情形与数据相容但不优于 ΛCDM。",
-   "cn_summary": "Nash-Greene 嵌入方案把四维时空视为高维平直空间的曲面，其外在曲率（弯折函数）可充当几何性的暗能量来源，从而避免引入暗能量流体或标量场。此前该框架只在常数状态方程近似下讨论，弯折函数随尺度因子如何演化、能否被数据区分，都还没有系统检验，而这正是判断该方案是否只是重新参数化 ΛCDM 的关键。\n本文用带源的辅助关系替换真空 Ricci 平坦的 Einstein-Gupta 闭合，使 FLRW 背景只由一个弯折函数 $\\alpha(a)=d\\ln b/d\\ln a$ 描述，并精确对应有效状态方程 $w(a)=[1-2\\alpha(a)]/3$；在线性层面再引入幅度为 $\\beta_0$ 的标量外在响应，产生尺度相关的度规修正。作者用 Planck CMB、DESI DR2 BAO 以及 PantheonPlus、Union3、DES-Dovekie 超新星样本，分别拟合常数 $w$ 与 CPL 的 $w_0w_a$ 两种弯折历史。结果：常数 $w$ 的外在曲率扇区与数据相容，但不优于 ΛCDM；CPL 参数化下数据偏好（摘要在此截断）非平凡的弯折演化。",
-   "cn_review": "【创新点】把嵌入几何的弯折函数与有效状态方程建立精确映射 $w=[1-2\\alpha]/3$，使“几何即暗能量”的方案第一次能以标准 $w_0w_a$ 语言与观测直接对话，并给出线性尺度相关的修正参数 $\\beta_0$。\n【局限性】常数 $w$ 情形不被数据偏好，说明该扇区目前只是 ΛCDM 的再参数化；线性外在响应是现象学引入，缺少从嵌入度规微扰出发的第一性推导，也未讨论该响应对引力波传播与结构增长的独立约束。\n【对 Rao 的意义】属修正引力宇宙学现象学类，方法新意有限，但“几何量直接充当有效暗能量、无需额外自由度”的构造思路与 P2 中 f(Q) 联络方程依赖的讨论同构，可作雷达层跟踪。"
-  },
-  {
-   "id": "2611.40843",
-   "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
-   "cn_title": "DESI 之后的演化暗能量：近邻超新星与 AdS 未来",
-   "authors": "Ioannis D. Gialamas",
-   "link": "https://arxiv.org/abs/2611.40843",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "分析表明 DESI 对演化暗能量的偏好依赖低红移超新星，三年 BAO 加 CMB 仍偏离 ΛCDM，Higgs 型势模型给出 93.8% 后验概率的负势极小值，将导致宇宙最终坍缩。",
-   "cn_summary": "DESI 的 BAO 数据与 CMB、超新星联合拟合近来给出偏离 ΛCDM 的迹象，偏好 $w_0>-1$、$w_a<0$ 的演化暗能量。但这些迹象对超新星样本的低红移截断、参数化形式与先验都很敏感，究竟是数据系统误差还是真实物理，尚无定论；同时演化暗能量若持续下降，其势能是否会出现负值并改变宇宙终局，也是可检验的推论。\n本文用 DESI BAO（一年与三年）、压缩 CMB 数据与 DES-SN5YR 超新星做拟合。发现使用一年 DESI BAO 时，剔除 $z<0.1$ 的超新星会显著削弱对演化暗能量的偏好；而三年 DESI BAO 仅与 CMB 联合就已偏好偏离 ΛCDM。截断参数化与正则标量场模型都能很好拟合联合数据，且不需要 phantom 相。作者进一步考虑带 Higgs 型势的标量场模型以容纳暗能量密度近期下降，在所用数据与先验下，势的负极小值后验概率为 $93.8\\%$，该极小值最终会导致膨胀反转与宇宙坍缩。",
-   "cn_review": "【创新点】把“演化暗能量偏好”拆解到数据子集层面，明确指出低红移超新星截断是偏好强弱的关键开关；并给出可证伪的终局推论——负势极小值概率 $93.8\\%$，把拟合问题转成宇宙学终局问题。\n【局限性】结论强烈依赖数据集组合与先验选择，$93.8\\%$ 是后验概率而非模型比较的贝叶斯因子；Higgs 型势是特设选择，未讨论该势在早期宇宙（暴胀或相变）是否自洽。\n【对 Rao 的意义】现象学类，方法新意有限，但“暗能量密度下降→负势→坍缩”的链条与 P2 中 f(Q) 宇宙学临界点稳定性、以及视界热力学中宇宙学终局（de Sitter 与 AdS 视界）的讨论可对照，属雷达层风向。"
-  },
-  {
-   "id": "2611.41500",
-   "title": "Is Dark Energy Dynamical? A Symbolic Regression Analysis",
-   "cn_title": "暗能量是动力学的吗？符号回归分析",
-   "authors": "Andressa Mouta, Agripino Sousa-Neto, Jailson Alcaniz",
-   "link": "https://arxiv.org/abs/2611.41500",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "用穷举符号回归在物理约束下搜索暗能量密度随红移的解析表达式，按最小描述长度准则，常数解 $X(z)=1$ 仍被偏好，但多种非恒定形式仍与数据相容。",
-   "cn_summary": "近期观测对动力学暗能量的暗示多建立在 $w_0w_a$ 等固定参数化之上，结论可能受函数形式选择的影响。要判断“暗能量是否真的演化”，需要不预设函数形式、直接在数据驱动下搜索解析表达式的非参数方法，并给出复杂度与拟合优度之间的公平权衡。\n本文用穷举符号回归（ESR）研究归一化暗能量密度 $X(z)=\\rho_{\\rm DE}(z)/\\rho_{\\rm DE,0}$ 的红移依赖，在给定的数学算子空间与符号复杂度内系统枚举解析表达式，施加物理动机约束，再用 Ia 型超新星、BAO 与 CMB 数据约束，并以最小描述长度（MDL）原则评估统计性能与复杂度。在所探索的符号空间与 MDL 准则下，常数密度解 $X(z)=1$ 被偏好，同时若干非恒定表达式仍保持观测上可行，说明当前宇宙学数据区分暗能量演化的能力有限。",
-   "cn_review": "【创新点】把符号回归与 MDL 结合用于暗能量密度函数本身（而非 $w(z)$），在“不预设形式”的前提下给出“常数仍最优、但非恒定未被排除”的定量陈述，比单一参数化拟合更诚实。\n【局限性】结论受限于预设的算子空间与复杂度惩罚强度，ESR 搜索到的表达式未必对应任何物理模型；且未纳入 DESI 三年 BAO 全协方差与超新星系统误差，区分能力估计偏保守。\n【对 Rao 的意义】现象学类，方法新意有限，但 MDL 式的“模型复杂度—数据拟合”权衡可作为 P2 中 f(Q) 模型与 ΛCDM 比较时的模型选择工具参考，属雷达层风向。"
-  },
-  {
-   "id": "2611.38207",
-   "title": "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis",
-   "cn_title": "面向 DESI DR2 分析的弱透镜巡天直接测光红移定标",
-   "authors": "Abigail V. Fisher, Johannes U. Lange, Chris Blake, Xinyi Chen, Zihao Chen, Jean Choppin Haudry de Janvry, Sven Heydenreich, Alex Krolewski, Anna Porredon, Rossana Ruggeri, Agne Semenaite, Zhiwei Shao, Arghavan Souki, Yunhe Wang, Wenshuo Xu, Jessica Nicole Aguilar, Steven Ahlen, Alejandro Aviles, Florian Beutler, Davide Bianchi, David Brooks, Aurelio Carnero Rosell, Francisco Javier Castander, Edmond Chaussidon, Todd Claybaugh, Andrei Cuceu, Axel de la Macorra, Biprateep Dey, Peter Doel, Andreu Font-Ribera, Jaime E. Forero-Romero, Enrique Gazta\\~naga, Satya Gontcho A Gontcho, Gaston Gutierrez, Boryana Hadzhiyska, ChangHoon Hahn, Hiram K. Herrera-Alcantar, Klaus Honscheid, Stephanie Juneau, Tanveer Karim, David Kirkby, Anthony Kremin, Ofer Lahav, Claire Lamman, Martin Landriau, Laurent Le Guillou, Alexie Leauthaud, Michael Levi, Marc Manera, Aaron Meisner, Ramon Miquel, John Moustakas, Adam Myers, Seshadri Nadathur, Jeffrey A. Newman, Enrique Paillas, Will Percival, Francisco Prada, Ignasi P\\'erez-R\\`afols, Corentin Ravoux, Graziano Rossi, Lado Samushia, Eusebio Sanchez, Christoph Saulder, David Schlegel, Michael Schubnell, Ma{\\l}gorzata Siudek, Gregory Tarl\\'e, Rajeev Vaisakh, Benjamin Alan Weaver",
-   "link": "https://arxiv.org/abs/2611.38207",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "首次把 DECADE 纳入并更新 HSC Y3、KiDS-Legacy，用 DESI 光谱红移与神经网络重要性权重对四大 stage-III 弱透镜巡天做统一定标，红移偏差不确定度约 $\\sigma_{\\bar z}\\approx0.01$。",
-   "cn_summary": "弱引力透镜是探测暗能量与结构增长的主力手段，但其宇宙学结论高度依赖测光红移的精度：红移分布 $n(z)$ 的偏差会直接偏置宇宙学参数。此前 Lange 等（2026）已用 DESI 光谱红移与神经网络重要性权重为 DES、HSC、KiDS 建立定标框架，但未覆盖 DECADE，且 HSC、KiDS 的数据版本已更新，光谱定标样本也需扩充。\n本文给出 DECADE、DES、HSC、KiDS 四个 stage-III 弱透镜巡天的统一测光红移定标：首次纳入 DECADE，把 HSC 与 KiDS 更新至 HSC Y3 与 KiDS-Legacy 最新公开版本，在光谱定标样本中加入 zCOSMOS-bright 星表，并估计因红移样本选择带来的系统不确定度。所得 $n(z)$ 约束的统计红移不确定度约为 $\\sigma_{\\bar z}\\approx0.01$，为 DESI DR2 的弱透镜宇宙学分析提供统一输入。",
-   "cn_review": "【创新点】把四个 stage-III 巡天放在同一 DESI 光谱定标框架下统一处理，首次纳入 DECADE 并更新至 HSC Y3、KiDS-Legacy，同时显式给出红移样本选择引起的系统误差，这是此前定标工作缺失的一环。\n【局限性】纯观测定标工作，不涉及理论；$\\sigma_{\\bar z}\\approx0.01$ 是统计量级，系统误差（测光零点、星表完备性、样本间相关）的联合传播未在摘要中量化。\n【对 Rao 的意义】纯巡天数据处理，属降权类，与引力热力学、修正引力理论均无直接接口，仅作背景了解。"
-  },
-  {
-   "id": "2611.38373",
-   "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
-   "cn_title": "ACT DR6 与 DESI DR2 之后：能量注入与标度对称作为哈勃张力解决方案",
-   "authors": "Asantha Cooray, Alessandro Melchiorri",
-   "link": "https://arxiv.org/abs/2611.38373",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "用 Planck、ACT DR6、CMB 透镜、DESI DR2 BAO 与 Pantheon+ 比较早期暗能量能量注入与镜像暗区标度对称两种方案，后者在重拟合后可给出 $H_0\\simeq72$–$75\\,\\mathrm{km/s/Mpc}$。",
-   "cn_summary": "哈勃张力——CMB 推断的 $H_0$ 与 SH0ES 本地测量相差约 $5\\sigma$——仍是宇宙学最尖锐的问题之一。解决途径大致两类：在复合前注入能量（早期暗能量）抬高声视界，或引入某种标度对称使各宇宙学观测量协同变换。ACT DR6 与 DESI DR2 的新数据为区分这两类方案提供了更紧的约束，此前少有工作在同一数据组合下公平比较二者。\n本文用 Planck、ACT DR6、CMB 透镜、DESI DR2 BAO 与 Pantheon+，分含与不含 SH0ES 标定两种情形检验两类方案。不含 SH0ES 时，最小热耦合早期暗能量最佳拟合给出 $H_0=69.2\\,\\mathrm{km/s/Mpc}$；在 $H_0=71\\,\\mathrm{km/s/Mpc}$ 处其有效 $\\chi^2$ 比 ΛCDM 极小值高 $16.2$，而轴子型早期暗能量则低 $8.7$；Planck 在 $200\\le\\ell<400$ 的偏振数据贡献了热耦合模型的大部分惩罚。标度对称方案（镜像暗区，$\\alpha$ 与电子质量协同变化）在重拟合宇宙学参数后可容纳 $H_0\\simeq72$–$75\\,\\mathrm{km/s/Mpc}$；在基准 $\\lambda=1.077$ 处，同步与精确复制暗原子模型给出 $12.75\\,\\mathrm{Gyr}$ 的宇宙年龄。",
-   "cn_review": "【创新点】在同一数据组合下并列比较“能量注入”与“标度对称”两条完全不同的解决路径，并定位到 Planck 中低 $\\ell$ 偏振（$200\\le\\ell<400$）是热耦合早期暗能量受罚的主要来源，这一诊断比单纯报 $H_0$ 更有信息量。\n【局限性】标度对称方案需引入镜像暗区与基本常数协同变化，自由度多、先验依赖强；$12.75\\,\\mathrm{Gyr}$ 的宇宙年龄与球状星团年龄下限的张力未讨论；摘要未给出模型比较的贝叶斯证据。\n【对 Rao 的意义】现象学类，方法新意有限，但“基本常数协同变化＋镜像暗区”的构造与 Rao 在研的宇称破缺/手征分配及标量—张量纠缠（P1）在“修改基本常数与暗区耦合”层面有方法上的邻近性，属雷达层风向。"
+   "one_liner": "作者提出一种条件性几何机制：辛商定向加局域有符号面记录，可在不指定电弱规范荷的前提下选出单一 Weyl 载体。",
+   "cn_summary": "费米子为何以不等价的 Lorentz 手征表示出现，表示论本身无法回答；标准模型只是把左手 Weyl 双重态与右手单态作为输入。若能从几何或因果结构推出单一手征扇区的选择，就能为手征费米子谱提供一个独立于规范群的解释，这也是该文动机所在。\n作者构造一条条件性链条：光滑酉可达性与正则特征约化给出四维辛商，其定向在指定的酉与反酉观测者变换下稳定；再独立假设一个局域有符号面记录，具有张量通量密度，并在受限的 pre-Hodge Clifford 三阶算符类中取无导数、相位不变的领头旋量双线性。该双线性具有变分 Dirac 自旋流的张量结构，其 Hodge 对偶为轴矢通量；在领头系数非零与 Lorentz 不变复线性闭合下，得到未来通量型选择条件。摘要在此截断，最终选择定理的完整陈述与证明细节未给出。",
+   "cn_review": "【创新点】把手征扇区选择从表示论输入改写为辛商定向稳定性加局域因果记录的条件性几何机制，并明确将“记录”识别与符号限制标为物理假设，而非定理。\n【局限性】核心识别（旋量双线性=操作记录）与符号限制均为额外假设，且限于受限的 Clifford 三阶算符类与复线性闭合；摘要截断，选择唯一性与否无法核验，与电弱规范荷的衔接完全未涉及。\n【对 Rao 的意义】与 Rao 的宇称破缺引力主线（手征 GW、Nieh–Yan、手征算符分类）在“手征选择从何而来”这一问题上有概念交集，可作手征性起源论证的旁证参考；但该文属量子基础/表示论方向，不含引力热力学或修正引力内容，同领域参考价值有限。"
   }
  ]
 }
