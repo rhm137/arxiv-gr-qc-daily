@@ -7,7 +7,7 @@
   "candidates": 23,
   "core": 3,
   "radar": 4,
-  "keyword": 2
+  "keyword": 1
  },
  "papers": [
   {
@@ -159,38 +159,25 @@
  "radar_note": null,
  "keyword": [
   {
-   "id": "2612.13654",
-   "title": "A model-independent likelihood for the DES 3x2pt analysis",
-   "cn_title": "DES 3x2pt 分析的模型无关似然",
-   "authors": "Marco Raveri, Rojin Bayati, Giulia Campailla, Neel Shah, Kazuya Koyama, Sujeong Lee, Jo\\~ao Rebou\\c{c}as, Ot\\'avio Alves, Agn\\`es Fert\\'e, Joann Jones, Meng-Xiang Lin, Jessica Muir, Judit Prat, Paul Rogozenski, David Sanchez Cid, Jonathan Blazek, Aurelio Carnero Rosell, Anna Porredon, Eusebio Sanchez, Noah Weaverdyck",
-   "link": "https://arxiv.org/abs/2612.13654",
-   "source": "astro-ph.CO",
+   "id": "2612.11890",
+   "title": "3d CFT Bootstrap with Parity Violation",
+   "cn_title": "宇称破缺下的三维 CFT Bootstrap",
+   "authors": "Naveen Balaji Umasankar, Matthew S. Mitchell, David Poland",
+   "link": "https://arxiv.org/abs/2612.11890",
+   "source": "hep-th",
    "categories": [
-    "astro-ph.CO"
+    "hep-th",
+    "cond-mat.stat-mech",
+    "hep-lat",
+    "math-ph",
+    "math.MP"
    ],
    "matched_keywords": [
-    "暗能量"
+    "宇称破缺"
    ],
-   "one_liner": "作者为 DES Y6 3x2pt 构建了只查询距离与场谱的模型无关似然，并证明标准似然假设在非 LCDM 情形下会显著偏置约束。",
-   "cn_summary": "DES Y6 的 3x2pt 分析（宇宙剪切、星系成团、星系—星系透镜的联合）目前依赖官方流程，其似然把可观测量直接写成对特定理论谱的调用，因此换用非 LCDM 模型时难以复用，也容易把模型假设混进数据约束。作者要解决的是：能否把似然与理论模型解耦，同时保持与官方结果一致。\n作者在 Cobaya 中实现了一个模型无关似然，只向理论代码索取距离以及各可观测量所响应的场谱：透镜效应对应 Weyl 势，成团对应密度与速度，内禀排列对应牛顿势。默认设置复现官方流程；在 LCDM 下，模型无关选项不改变后验且速度更快。作者给出一个带成团的暗能量流体的非 LCDM 算例，发现标准似然的假设会显著偏置约束；随后系统检查了后验的整体与分块拟合优度、与定标先验的相容性、最佳测量参数组合以及与 CMB 的一致性。",
-   "cn_review": "【创新点】把 3x2pt 似然从“模型专用”改写为“场谱接口”，并用 LCDM 下后验不变、速度更快来验证等价性；非 LCDM 算例中定量展示了标准似然假设造成的偏置，这是对现有流程假设的直接审计。\n【局限性】模型无关性只到“距离 + 线性/非线性场谱”这一层，仍依赖给定的谱计算与内禀排列模型；非 LCDM 算例只展示一个暗能量流体，未覆盖修改引力中结构增长与引力滑移的一般情形。\n【对 Rao 的意义】属纯观测/数据处理与似然工程，与引力热力学、f(Q)/f(T) 理论构造无直接接口；但若 Rao 日后用 DES 类数据检验修正引力宇宙学，该似然的“场谱接口”思路可作为避免模型假设混入约束的参考。现象学/数据处理类，方法新意有限。"
-  },
-  {
-   "id": "2612.13687",
-   "title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
-   "cn_title": "设计多模态宇宙：由 DESI DR1 LRG 神经重构约束实现 CMB 透镜、星系弱透镜与 kSZ",
-   "authors": "Adrian E. Bayer, Daniel J. Eisenstein, Liam Parker",
-   "link": "https://arxiv.org/abs/2612.13687",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "作者用 LiFT 神经网络从 DESI DR1 LRG 重构初始条件并做 N 体演化，首次给出 DESI 约束实现，其预测物质分布在 Planck PR4 与 ACT DR6 透镜图中以 S/N 16.0 和 19.3 被探测到。",
-   "cn_summary": "约束实现（constrained realization）把特定观测到的星系位置反推为初始条件，再正向演化，从而给出与观测一致的三维物质场，可用于预测其他探针并做联合检验。此前这类工作多基于 SDSS 等较浅巡天，DESI DR1 的 LRG 样本体积更大、红移更高，但尚未有对应的约束实现，因此缺少一个能把 DESI 成团与 CMB 透镜、弱透镜、kSZ 放在同一物质场下比对的对象。\n作者用神经隐式场级重构方法 LiFT 从 DESI DR1 LRG 推断初始条件，跑 N 体模拟得到约束的物质密度与速度光锥，并据此预测 CMB 透镜、星系剪切和 kSZ 速度模板。预测物质分布在 Planck PR4 与 ACT DR6 CMB 透镜图中分别以 S/N 16.0 和 19.3 被探测到；预测收敛场在 $\\ell\\approx150$ 附近与这两张图的相关系数为 $r\\simeq0.15$ 与 $0.27$；HSC Year 3 星系剪切在不同源红移 bin 提供互补探测。",
-   "cn_review": "【创新点】首个基于 DESI DR1 LRG 的约束实现，并用同一物质场同时预测 CMB 透镜、剪切与 kSZ，跨数据集探测信噪比达到 16–19，给出了 DESI 成团与 CMB 透镜在场级而非仅功率谱级的一致性证据。\n【局限性】相关系数 $r\\simeq0.15$–$0.27$ 表明重构只捕捉到大尺度线性部分，非线性与高 $\\ell$ 信息有限；结果依赖 LiFT 的重构先验与 N 体分辨率，摘要未给出系统误差预算。\n【对 Rao 的意义】属巡天数据处理与数值宇宙学，与 Rao 的引力热力学、f(Q)/f(T) 理论构造无直接接口；若关注原初手征谱或修改引力增长，这类场级约束实现可作为未来检验修正引力成团预测的数据侧工具。现象学/数据处理类，方法新意有限。"
+   "one_liner": "该文在无宇称对称的三维 CFT 中建立四个守恒流共形 bootstrap，给出应力张量中心荷与算符间隙的数值界，并与 Chern-Simons-物质理论的大能级展开对比。",
+   "cn_summary": "共形 bootstrap 已在宇称守恒的三维 CFT 中给出强约束，但宇称破缺情形（如 Chern-Simons-物质理论）的交叉方程结构长期缺乏系统处理。这类理论在凝聚态与全息中都有对应，且宇称破缺会引入新的三点结构，因此值得单独分类并推导。\n作者先对四个守恒流的三点结构做完整分类，导出守恒所允许的独立关联子数据与交叉方程，再数值求解得到应力张量中心荷与算符间隙在 conformal-collider 圆盘上的界。为与 Chern-Simons-物质理论对比，他们计算了单个 Dirac 费米子耦合 Abel 规范场在大能级下的 collider 坐标与中心荷，并用四圈结果确定其 singlet 维数；把展开匹配到对偶 Wilson-Fisher 端点后，用 Padé 估计有限能级理论（含 U(1)$_2$ CFT），发现部分估计在温和物理输入后接近 bootstrap 界饱和。",
+   "cn_review": "【创新点】首次系统分类无宇称三维 CFT 中四个守恒流的三点结构与交叉方程，把 bootstrap 界与 Chern-Simons-物质的大能级展开、四圈 singlet 维数直接对接，U(1)$_2$ 的 Padé 估计接近界饱和是具体新结果。\n【局限性】数值界依赖截断假设与“温和物理输入”，饱和判断并非严格证明；四圈展开只对大能级有效，向有限能级外推的误差未系统控制。\n【对 Rao 的意义】同领域参考。宇称破缺 CFT 的守恒流三点结构分类与 Rao 的宇称奇算符分类、Chern-Simons 对比有形式上的邻近性，但属纯 CFT bootstrap 技术，与引力热力学及课题卡无直接接口。"
   }
  ]
 }
