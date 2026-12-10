@@ -37,9 +37,8 @@ RADAR_RULES = [
     (r"teleparallel|f\(T\)|torsion scalar|Nieh[–-]Yan|spin connection|tetrad", "teleparallel/f(T)"),
     (r"f\(Q\)|symmetric teleparallel|nonmetricity|non-metricity|metric-affine", "f(Q)/STG"),
     (r"parity[- ]violation|Chern[–-]Simons|birefringence|chiral gravitational|gravitational wave polarization|cosmic birefringence|circular polarization", "宇称破缺引力"),
-    (r"mimetic|DHOST|Horndeski|cuscuton|scalar[–-]tensor", "mimetic/标量-张量"),
+    (r"DHOST|Horndeski|cuscuton|scalar[–-]tensor", "标量-张量"),
     (r"ELKO|Elko|mass[ -]dimension[ -]one", "Elko/特殊旋量"),
-    (r"baryogenesis|leptogenesis|baryon asymmetry|lepton asymmetry", "引力重子/轻子生成"),
     (r"Kaluza[–-]Klein|dimensional reduction|compactification", "高维统一"),
     (r"modified gravity|f\(R\)|dark energy|inflation|quintessence|Ostrogradsky|strong coupling|degrees of freedom|ghost|stability", "修正引力宇宙学一般项"),
 ]
@@ -305,7 +304,8 @@ def main() -> int:
         c["relation"] = s.get("relation", "none")
         c["radar_fields"] = radar_fields_of(c)
         # 核心方向补偿：关键词层已确认属于 Rao 核心几何方向的论文 +1（封顶 10）
-        if any(t in ("非黎曼几何/挠率", "Elko") for t in c.get("ktags", [])):
+        # （Elko 已降为外围方向，不再享受此补偿）
+        if any(t in ("非黎曼几何/挠率",) for t in c.get("ktags", [])):
             c["llm_score"] = min(10.0, c["llm_score"] + 1.0)
     candidates.sort(key=lambda c: (-c["llm_score"], -c["kscore"]))
 
