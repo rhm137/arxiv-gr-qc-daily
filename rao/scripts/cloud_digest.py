@@ -186,7 +186,7 @@ GROUP_SYS = """你是理论物理研究助手，为做修正引力与引力热�
 def select_keywords(listing_papers: list[dict], cfg: dict, exclude_ids: set) -> list[dict]:
     """从当日全部新上线论文中按用户关键词捞名词推荐（确定性匹配，不用模型）。"""
     keywords = cfg.get("keywords", [])
-    kmax = int(cfg.get("keyword_max", 5))
+    kmax = int(cfg.get("keyword_max", 5))   # 0 或负数 = 不设上限
     if not keywords:
         return []
     hits = []
@@ -198,7 +198,9 @@ def select_keywords(listing_papers: list[dict], cfg: dict, exclude_ids: set) -> 
         matched, in_title = [], False
         for kw in keywords:
             label = kw.get("label", "")
-            terms = [label] + [m for m in kw.get("match", []) if m != label]
+            # match 列表非空时只按 match 匹配，label 仅用于展示（防止 f(T) 这类裸标签误伤）；
+            # match 为空时退回用 label 本身匹配（向后兼容旧配置）
+            terms = [m for m in kw.get("match", []) if m != label] or [label]
             for t in terms:
                 tl = t.lower()
                 if tl in title_l:
@@ -211,7 +213,7 @@ def select_keywords(listing_papers: list[dict], cfg: dict, exclude_ids: set) -> 
         if matched:
             hits.append({**p, "matched_keywords": sorted(set(matched)), "_title_hit": in_title})
     hits.sort(key=lambda p: (not p["_title_hit"], p["id"]))
-    return hits[:kmax]
+    return hits if kmax <= 0 else hits[:kmax]
 
 
 def chunks(lst: list, n: int):
