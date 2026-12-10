@@ -11,14 +11,8 @@
   "core_min_score": 7,
   "radar_max": 10,
   "radar_min_score": 4,
-  "keyword_max": 5,
+  "keyword_max": 0,
   "keywords": [
-    {
-      "label": "暗能量",
-      "match": [
-        "dark energy"
-      ]
-    },
     {
       "label": "宇称破缺",
       "match": [
@@ -32,8 +26,32 @@
     {
       "label": "Kaluza-Klein",
       "match": [
+        "kaluza-klein",
         "kaluza–klein",
         "kaluza klein"
+      ]
+    },
+    {
+      "label": "远平行引力",
+      "match": [
+        "teleparallel"
+      ]
+    },
+    {
+      "label": "f(T)",
+      "match": [
+        "f(t) gravity",
+        "f(t) teleparallel",
+        "f(t) theor",
+        "f(t) cosmolog"
+      ]
+    },
+    {
+      "label": "f(Q)",
+      "match": [
+        "f(q) gravity",
+        "f(q) theor",
+        "f(q) cosmolog"
       ]
     }
   ],
