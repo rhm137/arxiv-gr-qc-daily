@@ -38,11 +38,11 @@ FEEDS = {
 # (正则, 权重, 标签) —— 命中 title+abstract 即加分
 KEYWORD_RULES = [
     (r"teleparallel|f\(T\)|f\(Q\)|nonmetricity|non-metricity|symmetric teleparallel|metric-affine|Nieh[–-]Yan|spin connection|tetrad|torsion", 6, "非黎曼几何/挠率"),
-    (r"ELKO|mass[ -]dimension[ -]one|Elko", 6, "Elko"),
+    (r"ELKO|mass[ -]dimension[ -]one|Elko", 1, "Elko"),
     (r"horizon thermodynamic|apparent horizon|Misner[–-]Sharp|Kodama|unified first law|first law of (black hole|horizon)|generalized second law|Wald entropy|Noether charge|Iyer[–-]Wald|covariant phase space|black hole chemistry|P[–-]V critical|Jacobson|entanglement entropy|Page curve|island|generalized entropy|Rényi|Renyi|Hawking temperature|Unruh|thermal (state|propert)|surface gravity", 5, "引力热力学"),
     (r"parity[- ]violation|birefringence|Chern[–-]Simons|circular polarization|helicity|chiral gravitational|gravitational wave polarization|cosmic birefringence", 5, "宇称破缺/双折射"),
-    (r"Hamiltonian|constraint (algebra|analysis)|Ostrogradsky|strong coupling|strong-coupling|ghost|degrees of freedom|stability|second order action|kinetic matrix|degeneracy", 3, "自由度/稳定性"),
-    (r"inflation|primordial|cosmological perturbation|mimetic|baryogenesis|leptogenesis|dark energy|de Sitter thermodynamics|curvaton|reheating", 3, "宇宙学"),
+    (r"Hamiltonian|constraint (algebra|analysis)|Ostrogradsky|strong coupling|strong-coupling|ghost|degrees of freedom|stability|second order action|kinetic matrix|degeneracy", 2, "自由度/稳定性"),
+    (r"inflation|primordial|cosmological perturbation|dark energy|de Sitter thermodynamics|curvaton|reheating", 3, "宇宙学"),
     (r"modified gravity|modified theories of gravity|higher[ -]derivative gravity|Gauss[–-]Bonnet|f\(R\)|scalar[–-]tensor|Horndeski|DHOST", 3, "修正引力"),
     (r"black hole|gravitational wave|CMB|Bogoliubov|quantum field theory in curved|curved spacetime|Kaluza[–-]Klein|holograph|AdS/CFT|Gaussian state|entanglement", 2, "背景相关"),
 ]
