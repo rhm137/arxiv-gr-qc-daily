@@ -274,39 +274,39 @@
  "radar_note": null,
  "keyword": [
   {
-   "id": "2612.05125",
-   "title": "Can Relativistic Averaging Mimic Dark Energy? Light Propagation and Late-Time Tests of Buchert Scaling Cosmologies",
-   "cn_title": "相对论平均能模拟暗能量吗？Buchert 标度宇宙中的光传播与晚期检验",
-   "authors": "Zahra Davari, Stephen Appleby",
-   "link": "https://arxiv.org/abs/2612.05125",
-   "source": "astro-ph.CO",
+   "id": "2612.06235",
+   "title": "Testing parity-odd trace anomalies with conformal three-point functions",
+   "cn_title": "用共形三点函数检验宇称奇异的迹反常",
+   "authors": "Claudio Corian\\`o, Stefano Lionetti",
+   "link": "https://arxiv.org/abs/2612.06235",
+   "source": "hep-th",
    "categories": [
-    "astro-ph.CO"
+    "hep-th"
    ],
    "matched_keywords": [
-    "暗能量"
+    "宇称破缺"
    ],
-   "one_liner": "用宇宙钟、PantheonPlus 与角向 BAO 检验 Buchert 标度解，发现约束对平均动力学到光锥观测量之间的映射方式高度敏感。",
-   "cn_summary": "Buchert 平均框架中，运动学反作用 $\\mathcal{Q}$ 与平均曲率可以按标度律演化，从而在无需暗能量的情况下产生加速膨胀；但平均动力学并不直接对应光锥上的观测量，必须借助\"模板度规\"把平均量映射为红移—距离关系。不同文献提出的映射方案彼此并不等价，而此前很少有工作系统比较这些方案对观测约束的影响，这直接决定\"相对论平均能否替代暗能量\"这一问题的可信度。\n作者考虑 $\\mathcal{Q}$ 与平均曲率按标度指数 $n$ 耦合演化的解，比较三种光传播方案：(I) Larena 等 (2009) 的演化曲率模板度规；(II) 曲率匹配模板度规；(III) Räsänen (2009) 的统计均匀性方案。结果显示方案 (I) 无法回到 $n=-2$ 的开 FLRW 几何极限，而 (II)、(III) 能重现对应的 FLRW 红移与距离关系。联合宇宙钟、PantheonPlus 超新星与角向 BAO 数据，得到 $n=-0.68\\pm0.26$ (I)、$-0.65\\pm0.27$ (II)、$-0.36\\pm0.35$ (III)：前两种方案以 $2.4$–$2.6\\sigma$ 排除 $n=0$，而统计均匀性方案与 $n=0$ 相容，三者最小 $\\chi^2$ 相当。",
-   "cn_review": "【创新点】首次把三种光传播模板放在同一数据组合下横向比较，并明确指出方案 (I) 连 $n=-2$ 的开 FLRW 极限都无法恢复——这是一个干净的反例，说明该模板度规在几何上不自洽，而非仅仅是拟合优劣问题。\n【局限性】结论完全依赖模板度规这一人为构造，Buchert 平均本身并未给出唯一的光传播 prescription；且 $n$ 的约束与 $\\Lambda$CDM 的对比仅停留在 $\\chi^2$ 相当，未做模型选择或系统误差预算。\n【对 Rao 的意义】属修正引力宇宙学现象学拟合类，方法新意有限，但\"平均/背景量与光锥观测量之间的映射不唯一\"这一点与 Rao 在 FRW 视界热力学中关心的表观视界、Misner–Sharp 能量定义歧义同构，可作为\"定义依赖\"的类比案例。"
+   "one_liner": "作者在动量空间计算 $\\langle JJT\\rangle$ 与 $\\langle TTT\\rangle$ 并保留接触项，发现共形对称性要求规范与引力 Pontryagin 系数同时为零，即共形三点函数不支持宇称奇异的迹反常。",
+   "cn_summary": "四维共形场论中，迹反常的宇称偶部分（$a$、$c$ 系数）已由 $\\langle TTT\\rangle$ 等三点函数牢固确定，而宇称奇部分——规范与引力 Pontryagin 密度——是否可作为合法的迹反常项长期存在争议。此前讨论多在分离点（separated points）层面进行，接触项被丢弃，而反常作为局部量恰恰可能藏在接触项里，因此需要一套保留接触项的动量空间检验。\n\n作者在动量空间计算 $\\langle JJT\\rangle$ 与 $\\langle TTT\\rangle$，显式保留在分离点不可见的接触项，并逐项核对特殊共形 Ward 恒等式。对 $\\langle JJT\\rangle$，Ward 恒等式的纵向分量要求规范反常系数必须为零；对 $\\langle TTT\\rangle$，引力反常同时进入迹 Ward 恒等式与特殊共形 Ward 恒等式，两者自洽要求引力系数同样为零。结论是：在其分析假设下，共形三点函数无法容纳宇称奇异的迹反常。",
+   "cn_review": "【创新点】关键新意在于不丢弃接触项，把检验放到动量空间三点函数层面，从而把“宇称奇迹反常是否与共形对称相容”从分离点讨论推进到含接触项的 Ward 恒等式约束，并给出规范、引力两个系数都必须为零的明确结论。\n\n【局限性】结论依赖所采用的动量空间三点函数假设与接触项分类方案，摘要未说明是否穷尽所有允许的接触项结构，也未讨论与已知全息或微扰计算中宇称奇迹反常结果的关系；因此“不能支持”应理解为在该框架内的否定，而非普遍不可能性定理。\n\n【对 Rao 的意义】与 Rao 的宇称破缺引力主线（Nieh–Yan、Chern–Simons、Pontryagin 型宇称奇项）直接相关：若宇称奇迹反常被共形对称排除，则构造宇称奇引力作用量时对反常抵消与手征分配的预期需相应调整。属同领域参考，方法（动量空间 Ward 恒等式 + 接触项）可迁移到 P1 的宇称奇算符分类讨论。"
   },
   {
-   "id": "2612.06282",
-   "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
-   "cn_title": "用运动学 Sunyaev-Zel'dovich 效应与快速射电暴追踪重子",
-   "authors": "Alina Sabyr, Simone Ferraro, Boryana Hadzhiyska",
-   "link": "https://arxiv.org/abs/2612.06282",
-   "source": "astro-ph.CO",
+   "id": "2612.05745",
+   "title": "Twisted Dirac Zero Modes on the Canonical Bundle of CP1xCP2 and the Fermions of One Generation",
+   "cn_title": "CP1×CP2 典范丛上的扭曲 Dirac 零模与一代费米子",
+   "authors": "Kirill Krasnov",
+   "link": "https://arxiv.org/abs/2612.05745",
+   "source": "hep-th",
    "categories": [
-    "astro-ph.CO",
-    "astro-ph.GA"
+    "hep-th",
+    "math.DG"
    ],
    "matched_keywords": [
-    "暗能量"
+    "Kaluza-Klein"
    ],
-   "one_liner": " forecast 表明 kSZ 与 FRB 色散量在 DESI 类巡天交叉关联中互补：kSZ 强在小尺度，FRB 强在大尺度与交叉谱。",
-   "cn_summary": "宇宙重子的一半左右至今未被直接观测到，通常认为以温热星系际介质形式弥散在星系周围。运动学 Sunyaev-Zel'dovich 效应 (kSZ) 与快速射电暴 (FRB) 的色散量 DM 都正比于自由电子柱密度，是直接追踪重子的两条独立途径，但二者在尺度依赖上的互补性此前缺乏定量 forecast。\n作者在实空间与 Fourier 空间分别构造 kSZ 与 FRB 相对大尺度结构的交叉关联，以 DESI 类巡天为背景，考虑 Simons Observatory 的 kSZ 预期约束，以及 $N^{\\rm tot}_{\\rm FRB}=10^{2}/10^{3}/10^{4}/10^{5}$、噪声 $\\sigma_{\\rm FRB}=100/200/300\\ \\mathrm{pc/cm^{3}}$ 的多种 FRB 样本情景。他们计算了堆叠在星系位置上的光学深度 $\\tau$ 以及角交叉功率谱 $C_\\ell^{\\tau g}$ 的 forecast，发现多数配置下 kSZ 在小尺度表现更好，而 FRB 在大尺度与交叉关联中给出更紧的约束。",
-   "cn_review": "【创新点】把 kSZ 与 FRB 放在同一 forecast 框架下按尺度分工比较，并给出 FRB 样本量与噪声的具体扫描网格，为未来巡天联合分析提供了可操作的配置参考。\n【局限性】纯 forecast，未使用真实数据；FRB 的宿主星系贡献、DM 的宇宙学部分与星系际部分分离等系统误差未在摘要中体现，且结果依赖 DESI 类星系样本的偏置假设。\n【对 Rao 的意义】纯观测/数据处理类，与 Rao 的引力热力学与修正引力理论主线无直接接口；仅在其关注的\"重子分布与大尺度结构\"背景层面有参考价值。"
+   "one_liner": "Krasnov 在八维 Calabi–Yau 流形 $K_{CP^1\\times CP^2}$ 上用等变线丛扭曲 Dirac 算子，求出全部 $L^2$ 零模核，并把每个零模对应到零截面 $CP^1\\times CP^2$ 上的上同调类，从而实现一代标准模型费米子。",
+   "cn_summary": "Kaluza–Klein 纲领中，四维无质量费米子对应内空间 Dirac 算子的零模，因此“内空间选什么、扭曲怎么选”直接决定能得到哪些标准模型表示。在已知的完整 cohomogeneity-one 特殊和乐流形里，$K_{CP^1\\times CP^2}$ 是唯一等距群为 $SU(3)\\times U(2)$（至有限商）的流形，这使它成为自然的候选内空间。\n\n作者用由两个整数 $(k,l)$ 决定的等变线丛扭曲 $K_{CP^1\\times CP^2}$ 上的 Dirac 算子，取调和曲率的不变联络，对每个扭曲求出完整的 $L^2$ 核，并把每个零模与零截面 $CP^1\\times CP^2$ 上的一个上同调类对应。借助 Borel–Weil 定理与 Serre 对偶，$SU(3)$、$SU(2)$ 的标准模型表示（$\\mathbb{C}^3$、$\\mathbb{C}^2$ 的外幂）正是 $CP^2$、$CP^1$ 上线丛的上同调群，这解释了为何一代费米子能作为零模出现；摘要末尾提到中心特征标（central character）的进一步约束。",
+   "cn_review": "【创新点】把“一代费米子”落实为具体八维特殊和乐流形上扭曲 Dirac 算子的完整 $L^2$ 零模核，并用 Borel–Weil/Serre 对偶给出零模与 $CP^2$、$CP^1$ 线丛上同调类的逐一同构，比一般性的指标定理计数更具体。\n\n【局限性】只处理费米子零模与表示匹配，未涉及规范玻色子、希格斯、代间重复与 Yukawa 结构；扭曲参数 $(k,l)$ 与三代及手征性的对应、以及四维有效理论是否无异常，摘要均未体现。\n\n【对 Rao 的意义】属高维统一/KK 雷达方向，与 Rao 的 Kaluza–Klein 与高维宇称破缺研究线相邻：其“内空间等距群 = 规范群、零模 = 上同调类”的构造可作为高维降维与表示匹配的参考模板，但与当前 P1–P5 课题卡无直接接口。"
   }
  ]
 }
