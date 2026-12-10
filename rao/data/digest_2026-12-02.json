@@ -7,7 +7,7 @@
   "candidates": 22,
   "core": 2,
   "radar": 7,
-  "keyword": 3
+  "keyword": 1
  },
  "papers": [
   {
@@ -209,56 +209,22 @@
  "radar_note": null,
  "keyword": [
   {
-   "id": "2612.00053",
-   "title": "Reconstructing a Born--Infeld scalar for unified dark matter and dark energy",
-   "cn_title": "为统一暗物质与暗能量重构 Born–Infeld 标量",
-   "authors": "Ioannis Pantos, Leandros Perivolaropoulos, Shashank Shekhar Pandey",
-   "link": "https://arxiv.org/abs/2612.00053",
-   "source": "gr-qc",
+   "id": "2612.00123",
+   "title": "Heat kernel approach to the ultraviolet structure of Yang-Mills theories with universal extra dimensions",
+   "cn_title": "用热核方法研究具普适额外维的 Yang-Mills 理论的紫外结构",
+   "authors": "J. A. Ahuatzi-Avenda\\~no, A. J. Correa-Le\\'on, H. Novales-S\\'anchez, A. Sierra-Mart\\'inez, J. J. Toscano",
+   "link": "https://arxiv.org/abs/2612.00123",
+   "source": "hep-th",
    "categories": [
-    "gr-qc",
-    "astro-ph.CO"
+    "hep-th",
+    "hep-ph"
    ],
    "matched_keywords": [
-    "暗能量"
+    "Kaluza-Klein"
    ],
-   "one_liner": "论文用 $c_s^2=1-2X/\\alpha$ 的线性关系筛选 Born–Infeld 标量，重构 $f(\\phi)$ 与 $V(\\phi)$，并给出 $c_s^2<7.8\\times10^{-7}$ 的 95% 上限。",
-   "cn_summary": "统一暗扇区模型必须同时满足两个条件：背景压强为负，且密度扰动能够增长。标准 quintessence 类模型的声速接近光速，无法形成结构；而单纯的压力为零尘埃又无法驱动加速膨胀。因此，如何构造一个声速自然很小的标量场，是统一暗物质与暗能量的核心难点。\n\n本文研究 Born–Infeld 型拉氏量 $\\mathcal{L}=-f(\\phi)\\sqrt{1-2X/\\alpha}-V(\\phi)$，其静止系声速满足 $c_s^2=1-2X/\\alpha$。作者指出，这一线性关系正是选择平方根动能项的自然判据：当 $c_s\\ll1$ 时，动能项近似表现为无压物质，而势能项提供负压。作者给出了从物理上允许的膨胀史与声速史反解 $f$ 与 $V$ 的重构方法，并处理了两种流体分别守恒的情形；随后将其应用于晚期距离数据与增长数据。作者考察了两类情形：一类是声速为常数、膨胀史灵活可调；另一类是最小模型，即 $f$ 与 $V$ 均为常数，此时在 $c_s^2\\ll1$ 下 $c_s\\propto a^3$。在把星系速度等同于标量流速度的假设下，95% profile-likelihood 上限为 $c_s^2<7.8\\times10^{-7}$、$c_s^2(z=0)<4.5\\times10^{-6}$；若星系改为跟随一个独立演化的无压分量，则约束会相应放宽。",
-   "cn_review": "【创新点】把 $c_s^2=1-2X/\\alpha$ 这一线性关系当作筛选平方根动能项的原则，并给出从膨胀史与声速史反解 $f$、$V$ 的完整重构流程，比常见的“先设势再拟合”做法更具结构性；最小模型 $c_s\\propto a^3$ 是一个可证伪的硬预言。\n\n【局限性】约束强烈依赖“星系速度即标量流速度”这一识别，摘要已显示换成独立无压分量后结果会变，说明上限并非模型无关；重构只在背景与线性扰动层面进行，未讨论非线性成团、强耦合或 $c_s\\to0$ 时的量子不稳定性。\n\n【对 Rao 的意义】现象学类，方法新意有限，但“用声速史反解拉氏量”的重构思路可迁移到 f(Q)/f(T) 统一暗扇区模型中检验其有效声速；与 P2（f(Q) 宇宙学 P-V 临界点）无直接交集，属同领域参考。"
-  },
-  {
-   "id": "2612.00370",
-   "title": "Bridging Galaxy Formation and Cosmology: Infusing Empirical Knowledge from Galaxy Properties into Priors on $3\\times 2$-point Analyses",
-   "cn_title": "连接星系形成与宇宙学：将星系经验知识注入 $3\\times2$ 点分析的先验",
-   "authors": "Zhengyangguang Gong, Andr\\'{e}s N. Salcedo, Jo\\~ao Rebou\\c{c}as, Fabian Hervas-Peters, Dhayaa Anbajagane, Tim Eifler",
-   "link": "https://arxiv.org/abs/2612.00370",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "论文用 UniverseMachine 与 Balrog 合成测光构造线性星系偏置 $b_1$ 的物理先验，在 DES Y6 lens-equal-source 预言中压缩了 $3\\times2$ 点分析的系统误差。",
-   "cn_summary": "标准 $3\\times2$ 点宇宙学分析把星系样本当作大尺度结构的直接示踪物，但星系与暗物质场之间的联系极其复杂，线性偏置 $b_1$ 等参数只能靠宽先验或自校准处理，构成主要理论系统误差之一。降低这类建模不确定性，对下一代巡天的暗能量约束精度至关重要。\n\n本文把 UniverseMachine 的经验星系形成预言与 Balrog 合成测光注入耦合起来，构造 $b_1$ 的物理信息先验，以准确刻画成团与选择效应。作者将该方法用于未来 DES Year 6 的 lens-equal-source 分析预言：这一范式不再把星系分成前景透镜与背景源两类样本，从而减少系统参数化。在 CoCoA 框架内，作者发现采用无信息先验的 lens-equal-source 范式已与标准 $3\\times2$ 点分析相当；而加入物理信息先验后，参数约束进一步收紧，说明经验星系形成知识可以替代部分自校准自由度。",
-   "cn_review": "【创新点】把星系形成的经验预言（UniverseMachine）与测光注入（Balrog）结合成 $b_1$ 先验，并首次在 lens-equal-source 范式下做 DES Y6 预言，用外部物理知识替代内部自校准自由度。\n\n【局限性】先验本身依赖 UniverseMachine 的星系形成模型与 Balrog 对 DES 成团与选择的保真度，模型误差被“先验化”而非消除；结论是 forecast 而非实测，lens-equal-source 的假设在真实数据中是否成立尚未检验。\n\n【对 Rao 的意义】纯巡天数据处理与预报，属降权类，与引力热力学、修正引力理论均无方法交集；仅可作为了解 DES Y6 暗能量约束预期精度的背景参考。"
-  },
-  {
-   "id": "2612.00497",
-   "title": "Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration",
-   "cn_title": "Gandalf——为测光红移定标而模拟星系巡天传递函数",
-   "authors": "Patrick Gebhardt, Justin Myles, Daniel Gruen, Spencer Everett, Luca Tortorelli, Silvan Fischbacher, Gary M. Bernstein, Yin Boyan, Eric M. Huff, Nikolay Kuropatkin, Yuanyuan Zhang, Michel Aguena, Alex Alarcon, Sahar Allam, David Bacon, David Brooks, David L. Burke, Ryan Camilleri, Jorge Carretero, Luiz N. da Costa, Tamara Davis, Juan De Vicente, Shantanu Desai, Juan Garcia-Bellido, Giulia Giannini, Devon L. Hollowood, Klaus Honscheid, Ofer Lahav, Jennifer L. Marshall, Juan Mena-Fern\\'andez, Ramon Miquel, Andr\\'es A. Plazas Malag\\'on, Simon Samuroff, Eusebio Sanchez, David Sanchez Cid, Ignacio Sevilla-Noarbe, Eric Suchyta, Molly E. C. Swanson, Vinu Vikram, Noah Weaverdyck, Philip Wiseman",
-   "link": "https://arxiv.org/abs/2612.00497",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "论文提出机器学习模拟器 Gandalf，高效复现 Balrog 合成源注入目录，用于测光红移与弱透镜信号的传递函数定标。",
-   "cn_summary": "星系巡天的传递函数把内禀星系性质映射到观测测光，它通过选择偏置与观测条件依赖的测量效应影响样本，是弱透镜信号定标与测光红移分布推断的关键环节。DES 发展的 Balrog 技术把深场星系注入图像再走一遍测光管线，得到同时带“真值”与“观测值”的目录，但计算代价极高，难以扩展到未来大巡天。\n\n本文提出 Gandalf：一个机器学习模拟器，通过学习 Balrog 注入流程的输入—输出映射，快速生成类 Balrog 目录。作者将其用于刻画星系巡天传递函数，以定标测光红移与透镜信号。摘要未给出模拟精度、加速倍数或对宇宙学参数约束的具体影响数字，仅说明其目标是替代昂贵的逐图注入重处理，使传递函数定标可随巡天规模线性扩展。",
-   "cn_review": "【创新点】用 ML 代理模型替代 Balrog 的逐图注入—重处理流程，把传递函数定标从计算瓶颈变成可扩展步骤，思路直接且工程价值明确。\n\n【局限性】摘要未给出模拟器相对 Balrog 的精度指标（如红移分布偏差、选择函数残差）与加速比，也未说明训练集外推（新观测条件、新滤光片）的可靠性；本质是数据处理工具，不触及宇宙学模型。\n\n【对 Rao 的意义】纯巡天数据处理与探测器系统学，属降权类，与 Rao 的引力热力学、修正引力及宇称破缺研究线无交集；仅作背景了解。"
+   "one_liner": "用热核与 Barvinsky-Vilkovisky 展开计算 n 个平坦额外维下纯 Yang-Mills 单圈有效作用，给出 KK 对 Seeley-DeWitt 系数至 $a_3$ 的贡献，并发现真空能因 zeta 函数平凡零点抵消 Gamma 极点而有限。",
+   "cn_summary": "额外维模型（尤其 UED）中，KK 塔对有效作用的高能贡献是判断模型可重整性、真空能与紫外完备性的关键。已有工作多停留在单圈有效势或简单截断，缺少对一般平坦 n 维内部空间下规范场热核系数的系统展开，特别是 $a_2$、$a_3$ 阶的 KK 求和结构。本文用非局域协变 Barvinsky-Vilkovisky 展开处理纯 Yang-Mills 单圈泛函行列式，把标准模与 KK 模的量子涨落一并纳入，用维数正规化后取紫外极限，回到 Schwinger-DeWitt 展开。作者显式计算了 KK 塔对 Seeley-DeWitt 系数直到 $a_3(x)$ 的局域贡献，发现除恒为零的 $a_1(x)$ 外各阶系数都获得非平凡局域修正；真空能密度中 Gamma 函数极点被 Riemann zeta 函数的平凡零点抵消，因而有限，作者将其与 Casimir 效应类比，并对更高阶作定性讨论。",
+   "cn_review": "【创新点】把 Barvinsky-Vilkovisky 非局域展开系统用于 UED 规范场，给出 KK 塔对 $a_2$、$a_3$ 的显式局域贡献，并指出真空能有限性来自 zeta 平凡零点对 Gamma 极点的抵消，这一机制比常见的截断求和更干净。【局限性】只处理纯 Yang-Mills 与平坦内部空间，未含费米子、标量或曲率修正；$a_3$ 以上仅定性，维数正规化下 zeta 正则化的物理诠释（是否等价于 Casimir 能）未严格证明。【对 Rao 的意义】属高维统一雷达方向，与 Rao 的 Kaluza-Klein 宇称破缺统一线有方法交集：热核系数与 zeta 正则化技巧可迁移到高维算符的宇称奇项分类，但与引力热力学、f(Q)/NYTG 主线无直接接口。"
   }
  ]
 }
