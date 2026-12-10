@@ -18,6 +18,23 @@
       "match": [
         "dark energy"
       ]
+    },
+    {
+      "label": "宇称破缺",
+      "match": [
+        "parity violation",
+        "parity violating",
+        "parity-violating",
+        "parity-odd",
+        "parity odd"
+      ]
+    },
+    {
+      "label": "Kaluza-Klein",
+      "match": [
+        "kaluza–klein",
+        "kaluza klein"
+      ]
     }
   ],
   "ds_model_score": "deepseek-chat",
