@@ -7,7 +7,7 @@
   "candidates": 20,
   "core": 5,
   "radar": 9,
-  "keyword": 3
+  "keyword": 0
  },
  "papers": [
   {
@@ -302,58 +302,5 @@
   }
  ],
  "radar_note": null,
- "keyword": [
-  {
-   "id": "2611.32861",
-   "title": "Lensing ratios as a geometric probe of dark energy in the LSST and Simons Observatory era",
-   "cn_title": "透镜比值作为暗能量的几何探针：LSST 与 Simons Observatory 时代",
-   "authors": "Judit Prat, Carles S\\'anchez",
-   "link": "https://arxiv.org/abs/2611.32861",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "该文证明星系-CMB 与星系-星系透镜比值在窄红移bin下是纯几何量，LSST Y10 可测到 1.0% 精度、总信噪比 360，并使 CMB+SNe+BAO 的 $w_0$-$w_a$ 品质因子提升 15%。",
-   "cn_summary": "宇宙学距离测量通常依赖标准烛光（SNe Ia）或标准尺（BAO），二者都有系统误差与标定循环问题。同一批前景星系周围的星系-CMB 透镜与星系-星系透镜之比，原则上只含距离比、不含功率谱振幅与星系偏置，因此可延伸到复合时期而不需标定；但此前缺少对\"几何极限\"成立条件的系统刻画与端到端误差预算。\n本文先定义透镜比值（LR）成为几何量的条件：前景红移分布足够窄，且内禀排列与透镜放大效应被控制；随后建立端到端优化框架，代入 LSST Y10 与 Simons Observatory 的误差。预报给出单个比值的中位精度 1.0%、总信噪比 360。将 LR 作为独立几何探针加入 CMB+SNe Ia+BAO 联合数据后，在边缘化系统误差的情况下 $w_0$-$w_a$ 品质因子提升 15%，并支持留一法检验（逐一去掉某一探针检验一致性）。",
-   "cn_review": "【创新点】把\"透镜比值是几何量\"从定性说法推进为带明确成立条件的可观测量，并首次给出 LSST Y10 + SO 的端到端误差预算（1.0% 中位精度、SNR 360、FoM +15%），留一法一致性检验的设计也比单纯加数据更有诊断力。\n【局限性】几何性依赖窄红移 bin 与内禀排列、放大效应的控制，这些系统误差在真实数据中难以完全边缘化；结果全为预报，未用真实数据检验；对 $w_0$-$w_a$ 的提升仅 15%，属辅助而非决定性探针。\n【对 Rao 的意义】纯观测预报类，方法新意有限，与引力热力学及修正引力理论构造无直接接口；仅在需要\"暗能量观测约束现状\"背景时可作雷达层参考。"
-  },
-  {
-   "id": "2611.31273",
-   "title": "Magnetar driven Dainotti relation with up to 56\\% reduced uncertainties: probing the Expansion History of the Universe",
-   "cn_title": "磁星驱动的 Dainotti 关系：不确定度降低至多 56%，探测宇宙膨胀史",
-   "authors": "Konstantinos F. Dialektopoulos, Aleksander {\\L}ukasz Lenart, Maria Giovanna Dainotti, Jackson Levi Said, Nissim Fraija",
-   "link": "https://arxiv.org/abs/2611.31273",
-   "source": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO",
-    "astro-ph.HE"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "该文用磁星自转能损模型筛选的 23 个长 GRB（M23）标定 Dainotti 关系，内禀弥散比质量切割样本小约 41%，并在 $z\\sim2$–6 区间约束平坦 $\\Lambda$CDM 膨胀史。",
-   "cn_summary": "$H_0$ 张力与 DESI 的动力学暗能量迹象促使人们把距离阶梯延伸到 SNe Ia 与宇宙钟（CC）覆盖不足的 $z\\sim2$–6。长 GRB 的 X 射线平台辐射经二维 Dainotti 关系（平台结束时间与平台光度）标准化后可作距离指示器，但样本筛选长期依赖光变曲线质量切割，物理动机不足。\n本文比较两个样本：质量切割的 P50（50 个 GRB）与要求磁星自转能损模型在统计上优于 Willingale 参数化的 M23（23 个 GRB）。Dainotti 关系分别锚定到 Master SNe Ia 汇编与宇宙钟，再通过 MCMC 进入平坦 $\\Lambda$CDM 联合推断。结果显示 GRB 数不到 P50 一半的 M23 内禀弥散反而小约 41%，不确定度最多降低 56%，两样本给出的宇宙学结果几乎一致，说明物理动机筛选优于纯质量切割。",
-   "cn_review": "【创新点】用\"磁星模型是否统计占优\"作为 GRB 样本筛选判据，替代传统光变质量切割，并以弥散减小约 41%、不确定度降低至多 56% 给出定量证据，这是样本构造层面的实质改进而非又一轮参数拟合。\n【局限性】M23 仅 23 个 GRB，统计量小；磁星自转能损模型本身是假设，筛选判据与所用宇宙学模型存在潜在循环；GRB 标准化仍依赖 SNe Ia/CC 锚定，未真正摆脱距离阶梯。\n【对 Rao 的意义】纯观测距离阶梯与现象学拟合类，方法新意有限，与修正引力理论构造、引力热力学均无接口；仅作领域动态知晓。"
-  },
-  {
-   "id": "2611.31461",
-   "title": "Anisotropic Fluid Inhomogeneous Cosmology",
-   "cn_title": "各向异性流体非均匀宇宙学",
-   "authors": "Mariano Cadoni, Andrea Cozzumbo, Riccardo Murgia, Matteo Pili, Mirko Pitzalis, Andrea P. Sanna, Matteo Schulz, Ilaria Usai",
-   "link": "https://arxiv.org/abs/2611.31461",
-   "source": "gr-qc",
-   "categories": [
-    "gr-qc"
-   ],
-   "matched_keywords": [
-    "暗能量"
-   ],
-   "one_liner": "该文提出以各向异性流体为源、由径向 Misner–Sharp 质量分布单一函数参数化的精确非均匀宇宙学框架 AFIC，晚期的\"广泛项\"在不进入局域引力势的情况下驱动加速膨胀。",
-   "cn_summary": "标准宇宙学把结构形成当作 FLRW 背景上的小扰动，非线性 regime 只能靠数值模拟，缺乏能给出精确度规的相对论框架。非均匀宇宙学试图说明晚期的表观加速是否部分来自物质不均匀性，但多数模型要么只做微扰，要么缺少与 FLRW 早期一致的精确解。\n本文提出 AFIC：广义相对论加各向异性流体，以不同红移处的径向 Misner–Sharp 质量分布作为唯一输入函数，并给出爱因斯坦方程的精确解。该框架不假设小度规扰动，可描述结构形成的完全非线性 regime；早期以及晚期大尺度上均回到 FLRW。物质不均匀性通过一个\"广泛项\"产生晚期加速，该项不进入精确度规解、因而对局域引力势无贡献，是纯粹的大尺度效应。",
-   "cn_review": "【创新点】用单一 Misner–Sharp 质量函数同时参数化精确度规与晚期加速，且加速项被设计为不污染局域引力势，这回避了非均匀模型常见的\"与太阳系检验冲突\"问题，是结构上较干净的构造。\n【局限性】各向异性流体作为物质源的物理来源未说明；单一径向函数的具体形式与观测（如 SN  Hubble 图、漂移）的拟合尚未在摘要中体现；精确解在早期回到 FLRW 的匹配条件是否唯一也不清楚。\n【对 Rao 的意义】与 P5（动态热流与协变荷通量）及 FRW 视界热力学线有方法接口：Misner–Sharp 质量正是表观视界热力学中的核心量，可考察该精确解下表观视界与统一第一定律的形式。属近邻而非撞车。"
-  }
- ]
+ "keyword": []
 }
