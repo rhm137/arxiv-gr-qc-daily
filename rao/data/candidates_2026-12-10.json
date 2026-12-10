@@ -1,0 +1,292 @@
+{
+ "listing_date": "2026-12-10",
+ "no_update": false,
+ "total_new_unseen": 61,
+ "passed_prefilter": 15,
+ "candidates": [
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "How anisotropy alters the phase portraits of scalar-non-metricity gravity?",
+   "link": "https://arxiv.org/abs/2612.14217",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.14217v1 Announce Type: new Abstract: We investigate the cosmological dynamics of a scalar-tensor extension of symmetric teleparallel gravity in which a scalar field, endowed with an exponential potential, is non-minimally coupled to the non-metricity scalar through a power-law function. In a homogeneous but anisotropic Bianchi Type-I background, several different classes of compatible affine connections arise, each yielding a distinct cosmological scenario. Employing $H$-normalized dimensionless variables and Poincar\\'e compactification, we carry out a global dynamical-systems analysis of two particular classes of connections, covering both the finite and asymptotic regimes. In both classes, the phase space supports a physically viable cosmic history: an early-time anisotropic, shear-dominated stiff epoch, a transient decelerating matter-like era, and a stable isotropic de Sitter attractor that accounts for late-time acceleration. The critical points at infinity are predominantly unstable and are associated with Big Rip and Big Crunch singularities, together with additional matter-dominated decelerating states. Confronting these models with late-time probes and CMB anisotropy bounds will be essential to constrain the connection parameters and test their phenomenological viability.",
+   "authors": "Nur Aisyah Ibrahim, Ghulam Murtaza, Avik De, Tee-How Loo",
+   "id": "2612.14217",
+   "version": "2612.14217",
+   "kscore": 11,
+   "ktags": [
+    "修正引力",
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-ph",
+    "hep-th"
+   ],
+   "title": "Nonlinear dynamics of black-hole microstates",
+   "link": "https://arxiv.org/abs/2612.13853",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.13853v1 Announce Type: new Abstract: The fuzzball paradigm of string theory replaces the black-hole horizon with an ensemble of smooth, horizonless microstate geometries, accounting for the Bekenstein-Hawking entropy without singularities or information loss. For this picture to describe real black holes, microstates must not only share the charges of a black hole but also be dynamically viable, a question so far addressed only at the linear level. We perform the first nonlinear evolutions of black-hole microstate geometries in supergravity, combining numerical-relativity simulations of five-dimensional solitons with new solutions and an analytic turning-point criterion for their stability. All known non-supersymmetric solitons that share the charges of a black hole are unstable: their Kaluza-Klein bubble expands, migrates to a stable horizonless branch, or collapses into a black string, in some cases with universal growth rates and end states fixed by hidden dualities of the reduced theory. These fast, burst-like instabilities reveal the highly coherent nature of these states, which makes them poor models of long-lived black holes. We then construct and evolve axion-dressed topological stars in five-dimensional Einstein-Maxwell theory, which include, to our knowledge, the first non-supersymmetric microstate geometries that share the conserved charges of a black string and are radially stable. When ultracompact, they ring down with long-lived modes and echoes. Their Chern-Simons counterpart in minimal supergravity is analytical and lies just outside the black-string region. Unstable microstates emit strong monopolar scalar bursts, forbidden in General Relativity, which source a breathing-mode gravitational-wave signal potentially observable by current and future detectors. These results open a new frontier for numerical relativity in supergravity, from stability surveys of microstates to their binary coalescence.",
+   "authors": "Alexandru Dima, Marco Melis, Paolo Pani",
+   "id": "2612.13853",
+   "version": "2612.13853",
+   "kscore": 9,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Black Hole Optical Expansion Induced by Nonmetricity in Mimetic Eddington-Inspired Born-Infeld Gravity",
+   "link": "https://arxiv.org/abs/2612.14502",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.14502v1 Announce Type: new Abstract: In Eddington-inspired Born-Infeld (EiBI) gravity, the expansion of the black hole shadow serves as an observational signature of nonmetricity. In the standard EiBI formulation, however, this effect requires external matter sources, vanishing for astrophysically realistic neutral vacuum black holes. Here, we show that mimetic EiBI gravity sustains a nontrivial affine structure in vacuum, enabling the nonmetricity-induced expansion around neutral black holes. Within the low-curvature approximation, the leading Born-Infeld corrections was found. We demonstrate that the coupling between matter fields and the affine connection modifies particle trajectories, resulting in an outward displacement of the circular orbits and an overall expansion of the optical appearance. Numerical ray-tracing with thin-disk emission models reveals that this coupling shifts both the light ring and the innermost stable circular orbit outward, producing an overall enlargement of the shadow that persists across different disk cutoffs. Using 12 supermassive black hole candidates, we forecast the sensitivity limits for the EHT, ngEHT, and BHEX, yielding a detectable upper bound of $M_{\\text{BI}}^{~}\\lesssim10^{-30}_{~}\\,\\text{TeV}$. This threshold lies roughly 12 orders of magnitude below collider constraints, indicating that the effect is unlikely to be resolved by the horizon-scale observations within the present parameter space.",
+   "authors": "Zi-Chao Lin, Hao Yu, Jin Li",
+   "id": "2612.14502",
+   "version": "2612.14502",
+   "kscore": 8,
+   "ktags": [
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Study of Fractional Holographic $f(R)$ Gravity",
+   "link": "https://arxiv.org/abs/2612.14677",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.14677v1 Announce Type: new Abstract: We perform a cosmological reconstruction of metric $f(R)$ gravity driven by Fractional Holographic Dark Energy (FHDE) with a Hubble horizon infrared cutoff in a spatially flat Friedmann--Lema\\^{i}tre--Robertson--Walker universe. By equating the geometric dark energy sector to the FHDE energy density, we obtain an exact analytical solution to the resulting inhomogeneous Euler--Cauchy differential equation. Imposing the present-day normalization of the effective gravitational coupling ensures that the model smoothly recovers General Relativity in the appropriate limit while satisfying local gravitational constraints. Formulating a closed two-dimensional autonomous dynamical system in expansion-normalized variables, we identify an unstable matter-dominated past repeller and a stable late-time de Sitter attractor, confirming a viable cosmic expansion history. We further probe the cosmic evolution using kinematic and geometric diagnostics---including the deceleration parameter, effective equation of state, the $Om$ diagnostic, and the Statefinder pair---which consistently reveal a smooth transition from deceleration to quintessence-like acceleration without phantom-divide crossing. Finally, a sub-horizon linear scalar perturbation analysis shows that the reconstructed background enhances Hubble friction at intermediate redshifts, naturally suppressing low-redshift matter clustering relative to the standard cosmological model and offering an expansion-driven resolution to the persistent cosmic clustering tension.",
+   "authors": "Chayan Ranjit, Prabir Rudra, Sujata Kundu",
+   "id": "2612.14677",
+   "version": "2612.14677",
+   "kscore": 8,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Particle creation in self-similar charged Vaidya spacetime",
+   "link": "https://arxiv.org/abs/2612.14637",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.14637v1 Announce Type: new Abstract: We study massless scalar particle creation in a self-similar Reissner-Nordstrom-Vaidya (RNV) spacetime comprised of shell-focusing singularities. The homothetic Killing symmetry of the RNV metric is used to separate the massless scalar wave equation, and the spectrum of created particles is obtained using Bogoliubov transformations. A quasithermal spectrum with a frequency-dependent effective temperature is found. In the absence of scattering by the singularity, a thermal spectrum is recovered, with a temperature different from the Hawking temperature of the final black hole. The modified temperature is related to the geometric surface gravity of the homothetic Killing horizon, and its increase is consistent with the positivity of the energy flux carried by the infalling matter. We show that this structure is universal, extending the analysis to the class of self-similar Husain-Vaidya spacetimes and further to arbitrary self-similar spherically symmetric collapse. We show that, in all cases, the emitted temperature exceeds that of the final black hole precisely when the infalling energy flux is positive.",
+   "authors": "Ritwika Ghoshal, Sabyasachi Maulik, Nilay Kundu, Srijit Bhattacharjee",
+   "id": "2612.14637",
+   "version": "2612.14637",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Phase Transitions and Joule-Thomson Expansion of a Charged Black Hole in Conformal Killing Gravity",
+   "link": "https://arxiv.org/abs/2612.14737",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.14737v1 Announce Type: new Abstract: We investigate the thermodynamic phase transitions, critical behavior, and Joule-Thomson expansion of a charged black hole in conformal Killing gravity (CKG). Treating the CKG parameter as an independent thermodynamic variable, we establish the extended first law and Smarr relation. We find that candidate critical points with positive temperature and pressure exist only for $-4\\leq\\tilde{\\lambda}\\leq1$. For $0<\\tilde{\\lambda}<1$, two candidate critical branches emerge with distinct thermodynamic stability properties. The small-radius branch corresponds to the conventional small/large black hole critical point, whereas the large-radius branch limits the existence of the locally stable large black hole branch. The two candidate critical branches merge at $\\tilde{\\lambda}=1$, where the critical isotherm develops a quartic minimum and the stability structure required for phase coexistence disappears. Nevertheless, the conventional critical points retain the mean-field critical exponents. For Joule-Thomson expansion, the inversion curve has a nonzero lower pressure bound for $\\tilde{\\lambda}>108$ and becomes nonmonotonic for $\\tilde{\\lambda}<-324$. We derive the conditions under which an isenthalpic curve intersects a single inversion curve twice, leading to successive stages of heating, cooling, and reheating. These results show that the CKG correction alters both the equilibrium phase structure of the charged black hole studied here and its heating and cooling behavior during isenthalpic expansion.",
+   "authors": "Yu-Wei Jiang, Zhong-Wen Feng, Long-Xiang Li, Qiu-Zi Gao, Xia Zhou",
+   "id": "2612.14737",
+   "version": "2612.14737",
+   "kscore": 7,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "A static black hole in a five-dimensional magnetic Bertotti--Robinson background",
+   "link": "https://arxiv.org/abs/2612.15149",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15149v1 Announce Type: new Abstract: Here we construct an exact static black hole immersed in a magnetic Bertotti--Robinson universe in five-dimensional Einstein--Maxwell theory. The key ingredient is a singular Ricci-flat seed admitting a warped foliation by three-dimensional anti-de Sitter spacetimes. While a magnetic Harrison transformation acting on Minkowski spacetime generates the Melvin universe, its action on this seed cancels the warp factor, yielding the homogeneous $\\mathrm{AdS}_3\\times S^2$ geometry of the magnetic Bertotti--Robinson universe. A black hole is incorporated into the vacuum seed prior to magnetisation through the generalised Weyl formalism. The magnetic transformation removes the naked curvature singularity, replacing it with a regular symmetry axis. Remarkably, axis regularity precisely selects the magnetic field strength that yields the Bertotti--Robinson background. The resulting spacetime possesses a smooth, nondegenerate Killing horizon of spherical topology and is asymptotically locally $\\mathrm{AdS}_3\\times S^2$. Magnetisation deforms the intrinsic horizon geometry while preserving its area and surface gravity. The Schwarzschild--Tangherlini solution is recovered in the limit of vanishing magnetic field. A striking feature concerns the global structure of the solution. The known analytic extensions of the four-dimensional Schwarzschild--Bertotti--Robinson and Kerr--Bertotti--Robinson geometries reveal, respectively, a naked curvature singularity at the antipodal pole of the magnetic two-sphere and a naked ring singularity. Our five-dimensional construction naturally resolves the antipodal singularity through an additional rotational Killing direction, yielding a completely regular domain of outer communication with the curvature singularity hidden behind the event horizon.",
+   "authors": "Adolfo Cisterna",
+   "id": "2612.15149",
+   "version": "2612.15149",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Horizon Branches, Geometry, and Thermodynamics of GEVAG-Kerr Black Holes",
+   "link": "https://arxiv.org/abs/2612.15440",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15440v1 Announce Type: new Abstract: We investigate the geometrical and thermodynamic properties of Kerr-like black holes in the generalized entropy and varying-$G$ (GEVAG) framework, where modified horizon entropy determines a horizon-defined effective gravitational coupling that enters each stationary Kerr metric as a constant parameter but varies across a family of solutions. For logarithmic entropy corrections, distinct Kerr geometries can arise from identical input parameters, with branch mergers being distinct from geometric extremality, and with markedly different temperatures and Euclidean embeddability properties; in particular, the relevant geometric spin is $a/(G_{\\mathrm{eff}}M)$, rather than $a/(GM)$. Comparing two near-horizon extensions, we show that surface gravity and first-law integrability depend on how the horizon area is continued off the horizon, while the precise interpretation of conserved charges across different solutions remains an open question.",
+   "authors": "Qiao Qin, Yen Chin Ong",
+   "id": "2612.15440",
+   "version": "2612.15440",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Holographic Krylov Complexity in Taub--NUT--AdS$_4$: Particle and String Probes",
+   "link": "https://arxiv.org/abs/2612.13929",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.13929v1 Announce Type: new Abstract: We study holographic Krylov complexity for a massive particle and a closed string falling toward a Taub--NUT--AdS$_4$ black hole. We adopt the proposal $\\dot C=P_\\rho$, where $P_\\rho$ is the magnitude of the proper momentum associated with radial and polar motion. With zero radial and polar velocities at release, $C$ initially grows quadratically for both probes. For the reflected releases studied at nonzero NUT charge, the particle nearer the Misner string initially gains momentum faster. At finite axial momentum it retains its lead in accumulated complexity even as the rates cross. At zero axial momentum the farther particle overtakes it. Of two strings released with equal energy, the farther string falls directly inward and the nearer one turns outward before resuming infall. Polar motion sustains growth at a radial turn, and the rate remains finite through string collapse. Near the horizon both probe rates grow as $e^{2\\pi T_H t}$, where $T_H$ is the Hawking temperature. Their ratio approaches a constant set by the probe energies and their paths to the horizon.",
+   "authors": "Mohd Aariyan Khan, Jitendra Pal",
+   "id": "2612.13929",
+   "version": "2612.13929",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Entanglement Entropy in Bosonic $\\mathrm{BCFT}_2$",
+   "link": "https://arxiv.org/abs/2612.15062",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15062v1 Announce Type: new Abstract: We investigate the entanglement entropy of disjoint intervals in two-dimensional boundary conformal field theories (BCFTs) of a noncompact free massless scalar field with Dirichlet and Neumann boundary conditions. By employing the replica trick, Fourier decomposition, and doubling trick, we derive an analytical expression for the two-interval entanglement entropy in terms of determinants of period matrices. We then apply the single-interval results to the study of black hole radiation entropy in Jackiw-Teitelboim gravity with reflecting boundaries. We find that the radiation entropy saturates at late times under Dirichlet boundary conditions, whereas it exhibits logarithmic growth under Neumann boundary conditions. Nevertheless, the timescale at which the Neumann entropy becomes comparable to the black hole entropy lies parametrically beyond the Heisenberg time, suggesting that neither boundary condition leads to a compelling violation of the central dogma of black hole physics within the semiclassical regime. Finally, we compare our two-interval analytical results with numerical calculations based on the correlation matrix method in harmonic chains and find excellent agreement.",
+   "authors": "Yongbin Du",
+   "id": "2612.15062",
+   "version": "2612.15062",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
+   "link": "https://arxiv.org/abs/2612.13768",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.13768v1 Announce Type: new Abstract: Cosmic birefringence has been reported with a statistical significance of $4.8\\sigma$ in a joint ACT and Planck analysis that calibrates Planck with Galactic dust and ACT with an optics model. In this work, instead of using Galactic dust, we transfer the ACT instrument calibration to Planck through cross-spectra that isolate the polarization-angle calibration offset between the two instruments, separate from any uniform cosmic rotation. Our calibration method agrees with the previous joint analysis on the relative angles of all 19 maps, but calibrating Planck with ACT gives $\\beta_{\\rm Planck}=0.05^\\circ\\pm0.12^\\circ$. Calibrating Planck separately with the ACT 90-GHz and 150-GHz channels gives birefringence angles that differ at 2.6$\\sigma$. The current evidence for cosmic birefringence is limited by the methods and uncertainty of polarization angle calibration.",
+   "authors": "Anto I. Lonappan, Brian Keating, Kam Arnold",
+   "id": "2612.13768",
+   "version": "2612.13768",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "New class of type II solutions to general relativity with non-aligned and non-null Maxwell field",
+   "link": "https://arxiv.org/abs/2612.13985",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.13985v1 Announce Type: new Abstract: We present a new class of type II algebraically special solutions to general relativity with a non-aligned and non-null electromagnetic field, and with vanishing cosmological constant. These solutions have a single repeated Debever-Penrose vector which is geodesic, shear-free, twist-free, and expanding. The existence of this class of solutions was previously suggested by Van den Bergh, but not explicitly constructed. We verify that our solutions correspond to an extension of the works by Griffiths and Van den Bergh-Carminati. This is done by performing our computations in a tetrad frame where the Faraday scalar $\\Phi_1$ vanishes, and checking that the solutions have $\\pi\\neq0$ and $\\text{Re}(\\rho)\\neq0$. The resolution technique leading to these solutions is inspired by the recent work of Ovcharenko and Podolsk\\'y, who were able to extend the Pleba\\'nski-Demia\\'nski family to the case of non-aligned Maxwell fields by considering type D conformal-to-Carter spacetimes as their initial ansatz. Here we use a similar mechanism but start instead from type II conformal-to-Kundt spacetimes as the ansatz. The solutions are axisymmetric and have both a time-dependent and a static branch. The static branch can be integrated almost completely, resulting in a single non-linear ODE. In the generic case, we find its solution in the form of an infinite series. Particular cases in which the series truncates at a finite number of terms lead to three classes of solutions: i) type II generalizations of the Van den Bergh-Carminati solutions with flat topology, ii) type II solutions with two-dimensional sections corresponding to $\\alpha$-Grushin spaces, iii) the type D solutions of Van den Bergh and Carminati. The time-dependent branch is not completely mapped, but we identify a type D subsector and exhibit several new type II solutions.",
+   "authors": "Marc Geiller, Hryhorii Ovcharenko, Antoine Vincenti",
+   "id": "2612.13985",
+   "version": "2612.13985",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Bootstrapping the leading scalar bispectrum from flat-space amplitudes in Horndeski power-law inflation",
+   "link": "https://arxiv.org/abs/2612.13826",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.13826v1 Announce Type: new Abstract: To what extent can primordial non-Gaussianity be reconstructed from flat-space scattering amplitudes? We address this question within the boostless cosmological bootstrap for power-law inflation in cubic Horndeski gravity. Although the leading total-energy singularity and soft consistency relations do not generally determine the bispectrum uniquely, we show that the background dynamics isolate a single cubic interaction enhanced in the small-sound-speed regime. Its derivative structure fixes the momentum dependence, while a single flat-space amplitude determines the overall normalization. The EFT analysis singles out a unique enhanced momentum structure, whose coefficient is subsequently fixed by the flat-space amplitude limit. This allows us to reconstruct the leading scalar bispectrum without evaluating the full set of cosmological time integrals. Our predictions agree with existing direct calculations, illustrating how effective field theory and the cosmological bootstrap can jointly constrain primordial non-Gaussianity beyond the total-energy limit.",
+   "authors": "Yulia A. Ageeva, Maxim A. Stepanov",
+   "id": "2612.13826",
+   "version": "2612.13826",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-ph"
+   ],
+   "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
+   "link": "https://arxiv.org/abs/2612.15317",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15317v1 Announce Type: new Abstract: Next-generation (XG) gravitational-wave (GW) observatories, such as Cosmic Explorer (CE) and the Einstein Telescope (ET), will enable precision tests of general relativity with high signal-to-noise ratio observations. We forecast constraints on parametrized post-Newtonian (PN) inspiral-phase deviations across different detector networks, systematically assessing the impact of CE mirror coatings, circulating optical power, and low-frequency sensitivity at different PN orders. We implement deviations at arbitrary PN order in the IMRPhenomD and IMRPhenomHM waveform models within gwfast, and perform Fisher-matrix forecasts for a one-year binary black hole catalog informed by LIGO-Virgo-KAGRA observations through the first half of the fourth observing run. We combine single-event constraints using three statistical frameworks with different assumptions about the population distribution of deviations, and map the resulting bounds onto specific modified theories of gravity. We find that networks including CE and ET can improve current constraints by approximately 1.5-3 orders of magnitude. Lowering the CE low-frequency cutoff from 15 to 7 Hz strengthens the bounds by factors of approximately 5 at -4PN and 3 at -1PN, exceeding the improvements from mirror-coating and circulating-power choices. Including higher-order harmonics further improves population-level constraints by factors of 1.2-2.4. These results quantify the impact of detector design on fundamental-physics objectives, contributing to the CE Science Traceability Matrix effort.",
+   "authors": "Tayyaba Noureen, Luca Reali, Francesco Iacovelli, Emanuele Berti",
+   "id": "2612.15317",
+   "version": "2612.15317",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "On the Stability of Oscillons in the Presence of Direct Couplings",
+   "link": "https://arxiv.org/abs/2612.15438",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15438v1 Announce Type: new Abstract: Oscillons are long-lived, localized, non-topological structures that can form in scalar fields with certain couplings. Oscillons can form copiously at the end of inflation in $\\alpha$-attractor models. Since they gravitate like matter, whether and how quickly they decay when the inflaton is coupled to other fields determines how long it takes the Universe to become radiation dominated. Recent lattice simulations of an inflaton coupled to a light scalar through a four-leg interaction, $g^2\\phi^2\\chi^2/2$, predict that oscillon lifetimes fall as an approximate power law in $g^2$. We repeat these simulations for the E-model to look for numerical convergence of this result. At the resolution used in previous work we reproduce the reported lifetimes, but when the lattice spacing is halved, the half-life of the oscillon population changes at every coupling we consider, typically by factors of two to four, and at the weakest couplings oscillons that decay at the lower resolution survive until the end of the simulation, indistinguishable from uncoupled oscillons. The formation of oscillons, on the other hand, is robust. We suggest that this is because oscillons, which have a fixed physical size, shrink through the comoving lattice spacing as the Universe expands, after which energy is transferred to the coupled field. Statements about the coupling dependence of oscillon decay therefore require explicit proof that the quantitative decay lifetimes are independent of the numerical parameters.",
+   "authors": "J'sun Gardner, John T Giblin Jr, Islam Khan, Peter Krosniak",
+   "id": "2612.15438",
+   "version": "2612.15438",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "自由度/稳定性"
+   ]
+  }
+ ],
+ "errors": []
+}
