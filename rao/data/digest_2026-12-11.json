@@ -1,0 +1,94 @@
+{
+ "listing_date": "2026-12-11",
+ "generated_at": "2026-12-11T20:21:55+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 86,
+  "candidates": 15,
+  "core": 2,
+  "radar": 1,
+  "keyword": 1
+ },
+ "papers": [
+  {
+   "id": "2612.16882",
+   "title": "Inflation in inverse $f(Q)$ gravity",
+   "cn_title": "逆形式 f(Q) 引力中的暴胀",
+   "authors": "N Malsawmtluangi",
+   "link": "https://arxiv.org/abs/2612.16882",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "must_read": false,
+   "one_liner": "作者在逆形式 f(Q)=Q+M⁴Q⁻ⁿ 模型中推导慢滚参数，发现它能让大 α 的 α-attractor 模型重新符合观测，并在 n_s–r 平面上给出与 GR 可区分的预言。",
+   "cn_summary": "f(Q) 对称远平行引力近年被广泛用于暴胀与暗能量，但多数工作集中在幂律或指数形式，逆幂形式 Q+M⁴Q⁻ⁿ 只在晚期宇宙学中被讨论过，其暴胀阶段的慢滚结构、与 α-attractor 的兼容性以及可观测区分度都还缺失。由于 α-attractor 在大 α 时通常给出过大的张标比 r，若某种修正能压低 r 而不破坏 n_s，就有直接的观测价值，这正是本文的动机。\n作者在 f(Q)=Q+M⁴Q⁻ⁿ 的平直 FRW 背景上做慢滚展开，得到修正后的慢滚参数 ε、η，再代入 α-attractor 势，扫描 (n, α) 参数空间并与 Planck 的 n_s–r 约束对比。结果显示逆幂项能系统性压低 r，使原本被排除的大 α 模型重新落入观测允许区；同时 n_s–r 轨迹相对 GR 对应情形有明显偏移，尤其在 r 方向上可与 GR 区分。摘要未给出具体的 n_s、r 数值或置信区间。",
+   "cn_review": "【创新点】把逆幂 f(Q) 形式首次系统用于暴胀慢滚分析，并指出它对 α-attractor 大 α 区的“救援”效应，给出了 n_s–r 平面上相对 GR 的可区分预言，这是此前 f(Q) 暴胀文献中少见的组合。\n【局限性】摘要未说明是否做了完整的标量/张量扰动分析，r 的预言很可能只来自慢滚背景关系而非严格的张量模演化；此外 f(Q) 的联络分支（规则/非平凡联络）在暴胀背景下的选择未在摘要中交代，结论依赖平直 FRW 与特定势。\n【对 Rao 的意义】直接落在 P2（f(Q) 宇宙学）与修正引力宇宙学主线上：逆幂形式与联络分支问题是 P2 的核心关切，本文的慢滚参数可作为 P2 中“允许变分/分支选择”讨论的对照案例。",
+   "learn": "可借用其逆幂 f(Q) 的慢滚参数推导框架，对照你熟悉的 f(Q) 背景方程 Q=6H² 与 f_Q 修正项如何进入 ε、η；注意 f(Q) 中 r 的定义与 GR 中 r=16ε 的差异——若作者直接用 GR 关系，则其“r 方向可区分”的结论需重新核验；同时留意平直 FRW 下规则联络假设是否被默认使用。",
+   "topics": "切入点一（接 P2）：在逆幂 f(Q) 模型中显式检查非平凡联络分支是否存在自洽暴胀解，第一步是写出平直 FRW 下联络方程并判断 Q+M⁴Q⁻ⁿ 是否允许规则联络以外的分支。切入点二：用 SVT 分解做该模型的张量扰动，检验慢滚给出的 r 是否与严格张量模演化一致，第一步是写出 f(Q) 二阶张量作用量并提取动能归一化。"
+  },
+  {
+   "id": "2612.17146",
+   "title": "Universality of the Unruh state",
+   "cn_title": "Unruh 态的普适性",
+   "authors": "Samuel E. Gralla, Morifumi Mizuno, Sepehr Salamat",
+   "link": "https://arxiv.org/abs/2612.17146",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "must_read": false,
+   "one_liner": "作者借用 Fredenhagen–Haag 方法，仅用初始面上的关联函数证明坍缩黑洞外部的量子态在晚期趋于 Unruh 态，而不仅是 Hawking 辐射通量。",
+   "cn_summary": "黑洞坍缩后外部量子场趋于稳态 Unruh 态、发出 Hawking 热流，这是半经典引力的基石信念，但已有论证大多只针对 Hawking 辐射的谱，没有给出完整量子态在晚期收敛的证明；Fredenhagen–Haag 的方法曾用于 Hawking 辐射，却未被推广到整个态。补上这一环，才能说清“晚期态就是 Unruh 态”这一常被默认引用的前提在何种假设下成立。\n作者在 Schwarzschild 时空中取无质量 Klein–Gordon 场，把关联函数写成限制在黑洞形成后外部区域的初始面上的初值问题，使坍缩部分完全不进入推导。只假设初始态在视界上正则（Hadamard）、在无穷远为 Minkowski、且大类空间隔下关联衰减（集团分解），即证明晚期态收敛到 Unruh 态；作者认为该方法可直接推广到 Kerr 的线性化引力场等更复杂情形。",
+   "cn_review": "【创新点】把 FH 方法从“Hawking 辐射谱”提升到“完整 Unruh 态”的收敛证明，且通过初值表述把坍缩区完全排除在外，使论证只依赖 Hadamard 正则性、无穷远 Minkowski 与集团分解三条极弱假设，稳健性显著强于逐案构造 Bogoliubov 系数的做法。\n【局限性】只处理无质量 Klein–Gordon 场与精确 Schwarzschild 背景，未涉及有质量场、自旋场或带电荷/旋转的度规；结论是态在适当拓扑下的弱收敛，未给出收敛速率，也未讨论视界附近强关联对 Hadamard 参数化的具体要求。\n【对 Rao 的意义】对应画像中“半经典辐射与 Hadamard 入门”学习模块，以及 P3（非绝热扰动对视界熵的响应）的概念基础：Unruh 态作为参考态，是定义视界熵与相对熵的出发点。",
+   "learn": "重点学其“初值表述 + 关联函数”的技术路线：把态收敛问题化为初始面上 Wightman 函数在晚期限制下的极限，这比 Bogoliubov 系数逐模计算更结构化；Hadamard 条件在视界上的具体表述（Hadamard 参数化与短距展开）是 P3 中定义视界熵所需的同一套语言；注意 Unruh 态与 Boulware、Hartle–Hawking 态的区分，以及“正则 + 无穷远 Minkowski + 集团分解”三条假设各自排除什么反例。",
+   "topics": "切入点（接 P3）：把该文的初值表述思路用于非绝热扰动——在黑洞形成后的初始面上给定非平衡初始态，考察其晚期相对熵对 Unruh 态的有限波长偏离，第一步是写出初始面上两点函数的 Hadamard 展开并计算相对熵的一阶修正。难度偏高，需先补齐曲时空 QFT 的模函数与 Hadamard 正则性基础。"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2612.17269",
+   "title": "Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations",
+   "cn_title": "检验爱因斯坦方程非线性电磁源物理允许性的三个判据",
+   "authors": "Alfonso S. Acevedo, Nora Breton",
+   "link": "https://arxiv.org/abs/2612.17269",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "宇称破缺引力"
+   ],
+   "one_liner": "提出 Komar 质量有限性、弱场电磁极限与 Maxwell 极限无双折射三条判据，发现黑洞反弹度规与 Hayward 正则黑洞至少违反其一。",
+   "cn_summary": "非线性电动力学（NLE）与标量场耦合常被用作正则黑洞与黑洞反弹（BB）解的源，但此前判断源是否物理上自洽主要依赖能量条件，而能量条件对静态球对称解只是必要条件，无法排除质量发散、弱场不还原 Maxwell 理论或 Maxwell 极限出现双折射等病态。作者因此主张补充三条独立判据，使源与度规的物理一致性有更完整的检验框架。\n\n方法上，作者把 Komar 质量有限性、电磁弱场极限（远场须回到 $1/r^2$ Coulomb 型）以及 Maxwell 极限下无双折射分别写成对度规函数与物质场函数的约束，再逐条代入具体解检验。应用于近期提出的黑洞反弹度规与 Hayward 正则黑洞后，两者至少违反其中一条：BB 度规的 Komar 质量在无穷远不有限，Hayward 解在相应极限下也不满足全部要求。作者进一步给 BB 度规引入宇宙学常数以缓解 Komar 质量问题，结果证明该几何与 $\\Lambda$ 的存在不相容。",
+   "cn_review": "【创新点】把 Komar 质量有限性、弱场极限与无双折射三条要求组织成可操作的筛选判据，并给出 BB 度规与 Hayward 黑洞的具体反例，其中“BB 几何不容忍宇宙学常数”是一个干净的否定性结论。\n【局限性】判据只针对静态球对称、NLE 加标量场这一狭窄源类，且均为必要条件而非充分条件；双折射检验依赖 Maxwell 极限的展开方式，对高阶修正项的阶数假设敏感，摘要未说明约束的定量强度。\n【对 Rao 的意义】与 Rao 的引力波双折射研究线直接相关：第三条判据正是“Maxwell 极限下偏振不分裂”的静态版本，可作为检验 f(Q)/NYTG 联络解电磁源自洽性的模板；与 P2 的“物理允许性”问题同构，但属现象学类，方法新意有限。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2612.16602",
+   "title": "Universal Master Equations for Schwarzschild Perturbations in Parity-Violating Curvature EFTs",
+   "cn_title": "宇称破缺曲率 EFT 中 Schwarzschild 扰动的普适主方程",
+   "authors": "Jun Peng, Xing-Hui Feng",
+   "link": "https://arxiv.org/abs/2612.16602",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "matched_keywords": [
+    "宇称破缺"
+   ],
+   "one_liner": "该文为含任意多项式曲率项的四维真空曲率 EFT 导出 Schwarzschild 黑洞轴向与极向耦合主方程，并证明五次曲率项可劈裂 QNM 双重态。",
+   "cn_summary": "在四维真空引力 EFT 中，高阶曲率修正会改变黑洞背景与线性扰动谱，但此前对一般多项式曲率相互作用（不含曲率协变导数）缺少统一的轴向—极向主方程框架，尤其宇称破缺项如何进入混合二次作用量尚不清楚。该问题直接关系到用 QNM 谱检验引力 EFT 的宇称性质。\n\n作者在曲率耦合一阶近似下，把线性扰动问题归结为五个径向响应函数：三个宇称偶函数决定背景与对角算符，两个宇称奇函数决定混合二次作用量；由此得到对所有多极 $\\ell\\geq2$ 成立的显式降阶耦合算符，并复现三次、四次曲率理论中已知的 QNM 频移。关键结果是：五次曲率相互作用虽使有效 Pontryagin 系数为零，仍诱导轴向—极向混合并劈裂 QNM 双重态。",
+   "cn_review": "【创新点】把任意多项式曲率 EFT 的 Schwarzschild 扰动统一压缩为五个响应函数，并给出对 $\\ell\\geq2$ 通用的降阶算符；指出五次曲率项在有效 Pontryagin 系数为零时仍产生轴向—极向混合与 QNM 双重态劈裂，这是仅看 Pontryagin 项无法预见的。\n\n【局限性】只处理真空、静态球对称背景与曲率耦合一阶，未含曲率协变导数，也未讨论宇宙学背景或强耦合/有效场域适用范围；QNM 结论依赖微扰展开收敛性。\n\n【对 Rao 的意义】与宇称破缺引力（Nieh–Yan、Chern–Simons、手征 GW）主线直接相关，其“有效 Pontryagin 系数为零但宇称破缺仍存在”的机制可作为检验宇称奇算符分类的反例；主方程结构对 P1 中手征分配与 QNM 谱计算有方法借鉴价值。"
+  }
+ ]
+}

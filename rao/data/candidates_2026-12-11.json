@@ -1,0 +1,286 @@
+{
+ "listing_date": "2026-12-11",
+ "no_update": false,
+ "total_new_unseen": 86,
+ "passed_prefilter": 15,
+ "candidates": [
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Asymptotic structure of Galilean AdS$_3$ gravity",
+   "link": "https://arxiv.org/abs/2612.17148",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17148v1 Announce Type: new Abstract: The asymptotic structure of the non-relativistic limit of three-dimensional gravity in the presence of a negative cosmological constant is studied. This theory is formulated through a Chern-Simons action for the doubly extended Newton-Hooke algebra on AdS$_3$. Canonical realization of the asymptotic symmetries is given by the direct sum of two copies of the infinite-dimensional extension of the Maxwell algebra in 3D. The vanishing limit of the cosmological constant yields an infinite-dimensional extension of the extended Bargmann algebra. The proposed set of asymptotic conditions contains to the recently introduced dressed Newton-Cartan (NC) geometries. These configurations are endowed with four charges: energy, angular momentum, rest mass, and spin, with the latter bounded by the rest mass. For smooth configurations, both energy and angular momentum vanish, while the rest mass and the spin are half-integer multiples of the NC geometry rest mass, as it occurs with the energy and the angular momentum of BPS states in AdS$_3$ gravity. The Euclidean continuation of these Galilean configurations defines the G-thermal states, which we demand to have the topology of a solid torus with thermal contractible cycle. Their entropy is holographically recovered from a Cardy-like formula for the asymptotic growth of states, when we assume that the thermal NC geometry is the ground state of this sector of the theory.",
+   "authors": "Luis Avil\\'es, Oscar Fuentealba, Diego Hidalgo, Pablo Rodr\\'iguez",
+   "id": "2612.17148",
+   "version": "2612.17148",
+   "kscore": 12,
+   "ktags": [
+    "宇称破缺/双折射",
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Inflation in inverse $f(Q)$ gravity",
+   "link": "https://arxiv.org/abs/2612.16882",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16882v1 Announce Type: new Abstract: We investigate slow-roll inflation in f(Q) gravity model of an inverse functional form $Q+M^4 Q^{-n}$. We apply our obtained slow-roll parameters to the $\\alpha$-attractor inflation models and find that this inverse $f(Q)$ model can make large $\\alpha$ models more compatible with observational data. This model also predicts distinguishable departures from its General Relativity counterpart in the ns vs. r plane especially in the r sector.",
+   "authors": "N Malsawmtluangi",
+   "id": "2612.16882",
+   "version": "2612.16882",
+   "kscore": 9,
+   "ktags": [
+    "宇宙学",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "math.AP",
+    "math.DG"
+   ],
+   "title": "\\textbf{A \\textit{b}-Mass Function in Melrose's \\textit{b}-Geometry: Gauge-Adapted Horizons, Trapped Surfaces, and a Variational Mass Bound}",
+   "link": "https://arxiv.org/abs/2612.16204",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16204v1 Announce Type: new Abstract: We develop a $b$-geometric framework on manifolds with corners to analyze causal horizons, trapped surface formation, and mass lower bounds in collapsing spacetimes up to future timelike infinity, positioned relative to the classical Cartan horizon criterion $g^{rr}_{\\mathrm{st}} = 0$. Embedding a spacetime solved in a shifted ADM temporal gauge into a conformally compactified manifold with corners, we define a regular local $b$-mass scalar $m$ encoding gravitational time dilation. Its zero-level set defines a gauge-adapted causal horizon separating the visible exterior from the trapped interior, and decomposes microlocally into an actual causal horizon and an apparent horizon. We establish sharp extrinsic curvature and shift-gradient criteria ensuring that $m$ grows monotonically toward the future boundary. We validate the framework across Minkowski, Schwarzschild, Kerr, 4D Kerr--Newman--NUT--(A)dS, 5D Reissner--Nordstr\\\"om--(A)dS, and 5D Kerr--NUT--(A)dS spacetimes: the horizon set is empty in flat space, whereas in black-hole spacetimes $m = 0$ reproduces $g^{rr}_{\\mathrm{st}} = 0$ without coordinate singularities, tracking the event, Cauchy, and cosmological horizons. On the horizon, the gradient of $m$ recovers the surface gravity $\\kappa_b$ and Hawking temperature $T_H = \\kappa_b/(2\\pi)$, satisfying the first law of black-hole thermodynamics on stationary, axisymmetric backgrounds. We also derive sufficient null mean curvature conditions for closed trapped surface formation. Finally, formulating the total $b$-mass as an $H^1$ variational functional under an isoperimetric constraint, bulk Euler--Lagrange degeneracy concentrates the second variation at the initial hypersurface, where future monotonicity enforces second-order minimality and proves a finite mass lower bound recovering $M \\propto \\sqrt{A}$.",
+   "authors": "Jean Baptiste Patenou",
+   "id": "2612.16204",
+   "version": "2612.16204",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "title": "A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes",
+   "link": "https://arxiv.org/abs/2612.16762",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16762v1 Announce Type: new Abstract: For a Schwarzschild black hole, the energy reflected at high frequency falls exponentially on the Hawking scale. Rotation breaks this link. For the dominant gravitational mode of a Kerr hole at fixed spin $0<j<1$, we derive a reflected energy fraction $\\propto(M\\omega)^{-5}e^{-\\omega/T_\\infty}$, with $T_\\infty^{-1}=4M[3\\pi/2+j+\\arccos j/\\sqrt{1-j^2}]$, four times the depth of $r=-ia$ in the complex tortoise coordinate. $T_\\infty$ stays finite as the Hawking temperature $T_H$ vanishes. At $j=0.998$, with rate and power left free, the fitted decay scale of the reflected energy is $7.87\\,T_H$, as predicted, and energy ratios of modes through $(5,5)$ test the amplitudes.",
+   "authors": "Jahed Abedi",
+   "id": "2612.16762",
+   "version": "2612.16762",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Resummed Gravitational Compton Scattering off Schwarzschild Black Holes",
+   "link": "https://arxiv.org/abs/2612.17204",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17204v1 Announce Type: new Abstract: We resum gravitational Compton scattering off a Schwarzschild black hole at every real frequency. The helicity-flipping $N$-matrix element is given in closed form, and the helicity-preserving one as a one-fold integral summed over its Regge poles and zeros. We give an explicit formula for every post-Minkowskian (PM) order and evaluate it through 100PM. At every order the angular dependence is given by harmonic polylogarithms and iterated integrals on one elliptic curve. Quasinormal modes are logarithmic branch points of the $N$ matrix, and the fundamental one shapes the high-order coefficients.",
+   "authors": "Giacomo Brunello, Leonardo Juliano, Mario Meo",
+   "id": "2612.17204",
+   "version": "2612.17204",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations",
+   "link": "https://arxiv.org/abs/2612.17269",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17269v1 Announce Type: new Abstract: We analyze the physical consistency of nonlinear electrodynamics minimally coupled to a scalar field as the source of static spherically symmetric spacetimes. In addition to the widely used energy conditions we propose three tests to assert if a given source to the Einstein equations is physically congruent. These are: the finiteness of the Komar mass, the electromagnetic weak field limit, and the absence of birefringence in the Maxwell limit. Demanding these physical behaviour impose constraints on the metric functions as well as on the matter fields. The tests are applied to the recently proposed black bounce (BB) metric and to the Hayward regular black hole. The considered examples fail to satisfy at least one of these consistency requirements. Finally, with the aim to alleviate the finiteness of the Komar mass we consider a non asymptotically flat spacetime by introducing the cosmological constant to the black bounce metric. Then we prove that this geometry (BB) is incompatible with the existence of a cosmological constant.",
+   "authors": "Alfonso S. Acevedo, Nora Breton",
+   "id": "2612.17269",
+   "version": "2612.17269",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Universality of the Unruh state",
+   "link": "https://arxiv.org/abs/2612.17146",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17146v1 Announce Type: new Abstract: It is generally believed that the quantum field state outside of a black hole formed from collapse will settle down to the stationary Unruh state, which contains the steady flux of outgoing thermal radiation first calculated by Hawking. However, existing arguments for late-time universality focus on the Hawking radiation, without providing the full quantum state. We adapt a method due to Fredenhagen and Haag (FH) to show that the state indeed approaches the Unruh state in generic gravitational collapse, working for simplicity with a massless Klein-Gordon field in the Schwarzschild spacetime. The important point is to use the initial-value formulation for correlation functions on an initial surface confined to the exterior region (after black hole formation), so that the collapse portion of the spacetime never appears in the derivation. Like the FH derivation of Hawking radiation, our derivation of the Unruh state is remarkably general and robust: We assume only that the initial state is regular (Hadamard) on the horizon, Minkowski at infinity, and has decay of correlations at large spacelike separation (cluster decomposition). While our focus is the full Unruh state, readers interested primarily in the Hawking radiation may still find value in our new derivation, which is inspired by FH but performed and presented differently. We see no obstacle to extending these results to more complicated settings, such as linearized gravitational fields in the Kerr spacetime.",
+   "authors": "Samuel E. Gralla, Morifumi Mizuno, Sepehr Salamat",
+   "id": "2612.17146",
+   "version": "2612.17146",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Supersymmetric Edges and Their de Sitter Reflections",
+   "link": "https://arxiv.org/abs/2612.15862",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15862v1 Announce Type: new Abstract: When supersymmetry is restored at nonzero gravitino mass, the limiting AdS curvature fixes the de Sitter energy scale of the reflected theory under the goldstino-metric involution of four-dimensional $\\mathcal N=1$ supergravity. We ask which spectral and dynamical properties survive the reflection; the answer depends on how the supersymmetric edge is approached. At finite field distance, an exact minimax criterion determines whether a path in the leading two-field KKLT--KPV model can reach the edge while both goldstino metrics remain positive, and adiabatic and fixed-volume reductions can each miss such a path. Among more than a million type~IIB de Sitter candidates from a single polytope, 307,771 classified local minima admit AdS images, and every image violates the Breitenlohner--Freedman bound in all closed-string moduli. This is no artifact of near-Minkowski tuning: in units set by the negative visible-sector potential, the lightest squared modulus mass exceeds the ceiling for a stable pair by more than a factor of seven. At infinite distance and constant gravitino mass, the restoration rate sets the slope of a reflected inflationary plateau, giving $\\alpha_{\\rm eff}=1/4$ for a warped anti-brane uplift on the volume modulus. Four reflected BPS walls of the seven-chiral $S^7$ truncation yield accelerating cosmologies with growing scalar modes missed by the first-order flows. Along each wall, the classical apparent-horizon entropy equals twice the holographic $F$-function of the AdS parent, so the decrease of $F$ towards the infrared becomes the growth of horizon entropy. On the $\\mathcal N=2$ wall, the entropy grows by a factor of $3\\sqrt3/4$, the large-$N$ ratio $F_{\\rm UV}/F_{\\rm IR}$ obtained by supersymmetric localization.",
+   "authors": "Omer Guleryuz",
+   "id": "2612.15862",
+   "version": "2612.15862",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "The Seven-Loop Six-Gluon NMHV Amplitude in Planar ${\\cal N}=4$ Super-Yang-Mills Theory",
+   "link": "https://arxiv.org/abs/2612.16365",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16365v1 Announce Type: new Abstract: We compute the six-particle next-to-maximally-helicity-violating (NMHV) amplitude in planar maximally supersymmetric Yang-Mills theory at seven loops. We make use of the same hexagon function bootstrap, exploiting the extended Steinmann relations and a cosmic Galois coaction principle, that was used earlier to compute the seven-loop MHV amplitude and lower-loop amplitudes. We determine the amplitude in cosmic normalization at the level of its weight-11 triple coproducts through the strict collinear and multi-Regge limits and check it against the near-collinear OPE and factorization limits. We analyze the multi-final entry relations and structure of the hexagon-function space. We study the amplitudes at the origin and present numerical results on particular lines in the Euclidean region.",
+   "authors": "Lance J. Dixon, Falko Dulat",
+   "id": "2612.16365",
+   "version": "2612.16365",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "All-Multiplicity Single-Minus Compton Amplitudes for Spinning Matter",
+   "link": "https://arxiv.org/abs/2612.16933",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16933v1 Announce Type: new Abstract: An $(n+2)$-point Compton amplitude has $n$ massless (gluon/photon/graviton) external legs and two massive external legs with the same mass. The structure of all-plus Yang--Mills Compton amplitudes is known at tree level. We present a general form of tree-level all-multiplicity single-minus spin-exponentiated Compton amplitudes without any unphysical spurious poles in the spinor-helicity formalism. This result is valid for massive spin $s \\leq 1$ in gauge theory and $s \\leq 2$ in gravity. We use massless-massless BCFW shifts to calculate the Compton amplitudes in Yang--Mills theory. Then we perform a sum over permutations of the gluon legs of the Yang--Mills Compton amplitudes to get the QED Compton amplitudes. We also use the KLT double copy formalism to get the Compton amplitudes in gravity from the Yang--Mills Compton amplitudes. We further derive the Compton amplitudes in the aforementioned helicity sectors with exponentiated soft factors that encode the information about the massive spin in gauge theory and gravity. This exponentiated soft factor encodes the infinite-spin limit in gauge theory, whereas we constrain the calculation in the gravity case to finite-multipole projection.",
+   "authors": "Raikhik Das",
+   "id": "2612.16933",
+   "version": "2612.16933",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Lensing Anomalies from Wave Dark Matter in Galaxy Clusters",
+   "link": "https://arxiv.org/abs/2612.15665",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.15665v1 Announce Type: new Abstract: Gravitational lensing has emerged as the cleanest tool to test the various particle candidates for Dark Matter. Among these candidates, ultra-light particles uniquely predict widespread density fluctuations throughout DM halos as a result of wave interference between the particles. Here we explore, for the first time, the lensing effects of these fluctuations in galaxy clusters for a wide range of particle masses. Our results showcase numerous individual islands of high lensing magnification that form far away from the typical high magnification region in smooth lenses, and so having the power to produce unexpected lensing phenomena in regions previously thought to be void of activity. We specifically explore the perturbations to the brightnesses and positions of compact lensed images, as well as changes to extended lensed images i.e. lensed arcs. We find that the pervasive density fluctuations imprint significant fluctuations to all lensing observables, with a strong dependence on the mass of the DM particles. These fluctuations should be detectable in existing, ongoing and planned large-scale deep surveys with space telescopes like the Hubble, James Webb, Roman, and CSST. Our results indicate that, with the immense influx of observations, the coming decade will provide entirely novel insights into the nature of Dark Matter",
+   "authors": "Rommulus Francis Lewis, Amruth Alfred, Jeremy Lim",
+   "id": "2612.15665",
+   "version": "2612.15665",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+   "link": "https://arxiv.org/abs/2612.16093",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16093v1 Announce Type: new Abstract: We present updated constraints on inflationary gravitational waves (IGWs), parameterized by the tensor-to-scalar ratio $r$ and the tensor spectral tilt $n_{\\rm t}$, using the latest cosmic microwave background (CMB) data from Planck, ACT, BICEP/Keck, and SPT. We find 95% confidence limits of $-1.1 < n_{\\rm t} < 1.5$ and $r < 0.033$, providing the tightest CMB-only constraint on $n_{\\rm t}$ to date. The upper limit on the tensor spectral tilt tightens significantly when data from LIGO-Virgo-KAGRA (LVK) are added, yielding $-1.24 < n_{\\rm t} < 0.39$, an improvement over previous CMB+LVK constraints. We find that the Big Bang nucleosynthesis bound on the total IGW energy density gives a comparable upper limit, as tight as $n_{\\rm t} < 0.40$. We also test whether the gravitational-wave background observed by pulsar timing arrays can be explained by a power-law primordial tensor spectrum. Combining the CMB, LVK, and NANOGrav data, we find that IGWs contribute less than 0.021% of the NANOGrav signal at 95% confidence. We discuss our constraints in light of different inflationary models.",
+   "authors": "Alexandra Nemtinova, Santiago Ag\\\"u\\'i Salcedo, Christian L. Reichardt, Jessica A. Zebrowski",
+   "id": "2612.16093",
+   "version": "2612.16093",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "title": "Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI",
+   "link": "https://arxiv.org/abs/2612.16156",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16156v1 Announce Type: new Abstract: The standard model of the galaxy-halo connection assumes that the galaxy content of a dark matter halo depends only on its mass. We test this assumption by stacking the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) cosmic microwave background (CMB) lensing map around 5.3 million Dark Energy Spectroscopic Instrument (DESI) Bright Galaxy Sample galaxies at $z \\approx 0.3$, rotating each cutout so that the local cosmic-web filament, measured from the surrounding galaxies, lies along a common axis. We extract two profiles from the stack: the monopole, which gives the mean mass profile of the host groups, and the quadrupole, which measures how much of the surrounding mass lies along the web. We detect the quadrupole at 12-15$\\sigma$. We then predict the quadrupole from a gravity-only AbacusSummit light cone, fitting the galaxy-halo connection to the monopole and letting the quadrupole follow with no free parameters. Because the prediction depends on how the galaxies that define the directions populate halos, which the lensing data do not constrain, we marginalize over their satellite fraction with a broad prior. We find the measured quadrupole 21% below the prediction, $A = 0.79 \\pm 0.07$ ($3.1\\sigma$), at every stellar mass and radius, and the tension grows to about $4\\sigma$ when we fix the satellite fraction to the value preferred by the small-scale counts in cells of these galaxies. No halo-mass-only model of the stacked galaxies closes the gap, even when we fit to both moments at once. We interpret the measurement as evidence that how bright galaxies trace the cosmic web depends on more than halo mass, and we list the caveats, chief among them the satellite content of the orienting galaxies, which needs an independent measurement. The oriented quadrupole is a three-point statistic of the galaxy-galaxy-lensing type, and it will sharpen quickly with upcoming data.",
+   "authors": "William K. Lee, Boryana Hadzhiyska",
+   "id": "2612.16156",
+   "version": "2612.16156",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample",
+   "link": "https://arxiv.org/abs/2612.16569",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.16569v1 Announce Type: new Abstract: We investigate how cosmological constraints on the total neutrino mass, $\\sum m_\\nu$, depend on the parametrization of dynamical dark energy. Alongside $\\Lambda$CDM, we consider three two-parameter equation of state parametrizations: Chevallier-Polarski-Linder (CPL), Power-Law (PL), and Modified Power-Law (MPL), comparing the more flexible PL and MPL forms with CPL at fixed parameter dimensionality. CPL and MPL asymptote to a constant equation of state at high redshift, whereas PL evolves monotonically unless its evolution is frozen at early times. We constrain the models using Planck 2018 CMB, DESI DR2 BAO, and three Type Ia supernova compilations: Pantheon+, DESY5, and Union3. For Pantheon+, the $95\\%$ CL upper limits on $\\sum m_\\nu$ are $0.061$, $0.090$, $0.071$, and $0.095$ eV for $\\Lambda$CDM, CPL, PL, and MPL, respectively, with PL giving the tightest bound among the dynamical models. For DESY5 and Union3, CPL allows the largest neutrino mass, while PL again yields the tightest bound. These results demonstrate the sensitivity of neutrino mass constraints to the assumed dark energy parametrization. All three dynamical models improve the minimum $\\chi^2$ relative to $\\Lambda$CDM, but the Bayesian evidence does not consistently favour them. For Pantheon+, $\\Delta\\ln\\mathcal{Z}=-2.75$, $-2.66$, and $-2.80$ for CPL, PL, and MPL, respectively, favouring $\\Lambda$CDM. For DESY5, the values ($0.57$, $0.40$, and $0.38$) indicate inconclusive evidence, with a very small numerical preference for dynamical dark energy. For Union3, the values ($-0.544$, $-1.694$, and $-0.684$) favour $\\Lambda$CDM, with inconclusive evidence for CPL and MPL and weak evidence for PL. These results demonstrate that neutrino mass constraints depend on the assumed dark energy parametrization and that improved bestfit $\\chi^2$ values do not necessarily translate into Bayesian evidence favouring dynamical dark energy.",
+   "authors": "Sonej Alam, Md. Wali Hossain",
+   "id": "2612.16569",
+   "version": "2612.16569",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data",
+   "link": "https://arxiv.org/abs/2612.17194",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17194v1 Announce Type: new Abstract: We constrain interacting dark-sector models in which a canonical quintessence field controls the dark-matter mass. We reconstruct models whose background expansion exactly matches the Chevallier-Polarski-Linder (CPL) parametrization, including effective phantom crossing, while the physical scalar remains non-phantom. The interaction modifies cosmological perturbations, allowing structure growth and cosmic microwave background lensing to distinguish these models from their matched CPL backgrounds. Using CMB temperature, polarization and lensing measurements, DESI baryon acoustic oscillations, DES-Dovekie supernovae, and DESI DR1 full-shape galaxy clustering, we find that a decrease of the dark matter mass at redshift $z\\sim {\\cal O}(1)$ achieves essentially the same best-fit likelihood as CPL, with $\\Delta\\chi^2\\approx -15$ relative to $\\Lambda$CDM. Its best-fit dark matter mass decreases by approximately 6% relative to recombination, whereas a mass linearly decreasing with the scale factor gives a poorer fit. Full-shape data substantially tighten the coupling and clustering-amplitude constraints while changing the relative fit improvement only modestly. An explicit scalar-field model with a smooth step mass provides a comparably good fit.",
+   "authors": "Lorenzo La Penna, Alessio Notari, Michele Redi, Anton Chudaykin, Mikhail M. Ivanov, Oliver H. E. Philcox",
+   "id": "2612.17194",
+   "version": "2612.17194",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  }
+ ],
+ "errors": []
+}
