@@ -1,0 +1,297 @@
+{
+ "listing_date": "2026-12-14",
+ "no_update": false,
+ "total_new_unseen": 74,
+ "passed_prefilter": 15,
+ "candidates": [
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Cosmological Perturbations in $f(R)$ Weyl Connection Gravity",
+   "link": "https://arxiv.org/abs/2612.17572",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17572v1 Announce Type: new Abstract: We investigate cosmological perturbations in \\(f(\\bar{R})\\) Weyl connection gravity, focusing on how Weyl non-metricity affects their evolution and cosmological implications. Starting from the background dynamics, we identify two distinct quasi-de Sitter inflationary regimes and examine how the evolution of the Weyl sector influences the perturbation equations. We analyze the scalar, vector and tensor perturbations, highlighting the main modifications with respect to the standard cosmological scenario. In the vector sector, the constraint equations eliminate the transverse perturbation of the Weyl vector, showing that no independent vector degree of freedom is present, although the evolution of metric vector perturbations is modified. In a particular inflationary sub-regime, the Weyl contribution compensates the standard \\(a^{-2}\\) decay of vector perturbations. In the tensor sector, gravitational waves propagate at the speed of light, while the Weyl connection modifies their damping during inflation, also affecting the evolution of the decaying mode. For scalar perturbations, we discuss the gravitational slip parameter, the effective Newton coupling and the lensing potential, which provide relevant quantities for characterizing the modified gravitational interaction and its observational signatures. Finally, we derive a generalized Layzer--Irvine equation for pressureless matter, showing that the Weyl contribution modifies the evolution of gravitational potential energy and, consequently, the relation between kinetic and potential energies during cosmic structure formation. Our results illustrate the effects of Weyl non-metricity on cosmological perturbations and identify possible consequences for the evolution of the Universe and the formation of large-scale structures.",
+   "authors": "Margarida Lima, Cl\\'audio Gomes",
+   "id": "2612.17572",
+   "version": "2612.17572",
+   "kscore": 14,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph",
+    "quant-ph"
+   ],
+   "title": "Krylov Complexity and Quantum Geometry in Non-Inertial Systems",
+   "link": "https://arxiv.org/abs/2612.17855",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17855v1 Announce Type: new Abstract: We analyze Krylov complexity for bosonic and fermionic fields in non-inertial quantum systems by deriving generalized Bogoliubov coefficients from $SU(1,1)$ and $SU(2)$ Hamiltonians and establishing their matching condition with quantum field theory. Within the physical pair sector, the Krylov complexity reduces directly to the mean occupation number. From the modular gaps, we obtain the associated spectral temperatures; under acceleration calibration, the standard Unruh temperature is recovered at zero detuning, whereas population inversion in fermionic modes can yield negative spectral temperatures. For the state space, the Fubini Study metric yields hyperbolic and spherical geometries for bosonic and fermionic states, respectively. Despite this contrast, the corresponding volume satisfies $V_{\\rm FS}=\\pi C_K$ in both cases, and states with identical occupation can still be resolved through their relative phases. In the Bose-Boltzmann approximation and the collective Poisson limit, the $SU(1,1)$ algebra contracts to the Heisenberg Weyl algebra and the information geometry flattens. As a result, the collective Krylov complexity remains finite while the entanglement entropy grows logarithmically with the number of channels, linking particle statistics directly to Krylov complexity, modular spectra, and information geometry.",
+   "authors": "Lei-Hua Liu, Tao Li",
+   "id": "2612.17855",
+   "version": "2612.17855",
+   "kscore": 9,
+   "ktags": [
+    "引力热力学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "On Gravitational Baryogenesis in regularized 4D Einstein-Gauss-Bonnet Gravity",
+   "link": "https://arxiv.org/abs/2612.17978",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17978v1 Announce Type: new Abstract: We study gravitational baryogenesis in regularized four dimensional Einstein-Gauss-Bonnet (4D EGB) cosmology with an interacting two-fluid system. Unlike in General Relativity, the nonlinear modified Friedmann equations allow the Ricci scalar to evolve during radiation domination, providing a nonzero source for baryon asymmetry, while the fluid interaction adds a further contribution through the time-dependent effective equation of state. We derive analytical expressions for the baryon to entropy ratio in weak and strong coupling regimes during scalar field and radiation domination, and use a smooth equation of state parametrization to model the reheating transition between them. Numerical analysis identifies parameter regions yielding observationally relevant baryon asymmetry in all regimes, consistent with the reheating results, and shows that the Gauss-Bonnet coupling must lie in a suitable range. Regularized 4D EGB cosmology with interacting fluids thus provides a viable framework for gravitational baryogenesis throughout reheating.",
+   "authors": "R. Darabi, H. Mohseni Sadjadi, P. Goodarzi",
+   "id": "2612.17978",
+   "version": "2612.17978",
+   "kscore": 8,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th",
+    "quant-ph"
+   ],
+   "title": "Exact Correspondences Between the Hartle-Hawking and Vilenkin Boundary Conditions Under Randall-Sundrum Brane Dynamics",
+   "link": "https://arxiv.org/abs/2612.17481",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17481v1 Announce Type: new Abstract: We establish a precise structural correspondence between the Hartle-Hawking no-boundary proposal, Vilenkin's tunneling boundary condition, and the dynamics of Randall-Sundrum (RS) brane cosmology. Starting from the five-dimensional ADM Hamiltonian, we derive the effective brane action via junction conditions and Gauss-Codazzi reduction, then quantize it canonically to obtain the RS-modified Wheeler-DeWitt (WdW) equation for a Friedmann-Lemaitre-Robertson-Walker brane in an AdS5 bulk. Two qualitatively new contributions arise: a quartic correction proportional to rho^2 / lambda from the brane self-energy, and a dark radiation term proportional to mu / a^2 from the Weyl projection of the bulk Riemann tensor. These deform the classical turning point and alter the WKB tunneling exponent in a calculable, parameter-dependent manner. We show that the no-boundary Euclidean saddle maps to a compact Euclidean AdS5 geometry with a closed brane, while Vilenkin's condition translates to brane nucleation from the bulk. The AdS/CFT correspondence recasts the cosmological wave function as a four-dimensional CFT partition function with a UV cutoff set by the brane tension. We define a phase entropy S_theta and a phase fidelity F_bounce on the universal wave function, proving their invariance under any unitary bounce operator. This provides a quantum-cosmological analogue of the classical Liouville invariant and distinguishes the survival of quantum phase information from the categorical erasure of classical observables across a cosmological bounce. Indirect observational signatures, including oscillatory non-Gaussianity and non-Bunch-Davies features in the primordial spectrum, are identified as potential empirical probes of this quantum-coherent memory.",
+   "authors": "Ahmed Ali",
+   "id": "2612.17481",
+   "version": "2612.17481",
+   "kscore": 7,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Non-universality of an entropy--area matching prescription for the Immirzi parameter",
+   "link": "https://arxiv.org/abs/2612.18851",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18851v1 Announce Type: new Abstract: We investigate a phenomenological entropy--area matching prescription inspired by the ER=EPR conjecture. For a maximally entangled electron--positron pair, the entanglement entropy is $S=\\ln 2$. Matching this entropy with the geometric entropy associated with the minimal spin $j=1/2$ recovers the value $\\gamma=\\ln 2/(\\pi\\sqrt{3})$ of the Barbero--Immirzi parameter. Extending the prescription to multiple independent finite-dimensional sectors yields an effective Immirzi-type coefficient that depends on the chosen spin content. For equal-spin configurations, the coefficient is independent of the number of sectors and is maximal at $j=1/2$. For $j=1$, it reproduces Dreyer's value, $\\gamma=\\ln 3/(2\\pi\\sqrt{2})$, obtained from the asymptotic quasinormal modes of a Schwarzschild black hole. In contrast, for the sequence $j_i=i/2$, the coefficient behaves asymptotically as $\\gamma_N\\simeq 2\\ln N/(\\pi N)$. The entropy--area matching condition alone therefore does not determine a universal coefficient. For this sequence, the associated effective areas remain discrete, although their relative spacing tends to zero for large $N$.",
+   "authors": "Jorge Ananias Neto",
+   "id": "2612.18851",
+   "version": "2612.18851",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Dissipation and Optimal Control of Black Hole Phase Transitions",
+   "link": "https://arxiv.org/abs/2612.18096",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18096v1 Announce Type: new Abstract: Reducing dissipation in finite-time evolution is a key issue in nonequilibrium thermodynamics. For Reissner--Nordstr\\\"om Anti-de Sitter (RN--AdS) black holes, studies of the van der Waals-like transition focus on barrier crossing, leaving open the question of how to minimize entropy production. We address this by applying optimal transport theory to the overdamped Fokker--Planck dynamics of horizon radius fluctuations to determine the optimal evolution. Under a local Gaussian approximation, the required time-dependent pressure and electrostatic potential can be derived analytically. Varying these parameters guides the black hole from the metastable phase to the globally stable phase through the supercritical region. Furthermore, maintaining a positive Hawking temperature and pressure constrains the transition duration, excluding an instantaneous process. By establishing physical bounds on entropy production and transition speed, this work provides a systematic approach to optimizing nonequilibrium black hole phase transitions.",
+   "authors": "Chao Wang, Zhi Yuan Li, Xuan Rui Chen, Bin Wu",
+   "id": "2612.18096",
+   "version": "2612.18096",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "An Einstein--Rosen bridge in the holographic dual of a spherically expanding fluid",
+   "link": "https://arxiv.org/abs/2612.18602",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18602v1 Announce Type: new Abstract: The asymptotically AdS$_5$ bulk dual to a spherically expanding conformal fluid is shown to be a two-sided geometry. The Fefferman--Graham coordinate $z$ covers two isometric asymptotic regions joined at a regular throat. The trapping horizons sit at the hypersurface of constant variable $v = z/\\tau$ satisfying an exactly solvable algebraic condition, and form an inversion pair about the throat. The bulk metric enjoys the property of self-similarity, which makes every constant-$v$ surface have proper-time-independent transverse area. As a consequence of self-similarity, event and apparent horizons coincide. We calculate the surface gravity and associated temperature at the horizon. In addition, we calculate the entanglement entropy proportional to the area of an extremal surface near the AdS$_5$ boundary.",
+   "authors": "Neven Bilic, Dijana Tolic",
+   "id": "2612.18602",
+   "version": "2612.18602",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Sign-switching Dark Energy via Matter-Gravity Coupling",
+   "link": "https://arxiv.org/abs/2612.18028",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18028v1 Announce Type: new Abstract: We investigate continuous sign-switching dark energy in a theory with non-trivial matter-gravity coupling in the Markov-Mukhanov framework. We introduce two kinds of models: one with a sign change in the running cosmological term in the modified gravity theory, and one in the effective dark-energy density reconstructed in general relativity (GR). The construction in the Markov-Mukhanov framework is based on two assumptions: matter and gravity are non-minimally coupled, and a characteristic sign-switching scale exists at energy densities higher than the present-day matter density. Within this framework, we introduce three phenomenological models incorporating intermediate-scale corrections around the sign-switching scale. We investigate their cosmological properties, including the effective equation of state, the occurrence of possible singularities, the background expansion history, and the associated cosmographic parameters. We subsequently confront the models with cosmological observations through Bayesian parameter estimation, deriving constraints on the sign-switching scale and examining how well the sharpness of the transition can be constrained. Finally, we assess the observational viability of the proposed models by comparing their performance with that of a baseline $\\Lambda$CDM model. We also show that even the occurrence of a sign switch in dark energy can depend on how the field equations of the same gravitational theory are decomposed, raising the question of what sign-switching dark energy means observationally.",
+   "authors": "Hrishikesh Chakrabarty, Yen Chin Ong",
+   "id": "2612.18028",
+   "version": "2612.18028",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Black-Hole Memory Relaxation as a Common Origin of Evaporation and Dynamical Dark Energy",
+   "link": "https://arxiv.org/abs/2612.18596",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18596v1 Announce Type: new Abstract: Curvature memory can become physical in more than one high-curvature region of a black hole. We combine three consequences of the same memory dynamics in one conserved framework. First, a finite central memory reservoir relaxes and its radial response carries energy outward, reducing the Bondi mass. Second, a separately activated horizon-region memory shell, including its activated inner-side portion, deforms the local geometry. When that geometric memory relaxes, the metric becomes time dependent and mixes positive- and negative-frequency quantum modes. This produces particle pairs, a positive outgoing quantum flux, and a second contribution to black-hole evaporation. Third, the isotropic scalar projection of the response has \\(p=-\\rho\\). On the main conservative branch it accumulates while memory is being transferred and becomes a constant de Sitter-type density after the source ends. Thus black-hole evaporation, horizon-generated particle production, and dark energy are different observable projections of one curvature-memory relaxation process. For the central mode, the finite-reservoir law gives \\(\\Gamma_{\\rm mem}=2\\lambda c^3/(GM)\\). A radiation-era primordial black hole (PBH) forms with \\(M=\\gamma c^3/(2GH_f)\\), so \\(\\Gamma_{\\rm mem}/H_f=4\\lambda/\\gamma\\). The exact radiation-era transfer factor is \\(W_{\\rm RD}=0.734625\\) for \\(\\lambda=0.35\\) and \\(\\gamma=0.2\\). This gives an analytic relation between PBH formation abundance and the present vacuum density. For the reference scalar yield \\(\\eta_V=0.12\\), stellar and massive black holes give \\(\\Omega_{\\rm vac,0}=1.48\\times10^{-3}\\), while a very small PBH population supplies the remaining \\(0.68343\\), giving \\(\\Omega_{\\rm vac,0}=0.684908\\). A retarded solution further shows that a PBH may disappear while the scalar vacuum response generated earlier remains.",
+   "authors": "G. M. Rhythm",
+   "id": "2612.18596",
+   "version": "2612.18596",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "title": "Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures",
+   "link": "https://arxiv.org/abs/2612.18703",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18703v1 Announce Type: new Abstract: Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the standard radiation-era mapping between the primordial curvature spectrum and scalar-induced gravitational waves (SIGWs), clarifying where the four-dimensional treatment remains a useful benchmark and where a higher-dimensional analysis is required. We compare illustrative PBH and gravitational-wave benchmarks with spectral-distortion limits, abundance arguments, pulsar-timing data, and future detector reach. Finally, we identify the main ingredients needed for a quantitative test of dark-dimension PBHs: a consistent formation history, an emission model incorporating brane and bulk channels, and a treatment of massive KK tensor modes.",
+   "authors": "Waqas Ahmed, George K. Leontaris",
+   "id": "2612.18703",
+   "version": "2612.18703",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Applying Noether's Theorem to the Free Scalar Field in Global AdS$_{d+1}$ Spacetime with Slow-Falloff Asymptotic Boundary Conditions for Killing Symmetries",
+   "link": "https://arxiv.org/abs/2612.17975",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17975v1 Announce Type: new Abstract: Recently, a formalism for applying Noether's theorem to systems with asymptotic boundaries was developed. In this paper, we apply Noether's theorem to the free scalar field in global AdS$_{d+1}$ spacetime with slow-falloff asymptotic boundary conditions for Killing symmetries. Following the systematic prescription of Noether's theorem, we compute the Noether charges without imposing finiteness or conservation as additional requirements.",
+   "authors": "Zhe Feng, Zien Gao, Jin-dong Pan, Jie-qiang Wu, Hongbao Zhang",
+   "id": "2612.17975",
+   "version": "2612.17975",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Berends--Giele currents of self-dual Yang--Mills and gravity in AdS$_4$",
+   "link": "https://arxiv.org/abs/2612.18639",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18639v1 Announce Type: new Abstract: In flat space, the tree-level Berends-Giele currents of self-dual Yang-Mills theory and self-dual gravity are known in closed form at all multiplicities: a Parke-Taylor-type formula and a sum over spanning trees, respectively. We obtain their counterparts in Euclidean AdS$_4$. In the Poincar\\'e patch and in a holomorphic, light-cone type gauge, both theories reduce to a scalar with a cubic vertex. The mechanism that makes the flat-space recursions solvable continues to work: at each step, the vertex produces a numerator proportional to the $\\Box$ of the current, by the same flat-space identity, which cancels the final propagator. In AdS$_4$, propagation also produces ``merged'' terms coming from the boundary, in which a group of particles behaves as a single on-shell particle with the total boundary momentum. For Yang-Mills theory, the current is a sum of Parke-Taylor-type chains in which the merged groups enter as single particles, with coefficients given by sums over planar rooted trees. In gravity, the explicit dependence of the vertex on the radial coordinate is handled by commuting first-order differential operators in the spinor variables, which replace the square brackets on the edges of the flat-space spanning trees and commute with the propagator, so that the same cancellation operates. We also obtain the boundary correlators with one negative-helicity particle at all multiplicities, and discuss their relation to the recently found single-minus amplitudes.",
+   "authors": "Chanon Hasuwannakit, Kirill Krasnov",
+   "id": "2612.18639",
+   "version": "2612.18639",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Scalar-Induced Gravitational Waves Across a Kination-Radiation Transition",
+   "link": "https://arxiv.org/abs/2612.17525",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.17525v1 Announce Type: new Abstract: Scalar-induced gravitational waves (SIGW) are a promising probe of the early Universe, carrying information about primordial scalar perturbations on sub-parsec length scales and the equation of state (EOS) of the pre-Big Bang Nucleosynthesis era. For a constant, post-inflationary EOS the SIGW spectrum can be obtained analytically, but a non-trivially evolving EOS requires a full numerical solution of the relevant Boltzmann equations. We address this for the first time for a transition from kination to radiation domination era, resolving the transition dynamically rather than matching constant EOS solutions. We consider two concrete realizations: (i) kination driven by axion rotation, and (ii) a scalar field on an exponential potential approaching a scaling attractor. In both cases, we compute the SIGW spectrum in the Newtonian gauge and verify its qualitative form by analytical estimates. While we present SIGW spectra for a scale-invariant primordial scalar power spectrum, our methods can be straightforwardly adapted to an arbitrary scalar power spectrum.",
+   "authors": "Subham Chakraborty, Soubhik Kumar, Hanwen Tai, Lian-Tao Wang",
+   "id": "2612.17525",
+   "version": "2612.17525",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "From spherical CMB maps to cosmological constraints: neural Wiener filtering and optimal quadratic power spectrum estimation",
+   "link": "https://arxiv.org/abs/2612.18551",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18551v1 Announce Type: new Abstract: We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere. The method combines Wiener-filtered map reconstruction with an Optimal Quadratic Estimator (OQE) to recover the underlying $B$-mode power spectrum and constrain cosmological parameters. To retain the computational advantages of a two-dimensional convolutional U-Net architecture, spherical $Q$ and $U$ maps are projected onto regular planar grids before Wiener filtering. We show that the Equidistant projection minimizes the distortions and mode mixing introduced by this procedure. We test the complete pipeline using two partial-sky configurations representative of the Simons Observatory and QUBIC, including inhomogeneous noise and realistic sky coverage. The OQE recovers input power spectra that differ from the fiducial model used to construct the estimator and yields smaller bandpower uncertainties than the standard pseudo-$C_\\ell$ approach, with the largest improvement at low multipoles, where the primordial $B$-mode contribution is most relevant. For the SO-like survey geometry, constraining $r$ and $A_L$ from $B$-mode bandpowers over $24 \\le \\ell < 927$, the OQE reduces the marginalized uncertainties by $12$--$13\\%$ on $r$ and $9$--$11\\%$ on $A_L$ relative to the pseudo-$C_\\ell$ estimator with C1 apodizations of $5^\\circ$ and $10^\\circ$, while the OQE does not require mask apodization. Parameter inference over 200 independent realizations shows no appreciable systematic offset in the recovered parameters, and the residual shifts associated with the choice of fiducial cosmology are substantially reduced after a single iterative update.",
+   "authors": "Bel\\'en Costanza, Claudia G. Sc\\'occola, Mat\\'ias Zaldarriaga",
+   "id": "2612.18551",
+   "version": "2612.18551",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "A posterior-predictive perspective on CMB and DESI consistency",
+   "link": "https://arxiv.org/abs/2612.18978",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.18978v1 Announce Type: new Abstract: We investigate the posterior predictive consistency of cosmic microwave background (CMB) and Dark Energy Spectroscopic Instrument (DESI) second data release baryon acoustic oscillation (BAO) measurements using the leave-one-out probability integral transform (LOO-PIT). We consider three high-$\\ell$ CMB likelihoods, Plik, HiLLiPoP, and HiLLiK, and quantify departures from predictive calibration using a dependence-aware pointwise calibration test. We find no significant inconsistencies within flat $\\Lambda$CDM for CMB-only analyses. Combining CMB with DESI BAO within flat $\\Lambda$CDM, however, leads to significant departures from posterior predictive calibration, as expected given the known tension between the matter densities recovered from each dataset individually. We investigate how a mis-measurement of either the optical depth to reionization, $\\tau$, or the lensing amplitude, would affect this conclusion from the LOO-PIT test. Replacing the low-$\\ell$ polarization constraint on $\\tau$ with a prior centered at $\\tau=0.09$ restores predictive calibration, bringing the inferred $\\Omega_m$ closer to the DESI value. Allowing a larger or freely varying phenomenological lensing amplitude $A_{\\rm lens}$ similarly restores predictive calibration. Our posterior predictive checks therefore show that CMB-DESI consistency under the $\\Lambda$CDM model is sensitive to both the assumed optical depth and lensing amplitude, such that a miscalibration of either in the CMB data could account for the observed tension, without extending the cosmological model to include evolving dark energy.",
+   "authors": "Marco Bonici, Will J. Percival, Nadir El Ariny, Ethan Smith",
+   "id": "2612.18978",
+   "version": "2612.18978",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  }
+ ],
+ "errors": []
+}
