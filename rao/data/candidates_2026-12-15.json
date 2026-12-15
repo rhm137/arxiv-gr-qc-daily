@@ -1,0 +1,426 @@
+{
+ "listing_date": "2026-12-15",
+ "no_update": false,
+ "total_new_unseen": 128,
+ "passed_prefilter": 22,
+ "candidates": [
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "3D Gravity and Double Copy from 6D",
+   "link": "https://arxiv.org/abs/2612.21964",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21964v1 Announce Type: new Abstract: The double copy relates gravity to the ``square'' of gauge theory and it is usually formulated for scattering amplitudes in flat space. We study it on curved backgrounds in 3D Euclidean gravity and show that it has a natural 6D origin. For every solution of the Einstein equations we construct an off-shell action of Kodaira-Spencer type that describes the nonlinear deformations of both the frame and the spin connection for negative cosmological constant, and at fixed spin connection for vanishing cosmological constant. In flat space the action reduces to the known double copy of Chern-Simons theory. These 3D theories are symmetry-reduced sectors of Kodaira-Spencer theory on 6D complex manifolds fibred over 3D space. In this picture the gravitational background is encoded in the complex structure and the gauge fixing required by the double copy corresponds to an invariant K\\\"ahler metric. This gives a geometric criterion for when a background admits a double copy.",
+   "authors": "Maor Ben-Shahar, Francesco Bonechi, Maxim Zabzine",
+   "id": "2612.21964",
+   "version": "2612.21964",
+   "kscore": 11,
+   "ktags": [
+    "宇称破缺/双折射",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Dynamical degrees of freedom in nonlinear $f(Q)$ gravity",
+   "link": "https://arxiv.org/abs/2612.22079",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22079v1 Announce Type: new Abstract: We show that nonlinear $f(Q)$ gravity generically has eight dynamical degrees of freedom (DOFs), although the metric kinetic matrix has rank seven. In the coincident gauge, terms linear in velocities lead to nonvanishing Poisson brackets among primary constraints, leaving one secondary constraint so the eighth DOF survives. Nonlinear phase space reduction yields all eight pairs of conjugate variables and shows that the reduced Hamiltonian is unbounded from below. We explain why the eighth DOF is absent in linear perturbations around flat cosmological backgrounds and discuss the discrepancies among previous DOF counts.",
+   "authors": "Jin-Jian Song, Jia-Jun Chen, Xian Gao",
+   "id": "2612.22079",
+   "version": "2612.22079",
+   "kscore": 8,
+   "ktags": [
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Fate of fermionic correlations for an accelerated observer: field-mode versus detector protocols",
+   "link": "https://arxiv.org/abs/2612.20163",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.20163v1 Announce Type: new Abstract: For a Dirac field, the entanglement between an inertial observer and a uniformly accelerated one survives even at infinite acceleration, which is usually read as a direct consequence of the Unruh effect. We show that it is instead a property of how the accelerated observer is read out. The standard single-mode field description and a two-level Unruh-DeWitt detector are two members of one family of generalized amplitude-damping channels. For the field mode, the surviving correlations follow from Pauli blocking, which we derive from the complete two-sector Dirac structure and analyze for all three pairs of the tripartite state. A detector satisfying the KMS condition instead relaxes to a Fermi-Dirac population, and its entanglement with the inertial partner dies at a finite time for every finite acceleration. We obtain this death time in closed form, show that it is the same for all pure initial states, that Werner states die earlier, and that in real time it scales as the inverse acceleration within 12%. The CHSH and steering violations are also lost at fixed times that do not depend on the acceleration, even for an inertial detector, so only the finite-time death of entanglement is caused by the Unruh temperature.",
+   "authors": "Omid Yahyayi Monem, Hosein Mohammadzadeh, Hossein Mehri-Dehnavi",
+   "id": "2612.20163",
+   "version": "2612.20163",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Unified first law and thermodynamics of apparent horizons in quasi-topological gravity",
+   "link": "https://arxiv.org/abs/2612.21160",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21160v1 Announce Type: new Abstract: We derive the unified first law for spherically symmetric spacetimes in general quasi-topological gravities. We show that the generating function of the reduced two-dimensional dilaton theory, which in vacuum coincides with the asymptotic mass, acquires the interpretation of a generalised Misner-Sharp energy in the presence of matter. Projecting the unified first law along apparent horizons extends the Wald entropy of static black holes to dynamical black-hole and cosmological apparent horizons, and yields a common entropy function of the areal radius. Using the Lema\\^itre-Tolman-Bondi description of dust, we consider Oppenheimer-Snyder collapse and Einstein-Straus vacuoles. Whenever the dust and vacuum horizons meet, their enclosed masses and entropies agree, whereas the discontinuity in the local work density produces a jump in the dynamical Hayward-Kodama surface gravity. We illustrate this matching for the Hayward model. Finally, we show how the entropy-area relation encodes the characteristic function governing the bulk gravitational dynamics, thereby establishing a holographic connection between black-hole thermodynamics and cosmological evolution.",
+   "authors": "Johanna Borissova, Jo\\~ao Magueijo",
+   "id": "2612.21160",
+   "version": "2612.21160",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "Pair creation of neutral Dirac fermions by frame dragging in the ultracold Kerr--de Sitter geometry",
+   "link": "https://arxiv.org/abs/2612.21276",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21276v1 Announce Type: new Abstract: A uniform electric field creates particle--antiparticle pairs from the vacuum, the Schwinger effect. A rotating black hole also emits neutral fermions at zero Hawking temperature, although no electric field is present. The rotation enters the metric through an off-diagonal term, which describes the frame-dragging. Near the horizon of the ultracold Kerr--de Sitter black hole, the frame-dragging term is linear in the radial coordinate $r$, and the $t,r$ sector of the metric is proportional to $dt^2-dr^2$, as for a uniform electric field. We show that the frame-dragging can play the role of a uniform electric field. For a neutral fermion, we separate the Dirac equation on the near-horizon geometry and find that its radial part has the same form as Sauter's equation, with the azimuthal number as the charge and the angular eigenvalue as the mass. The transmission probability of each mode is then Sauter's exponential. To obtain the pair-creation probability directly, we change coordinates that co-rotate with the dragged space, where the Dirac equation becomes a Landau--Zener problem. We find the same exponential, of the form in Schwinger's formula. We derive the pair-creation rate as the weighted sum of this exponential over the azimuthal numbers and the angular eigenvalues. The rate is explicit apart from the angular eigenvalues, which we compute numerically. For a massless field the rate per unit four-volume is $1.0\\times10^{-2}$, with the de Sitter radius $\\ell_{\\rm dS}=1$. The ultracold condition fixes the rotation parameter, so to change the rotation we add a charge,to which the fermion does not couple. Along the resulting ultracold Kerr--Newman--de Sitter family, we numerically find that in terms of the rotation, the rate monotonically increases from zero. The pairs are therefore created by the rotation.",
+   "authors": "Ryoma Mizutani, Nobuyuki Sawado",
+   "id": "2612.21276",
+   "version": "2612.21276",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Subradiance and entanglement of uniformly accelerated atoms near a cosmic string",
+   "link": "https://arxiv.org/abs/2612.21371",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21371v1 Announce Type: new Abstract: Two atoms that are uniformly accelerated along a straight cosmic string and coupled to a massless scalar field feel the string through image and diffraction terms in the vacuum correlations. For an arbitrary deficit angle, we show by a contour argument that all dissipative coefficients, the cross-correlations included, obey the Kubo-Martin-Schwinger relation, so the atoms always relax to a product of thermal states at the Unruh temperature, whatever the deficit angle and the positions of the atoms. We express the coefficients as a sum over images plus a diffraction integral. On the string, the local decay rate of an atom is multiplied by $\\nu$, where $2\\pi/\\nu$ is the angle around the string. For atoms that start in a Werner state, the coherence that carries the initial entanglement decays at exactly the sum of the local decay rates, independently of the cross-correlations, so close to the string this entanglement dies sooner. The entanglement regenerated after the dark period instead decays at the subradiant rate. When one atom is on the string, this rate scales with the separation $L$ as $L^{\\min(2\\nu,4)}$ instead of $L^2$, because an atom on the axis couples only to the axially symmetric field modes. For $1<\\nu<2$ the exponent therefore measures the deficit angle, and the regenerated entanglement lives an order of magnitude longer than in Minkowski spacetime. At distances of order $1/\\omega$ from the string, oscillating image terms can reverse both effects. We also give the stationary state in closed form for arbitrary coefficients and show that, for realistic strings, all of these effects are of relative order the string tension times Newton's gravitational constant.",
+   "authors": "Nitesh K. Dubey",
+   "id": "2612.21371",
+   "version": "2612.21371",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Exact transfer laws, detailed balance, and phase sensitivity of quantum-state texture for Dirac fields in Schwarzschild--de Sitter spacetime",
+   "link": "https://arxiv.org/abs/2612.21413",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21413v1 Announce Type: new Abstract: Quantum-state texture depends on the relative phases of a density matrix through a single number, the grand sum of its elements. We ask what this adds to entanglement for Dirac-field modes shared between the black-hole and cosmological horizons of Schwarzschild--de Sitter spacetime, within the single-mode approximation and the thermally opaque membrane construction. In the one-particle sector each horizon acts on a Kruskal spin as a pair of complementary quantum erasure channels whose erasure probabilities are Fermi--Dirac occupation numbers. Because the erasure flags carry no coherence, the two-body grand sum in every bipartition obeys an exact transfer law for arbitrary initial states: it equals its initial value times the probability that both modes received their spins, the same factor that multiplies the negativity. Its magnitude is therefore conserved horizon by horizon, as the negativity is, and the ratio of the two cross-horizon grand sums is a Boltzmann factor at the effective temperature $T_{\\rm eff}=T_HT_C/(T_H-T_C)$. We prove that the grand sum across the black-hole horizon has a single maximum in frequency, a few cosmological temperatures above zero for a small black hole, and find that the grand sum across the cosmological horizon, though non-monotonic in the mass, exceeds its de Sitter value. For a singlet the accessible texture grows linearly in $\\omega/T_H$, and at low temperature a measurement projecting onto the textureless state gains Fisher information on the Hawking temperature by a factor of order $e^{\\omega/T_H}$ over a state with the same negativity: a relative phase to which entanglement is blind becomes a resource for detecting the Hawking effect. Finally, fermion-parity superselection gives every physical two-mode state a rugosity of at least $\\ln(9/5)$, so the physical content of texture lies in the grand sum.",
+   "authors": "Nitesh K. Dubey",
+   "id": "2612.21413",
+   "version": "2612.21413",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Thermodynamic topological phase transition in two-charge STU$-$AdS black holes: the $\\overline{W}^{0-\\leftrightarrow1+}$ subclass",
+   "link": "https://arxiv.org/abs/2612.22131",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22131v1 Announce Type: new Abstract: From a thermodynamic topological perspective, we investigate four dimensional two-charge AdS black holes in STU gauged supergravity in the canonical ensemble, constructing the thermodynamic vector field from the generalized off-shell free energy and characterizing its zeros within Duan's $\\phi$-mapping topological current theory. We identify four representative thermodynamic defect structures: one realizes the established $W^{0-\\leftrightarrow1+}$ class, two realize the established $\\overline W^{1+}$ subclass, and the fourth defect structure reveals a new thermodynamic topological subclass corresponding to the recently conjectured $\\overline W^{0-\\leftrightarrow1+}$ subclass. The fourth defect profile has locally stable innermost and outermost branches and contains one generation point (GP) and one annihilation point (AP). As the auxiliary inverse temperature increases, the GP generates an additional stable--unstable pair. The stable innermost zero then reaches the lower horizon-radius boundary and leaves the physical domain of branch structure, producing a thermodynamic topological phase transition from $W=+1$ to $W=0$ while an unstable--stable pair remains. The number of finite equilibrium states consequently changes from 1 to 3 and then to 2. The remaining pair annihilates at the AP, after which no finite equilibrium state exists. Our results provide a black hole realization of the conjectured thermodynamic topological subclass, extending the range of thermodynamic topological structures and demonstrating the effect of charge asymmetry on equilibrium branch evolution and boundary-induced thermodynamic topological phase transitions. They further emphasize that inverse Hawking temperature asymptotics alone do not uniquely determine the thermodynamic topological subclass, which also depends on the internal defect-branch structure and the global topological number.",
+   "authors": "Dejiang Yin, Qi-Qi Liang, Yu-Die Wan, Li-Yun Zhang",
+   "id": "2612.22131",
+   "version": "2612.22131",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "title": "Spurious-Pole-Free Amplitude Reconstruction from Factorization",
+   "link": "https://arxiv.org/abs/2612.19253",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.19253v1 Announce Type: new Abstract: We present an ordered algorithm for reconstructing spurious-pole-free representations of massless and massive tree amplitudes of arbitrary multiplicity directly from lower-point factorization data. At each step, a local term supplies the residue still missing on one physical cut and preserves the residues fixed at earlier steps. The matching uses unshifted kinematics. For the amplitudes studied here, constructibility under a suitable deformation establishes that the sum is complete. Different reconstruction routes generate equivalent representations. We use this freedom to search for representations whose individual terms have collinear scaling no more singular than that of the full amplitude. In the limits considered, these representations avoid cancellations of excess leading singularities between summands and may improve numerical stability. We illustrate this with several representations of the six-gluon NMHV amplitudes. For minimally coupled massive spin-$3/2$ matter, we obtain a new mixed-helicity five-point photon Compton amplitude. The all-line transverse (ALT) shift establishes completion without requiring its quadratic pole locations, even though none of the six ordered photon BCFW shifts vanishes at infinity. These results demonstrate how freedom in reconstructing amplitudes from factorization can yield representations with physically useful analytic properties.",
+   "authors": "Zong-En Chen, Zhen Liu, Ishmam Mahbub",
+   "id": "2612.19253",
+   "version": "2612.19253",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Dynamical Dyonic Black Holes in Gauged Supergravity",
+   "link": "https://arxiv.org/abs/2612.19510",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.19510v1 Announce Type: new Abstract: We construct an exact time-dependent dyonic black hole solution in the $U(1)\\times U(1)$ truncation of four-dimensional $SO(4)$-gauged $N=4$ supergravity, whose time evolution is driven by a running dilaton-axion phase. When the total squared electric and magnetic charge is below a certain threshold, this describes a hyperbolic black hole evolving into a hotter black hole with more entropy, with an event horizon present throughout the evolution. When lifted to eleven dimensions, it describes non-extremal rotating M2-branes undergoing time evolution, corresponding to an exact quench of the M2-brane theory on ${\\mathbb R}\\times H^2$ between two thermal states at fixed R-charges.",
+   "authors": "Justin F. V\\'azquez-Poritz",
+   "id": "2612.19510",
+   "version": "2612.19510",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "quant-ph"
+   ],
+   "title": "Entanglement Contours in Nonrelativistic Gaussian Field Theories",
+   "link": "https://arxiv.org/abs/2612.21121",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21121v1 Announce Type: new Abstract: We study the contours of the entanglement entropy and the capacity of entanglement in one-dimensional nonrelativistic Gaussian field theories. In bosonic and fermionic Lifshitz theories, the ground-state contours peak near the entangling boundaries, and their spatial extent depends on the dynamical exponent. After global mass quenches, quasi-particle predictions capture the overall evolution, with local deviations. In the finite-density Schrodinger theory, the half-line contours distinguish the boundary conditions. Both vanish at a Dirichlet wall and can remain nonzero at a Neumann wall. The contour of the capacity of entanglement can also exceed the contour of the entanglement entropy locally. In the nonlocal scalar model, at fixed subsystem size and in the limit of strong nonlocality, the contour of the entanglement entropy grows linearly with the nonlocality parameter, while the contour of the capacity of entanglement approaches unity at each site. Across these models, the contours reveal how entanglement entropy and capacity of entanglement are distributed within the subsystem, information absent from their totals.",
+   "authors": "Sare Khoshdooni, Komeil Babaei Velni, M. Reza Mohammadi Mozaffar",
+   "id": "2612.21121",
+   "version": "2612.21121",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Coherent state quantum geometry and thermodynamics of the Schwarzschild-AdS black hole",
+   "link": "https://arxiv.org/abs/2612.21886",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21886v1 Announce Type: new Abstract: We construct a coherent state quantum-corrected geometry of the Schwarzschild-AdS (SAdS) black hole. The construction uses the Fock representation of a massless scalar field, with the coherent state chosen so that its mean geometry approximates the classical SAdS metric; the resulting geometry has an integrable singularity at its center. We study the thermodynamics of this quantum-corrected black hole in the extended phase space, focusing on the Hawking temperature, the heat capacity, and the isotherms in the pressure-horizon-radius plane. Quantum corrections change the thermodynamics qualitatively:the Hawking temperature to decrease as the horizon shrinks, with a minimum temperature enforced by the condition that the horizon enclose the quantum core, so that evaporation ends in a thermodynamically stable remnant of finite mass. The heat capacity undergoes two sign changes, passing from a locally stable remnant phase to a classical unstable phase, and eventually recovering the stable behavior of a macroscopic SAdS black hole. The pressure-horizon-radius isotherms also contain a new critical point, absent in the classical solution, with an inflection reminiscent of a van der Waals fluid.",
+   "authors": "Wenbin Feng",
+   "id": "2612.21886",
+   "version": "2612.21886",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "gr-qc"
+   ],
+   "title": "The Clock Remembers What the Horizon Forgets: Displacement Memory of Two Nearly-AdS$_2$ Black Holes",
+   "link": "https://arxiv.org/abs/2612.22171",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22171v1 Announce Type: new Abstract: Gravitational memory is the permanent offset that a burst of radiation leaves on distant clocks and rulers, even though spacetime returns to its original state. We ask whether a nearly-AdS$_2$ black hole can keep such a record. We couple two SYK systems with independent disorder by a bilinear link that is switched on and later off. The bulk dual is two disconnected Jackiw--Teitelboim black holes whose matter fields are joined only at their boundaries, by a time-dependent double-trace condition. The work done by the link is shared between the horizons and a cloud of correlated fermion pairs bound to the boundary. For a bulk fermion of dimension $\\frac14$ we prove that a fraction $\\Gamma(\\frac34)^4/\\pi\\simeq0.72$ of the heat falls through the horizon as matter; the rest is a static dressing of the horizon by the cloud, and a slow opening conserves the generalized entropy. Two protocols that do equal work leave identical black holes, yet their boundary clocks end up shifted relative to each other. The shift grows linearly with the time the link stays open, with coefficient $\\ln(\\beta J)+c_0-1$: a push on the boundary particle minus a Clausius heat, and the clock responds causally within the thermal time $\\beta/2\\pi$. Large-$N$ equilibrium solutions confirm the underlying heating ratio to a few percent, and real-time Kadanoff--Baym solutions at $\\beta J=10$ and $50$ confirm the clock relation and show the shift freezing once the link is off. The same protocols leave a frozen difference of about $10\\%$ in the R\\'enyi-2 mutual information. A strong link opens a gap $\\propto g^2/J$ without a phase transition and without a Maldacena--Qi wormhole.",
+   "authors": "Ali Vahedi",
+   "id": "2612.22171",
+   "version": "2612.22171",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "title": "Double-Peaked Gravitational Waves from Relativistic Inflaton Oscillons",
+   "link": "https://arxiv.org/abs/2612.20096",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.20096v1 Announce Type: new Abstract: Infrared-localized noncanonical kinetics of top-down string origin, such as warped-throat D-brane motion, is suppressed on the slow-roll plateau, leaving cosmic microwave background (CMB) observables degenerate with canonical inflation. Yet how strongly relativistic Dirac-Born-Infeld (DBI) throat dynamics reshapes postinflationary soliton formation and gravitational-wave (GW) emission remains unresolved. Formulating the Einstein-DBI action in unconstrained Hamiltonian phase space, we resolve this regime from first principles, showing that periodic throat crossings trigger sharp sound-speed drops and fragment the condensate into compact relativistic oscillons. For a smooth monodromy potential where canonical preheating yields a single dominant GW peak, three-dimensional Fourier pseudospectral simulations reveal a robust double-peaked background whose high-to-low peak-height ratio grows approximately linearly with the throat coupling. At the strongest coupling studied, DBI dynamics enhances the GW spectral energy density at the secondary peak by a factor of nearly 30 relative to the canonical value at the same wavenumber. We further localize high-frequency GW production during oscillon formation. Overdense structures occupying only $\\sim 3\\%$ of the volume account for $\\sim 80\\%$ of the net work done on GW modes near the secondary peak. We identify two radiation bands on the GW light cone and reconstruct the double-peaked spectrum from the time-dependent anisotropic stress where a two-scale Gaussian model fails. From millihertz signals in seeded low-scale reheating to terrestrial-band oscillon-induced backgrounds, these signatures open a CMB-independent gravitational-wave avenue to probe warped-throat physics in the early Universe.",
+   "authors": "Sai Wang, Zhi-Chao Zhao",
+   "id": "2612.20096",
+   "version": "2612.20096",
+   "kscore": 7,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "math-ph",
+    "math.MP"
+   ],
+   "title": "Global holonomy, affine volume and dynamical sector selection in teleparallel gravity",
+   "link": "https://arxiv.org/abs/2612.19901",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.19901v1 Announce Type: new Abstract: We investigate the role of global holonomy in the variational formulation of symmetric and general teleparallel gravity. After summarizing the metric-affine geometry in the language of exterior algebra, we consider a class of Lagrangians in which the non-Riemannian content enters through the trace of non-metricity. We show that the periods of this closed 1-form determine the determinant of linear holonomy. Then we derive the connection equations and determine the space of scalar variations induced by compactly supported generators of connection pullbacks. In symmetric teleparallel geometry the space of induced scalar primitives has codimension one in the compactly supported test-function space for trivial determinant holonomy and zero otherwise. We relate the missing variation to a normalized affine volume and show that a non-vanishing integration constant is allowed only in the trivial determinant sector with appropriate boundary data. We extend the construction to finite deformations and compare it with general teleparallel geometry. Finally, we give explicit realizations on compact flat spatial manifolds and some exact cosmological solutions, and exhibit a global obstruction to the integrability of linearized solutions.",
+   "authors": "Ertan K\\\"ok",
+   "id": "2612.19901",
+   "version": "2612.19901",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Rotating horizon thermodynamics with shear work",
+   "link": "https://arxiv.org/abs/2612.21193",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21193v1 Announce Type: new Abstract: We extend horizon thermodynamics to rotating Kerr--Schild horizons on maximally symmetric backgrounds with an arbitrary radial mass function. Within the covariant phase space formalism, we derive the generalized Misner--Sharp mass $U=r_h/2$ on the horizon. The quasi-local first law $dU=T\\,dS-P\\,dV+X\\,dY$ includes the shear work $X\\,dY$ from a variation in horizon eccentricity $Y$. For Kerr--AdS, the thermodynamic-geometric volume mismatch in the standard first law and its failure in Hawking's rotating frame at infinity play analogous roles in capturing the horizon's oblate deformation.",
+   "authors": "Thiago Campos",
+   "id": "2612.21193",
+   "version": "2612.21193",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Inflationary particle production from Pauli-Fierz massive gravitons",
+   "link": "https://arxiv.org/abs/2612.21831",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.21831v1 Announce Type: new Abstract: We investigate the production of scalar particles from massive gravitons in a conformally flat spacetime during inflation. To do so, we consider quantized metric perturbations within the Pauli-Fierz theory. Specifically, we replace the classical metric perturbations with massive quantum spin-2 fields, whose excitations correspond to massive gravitons. The corresponding particle abundance may provide a quadratic quantum correction to the semiclassical mechanism of gravitational particle production. As a benchmark, we study the production process in Minkowski spacetime, computing the graviton decay rate. We then generalize the analysis to a conformally flat de Sitter universe. We thus modify the Pauli-Fierz Lagrangian to ensure the correct number of propagating degrees of freedom for the massive graviton, that is, one scalar mode, two transverse vector modes and two transverse and traceless tensor modes. Scalar and vector modes need to be canonically normalized to consistently estimate their contributions to particle production. We compute the production amplitude for the process $h\\to\\phi\\phi$ and characterize the process in terms of the initial and final particle states. As a regularization prescription, we restrict our analysis to super-Hubble modes, thereby enhancing the classical predictability of the model. Finally, we show how the scalar, vector and tensor contributions to the number density of produced particles depend on the graviton mass. Specifically, we restrict our analysis to masses well within the range allowed by the Higuchi bound. Within the investigated mass range, the comoving abundance decreases with increasing graviton mass, with the scalar sector providing the dominant contribution.",
+   "authors": "Mattia Dubbini, Orlando Luongo, Tommaso Mengoni",
+   "id": "2612.21831",
+   "version": "2612.21831",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Modular invariance and Dai-Freed anomalies of Type II asymmetric orbifolds",
+   "link": "https://arxiv.org/abs/2612.19257",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.19257v1 Announce Type: new Abstract: We study the consistency of asymmetric toroidal Type II orbifolds from the perspective of Dai-Freed anomalies, for a generic, possibly non-abelian, finite quotient group $G$. We show that for Type II orbifolds, worldsheet supersymmetry in the parent theory implies that the point group $P_G$ of rotations is always free of pure gauge anomalies. Therefore anomalies of Type II toroidal orbifolds necessarily come from including coordinate shifts in the orbifold action. The anomaly theory can be expressed as a Chern-Simons functional on differential cocycles valued in a local coefficient system twisted by the point group $P_G$. This way, we recover conditions that were identified in the literature as sufficient for modular invariance, and show that they are strictly necessary as well. For cyclic groups $G=\\mathbb{Z}_N$, we recover that level matching is enough. We also compute the bordism group $\\Omega^\\text{Spin}_3(BG)$ for some classes of non-abelian groups, giving criteria for when level matching is enough and when additional non-abelian anomalies may arise. As an example, we give a $Q_8$ orbifold for which such an anomaly is invisible in the one-loop partition function, and can only be detected at higher loops.",
+   "authors": "Michelangelo Tartaglia",
+   "id": "2612.19257",
+   "version": "2612.19257",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Moduli-space dynamics and the interaction Lagrangian of self-dual Chern-Simons-Higgs vortices",
+   "link": "https://arxiv.org/abs/2612.20873",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.20873v1 Announce Type: new Abstract: We compute both masses of the moduli-space metric of two self-dual Chern-Simons-Higgs vortices, the radial mass and the angular mass, at every separation. They had been determined only near coincidence and at large separation. The first-order deformation of the moving field carries two thirds of the inertia of a vortex. We solve the linearized field equations for that deformation, with the acceleration of the vortices retained, and integrate them against the zero modes of the static pair. Where the cores overlap, the radial mass rises to one and a half times its asymptotic value while the angular mass does not. The coordinates of the effective Lagrangian are displaced from the zeros of the Higgs field by half the speed of each vortex, in units of the decay length. This adds the speed to the impact parameter of an incoming pair. For well-separated vortices we derive the interaction Lagrangian, treating each vortex as a point source with a scalar charge and a Chern-Simons charge. It contains the Magnus term, linear in the velocities, and yields in closed form the spin and both masses at large separation and the capture threshold at low speed. With no adjustable parameter, the effective Lagrangian reproduces the scattering angles of simulations of the full field theory to within one degree at the two lowest speeds, for angles from $27^\\circ$ to $297^\\circ$. The interaction Lagrangian reproduces them to within three degrees. The scattering angles test the radial mass, which the effective potential does not contain. A pair arriving from large separation is captured only within a narrow range of impact parameters, whose width is set by the energy the pair radiates. The upper edge of that range lies within $0.02$ of the capture threshold of the effective Lagrangian, the largest impact parameter at which the pair crosses the barrier of the effective potential.",
+   "authors": "R. J. Strilka",
+   "id": "2612.20873",
+   "version": "2612.20873",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "quant-ph"
+   ],
+   "title": "Scalar and Spinor Realizations of Conformal Krylov Dynamics in AdS$_2$",
+   "link": "https://arxiv.org/abs/2612.22356",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22356v1 Announce Type: new Abstract: A free scalar and a free neutral spinor on fixed AdS$_2$ have different responses, yet once each is converted to its thermal midpoint form, we show, both give exactly the same normalized spectral measure. This fixes the same Krylov chain for the two fields at every common conformal weight. We then build explicit unitary maps from the operator Krylov space to the abstract chain and from the chain to the global bulk modes. Under these maps, Krylov evolution becomes an AdS$_2$ boost and Krylov depth becomes the excess global energy, giving a complete operator-chain-bulk realization for both fields within the free-probe setting. The shared chain does not, however, fix where the excitation sits. On a common global-time slice the spinor has heavier tails and larger radial quantiles, and at the Breitenlohner-Freedman/massless point its mean radius diverges while the scalar's stays finite. The Noether charge that governs complexity growth reinforces this: its integrated value is the same for both fields, but its local profile reverses the norm ordering, and the spinor's charge-weighted mean radius remains finite at every weight. Shared Krylov dynamics, and even shared complexity growth, leave bulk localization undetermined.",
+   "authors": "Mohsen Alishahiha, Souvik Banerjee",
+   "id": "2612.22356",
+   "version": "2612.22356",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math.AG",
+    "math.GT",
+    "math.QA"
+   ],
+   "title": "On Refined BPS Invariants of 3-Manifolds",
+   "link": "https://arxiv.org/abs/2612.22796",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22796v1 Announce Type: new Abstract: We propose and study a refinement of the $\\hat Z$ invariant motivated by the 3d-3d correspondence and the geometry of Higgs bundles on a disk. Using an improved understanding of the $T[M_3]$ theory and its boundary conditions, we define a new two-variable series $\\hat Z_a(M_3;q,t)$ via a refined integral for negative-definite plumbed 3-manifolds, possibly with vertices of higher genus. We prove that it is a topological invariant and reduces to the unrefined $\\hat Z$ at $t=1$ for Seifert manifolds, and that Wilson lines, which are inserted via Macdonald polynomials, give rise to Cherednik's DAHA-Jones polynomials of torus knots. In examples, we show that the new invariant recovers refined Chern-Simons theory at roots of unity, leads to surgery formulae organized by Bailey chains, and satisfies $q$-difference equations that encode the 3-manifold character variety in the classical limit, in a way reminiscent of the AJ conjecture. We also propose a candidate for its categorification, which for lens spaces is given by a relative Lie algebra (co)homology.",
+   "authors": "Du Pei",
+   "id": "2612.22796",
+   "version": "2612.22796",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Massive Spectator Loops in the Primordial Tensor Spectrum",
+   "link": "https://arxiv.org/abs/2612.22868",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.22868v1 Announce Type: new Abstract: We study the one-loop corrections to the primordial gravitational-wave power spectrum induced by a massive spectator field during inflation. Approximating the inflationary background by an exact de Sitter spacetime, we employ dimensional regularization and the perturbative in-in formalism to calculate the loop corrections for arbitrary values of the spectator field mass \\(m\\). Using a Green function method, we develop an analytical approach to evaluate the nested in-in integrals associated with the cubic interaction Hamiltonian. The secular growth present in the individual cubic and quartic contributions cancels in their bare sum at fixed regulated dimension. We compute the contribution of local curvature counterterms to the tensor spectrum and use it to absorb the remaining time-independent ultraviolet pole at fixed renormalized Hubble rate. The resulting renormalized spectrum freezes on superhorizon scales, with a finite mass-dependent shift in its amplitude in the chosen subtraction prescription. In the heavy-mass limit, \\(m\\gg H\\), the direct contributions of order \\(m^4/M_P^4\\) cancel at fixed Hubble rate \\(H\\), leaving a correction of order \\(m^2H^2/M_P^4\\), up to a logarithmic dependence. We independently reproduce this result from the one-loop effective action, identifying the leading heavy-mass contribution with the renormalization of Newton's constant.",
+   "authors": "Hassan Firouzjahi, Haidar Sheikhahmadi",
+   "id": "2612.22868",
+   "version": "2612.22868",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "自由度/稳定性"
+   ]
+  }
+ ],
+ "errors": []
+}
