@@ -1,0 +1,200 @@
+{
+ "listing_date": "2026-12-16",
+ "generated_at": "2026-12-16T18:20:19+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 105,
+  "candidates": 21,
+  "core": 2,
+  "radar": 4,
+  "keyword": 3
+ },
+ "papers": [
+  {
+   "id": "2612.23128",
+   "title": "Lectures on Advanced General Relativity",
+   "cn_title": "高等广义相对论讲义",
+   "authors": "Grant N. Remmen",
+   "link": "https://arxiv.org/abs/2612.23128",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "score": 6.0,
+   "must_read": false,
+   "one_liner": "Remmen 的 LACES 2026 讲义系统梳理测地线汇、黑洞热力学、全息熵、渐近荷、散射振幅与 EFT 引力等高等广义相对论专题。",
+   "cn_summary": "广义相对论的研究生教学长期在“数学相对论”与“散射振幅/全息”两条路线间分裂：前者讲奇点定理、面积定理与准局域能量，后者讲自旋螺旋度、软定理与 EFT 算符，学生很难在同一门课里看到二者的接口。这套讲义试图在保留技术细节的前提下把两条路线并置，覆盖从汇的几何到高导数算符的完整链条。\n讲义以测地线汇的 Raychaudhuri 方程为主线，推出奇点定理与黑洞面积定理，再由此导出黑洞热力学与 Hawking 辐射；随后讨论全息熵的计算以及 ADM、BMS、准局域能量等荷的定义。后半部分转入微扰引力与散射振幅，包括自旋螺旋度形式、特殊场基、Weinberg 软定理与引力的自举；再把引力作为有效场论处理，讨论高导数算符、场重定义及与光子的相互作用。最后以微分形式收尾，涉及挠率与曲时空费米子，并附低维黑洞、紧化与黑洞微扰等专题。",
+   "cn_review": "【创新点】把数学相对论（汇、奇点/面积定理、准局域荷）与振幅/EFT 路线（自旋螺旋度、软定理、高导数算符）放进同一套讲义，并显式包含微分形式下的挠率与曲时空费米子，这种编排在现有教材中少见。\n【局限性】作为综述性讲义，各专题深度受课时限制，摘要未给出任何新结果或定量结论；对联络分支、非度规几何等修正引力议题基本不涉及，不能替代专门文献。\n【对 Rao 的意义】与 Rao 的引力热力学主线（Wald 熵、Iyer–Wald 荷、准局域能量）和曲时空 QFT（Elko、Bogoliubov）直接相关，可作为统一记号与推导路线的参考；挠率与曲时空费米子一节对 P1 的 NYTG 标量—张量纠缠背景有背景价值。",
+   "learn": "可借用的工具：Raychaudhuri 方程到面积定理的推导链（用于核对 FRW 视界热力学中表观视界单调性的论证）；ADM/BMS/准局域能量三种荷的对照表（对应 Rao 的协变荷与边界歧义学习模块）；微分形式表述下的挠率与曲时空费米子（对应 P1 的 NYTG 联络与 Elko 在 FLRW 的约化态）。需警惕：讲义采用自旋螺旋度与 EFT 算符基，与 Rao 常用的 SVT 分解、二阶作用量约定不同，做手征 GW 双折射时要注意 helicity 基与偏振基的换算。",
+   "topics": "暂无（讲义为综述，无具体新计算可承接；建议作为 P1 中 NYTG 曲时空费米子与挠率约定的查证来源，而非独立课题）。"
+  },
+  {
+   "id": "2612.24893",
+   "title": "A Noether-Theorem Formulation of the Holographic Gravitational Anomaly",
+   "cn_title": "全息引力反常的 Noether 定理表述",
+   "authors": "Zhe Feng, Weizhen Jia, Jie-qiang Wu",
+   "link": "https://arxiv.org/abs/2612.24893",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "score": 6.0,
+   "must_read": false,
+   "one_liner": "作者从全息重整化作用量（含边界拉氏量）出发建立 Noether 定理框架，在三维拓扑大质量引力中把全息引力与 Weyl 反常 Ward 恒等式实现为渐近荷不守恒的障碍。",
+   "cn_summary": "全息引力反常通常通过全息重整化作用量的变分、或对偶场论 Ward 恒等式来读，但渐近荷的 Noether 构造与反常之间的系统联系一直不够清晰：渐近微分同胚对应的 Noether 荷一般不守恒，其不守恒项从何而来、与协变相空间荷如何对应，缺少统一表述。\n作者从含边界拉氏量的全息重整化作用量出发，对保持一般类渐近 AdS 边界条件的渐近微分同胚构造 Noether 荷。结果显示这些荷一般不守恒，其不守恒由一个与位形无关、仅依赖边界度规与渐近对称参数的边界 2-形式控制；该 2-形式恰好复现对偶场论的全息引力与 Weyl 反常 Ward 恒等式。作者进一步证明 Noether 荷的变分与协变相空间荷的变分一致，且有限部分荷与全息应力张量给出的结果相符。",
+   "cn_review": "【创新点】把全息反常直接解释为渐近荷守恒的 Noether 障碍，并给出与位形无关的边界 2-形式；同时证明 Noether 荷变分与协变相空间荷变分一致、有限荷与全息应力张量一致，把三条原本分开的路线对齐。\n【局限性】显式实现只在三维拓扑大质量引力、且限于一类渐近 AdS 边界条件；边界 2-形式的“与位形无关”依赖该边界条件类，向四维或非 AdS 渐近的推广未在摘要中体现。\n【对 Rao 的意义】与 Rao 的协变荷/辛势与边界歧义学习模块直接相关：Noether 荷变分等于协变相空间荷变分这一结论，可用于核对 Iyer–Wald 荷在带边界项作用量中的边界项处理；对 P5（动态热流与协变荷通量）中“荷不守恒项”的识别有方法借鉴。",
+   "learn": "可借用：含边界拉氏量的全息重整化作用量下 Noether 荷的构造步骤，以及“荷不守恒 = 边界 2-形式”的记账方式——这与 Rao 在 f(Q) 联络方程依赖、非平衡 Eling–Guedens–Jacobson 扩展中遇到的边界项歧义是同一类问题。需警惕：三维拓扑大质量引力的渐近对称代数（含 Weyl 反常）与四维 FRW 视界的 Kodama 矢量/统一第一定律结构不同，不能直接搬用 2-形式表达式，只能借其“变分一致 + 有限荷匹配”的检验逻辑。",
+   "topics": "1) 与 P5 衔接：把“Noether 荷不守恒由边界 2-形式控制”的框架搬到 FRW 表观视界，检验统一第一定律中 Misner–Sharp 能量通量与 Kodama 荷的边界项是否可写成仅依赖诱导度规与视界生成元的 2-形式；第一步计算是在球对称 FRW 中写出含 Gibbons–Hawking 边界项的作用量对表观视界生成元的 Noether 变分。难度中等。2) 与协变荷学习模块衔接：在 f(Q) 中检验 Noether 荷变分与协变相空间荷变分是否仍一致（联络方程依赖可能破坏该等式），第一步是取规则联络 FRW 背景写出两套荷的变分差。"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2612.23621",
+   "title": "Scalar and tensor Cherenkov radiation in Horndeski cosmology",
+   "cn_title": "Horndeski 宇宙学中的标量与张量切伦科夫辐射",
+   "authors": "Yu-Qi Dong, Mohammad Ali Gorji, Shinji Mukohyama, Pavel Petrov, Georg Trenkler",
+   "link": "https://arxiv.org/abs/2612.23621",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "标量-张量"
+   ],
+   "one_liner": "该文建立 Horndeski 宇宙学中标量与张量引力切伦科夫辐射的统一经典与量子框架，并给出各相互作用项的能量损失率。",
+   "cn_summary": "引力切伦科夫辐射指物质粒子以超过引力波相速度运动时辐射引力波，是约束修正引力中引力波传播速度的经典手段。此前研究多集中于张量模与 $G_4$、$G_5$ 项，标量模的切伦科夫辐射以及经典与量子计算是否一致尚缺乏系统处理，而 Horndeski 理论中标量模的传播速度可偏离光速，这一问题直接关系到理论的可允许性。\n\n作者对最小耦合于度规的物质，推导其与传播引力模的相互作用并计算能量损失率，证明经典与量子结果在点粒子极限下、于理论有效范围内一致。关键结果：含 $G_3$ 的导数相互作用可在 $G_4$ 为常数且 $G_5=0$ 时仍允许标量切伦科夫辐射；$G_{4,X}$ 与 $G_5$ 项修改张量传播并允许张量切伦科夫辐射；还识别出一个额外标量耦合，使能量动量张量无迹的光子也能在适当条件下发射标量引力波；最后考察额外宇宙学物质组分如何修改标量传播与辐射。",
+   "cn_review": "【创新点】首次在 Horndeski 框架内把标量与张量切伦科夫辐射的经典、量子计算统一起来并验证二者在点粒子极限一致；指出 $G_3$ 项单独即可触发标量切伦科夫辐射，以及无迹能量动量张量的光子可发射标量引力波，这两点超出以往只关注 $G_4$、$G_5$ 的讨论。\n【局限性】分析限于最小耦合物质与 Horndeski 二阶作用量，未涉及 DHOST 等高阶推广；能量损失率仅在理论有效范围内成立，强耦合或紫外截断附近结论可能失效；摘要未给出对具体观测（如宇宙线、CMB）的定量约束。\n【对 Rao 的意义】与 Rao 的标量-张量/修正引力宇宙学主线及引力波双折射（速度/振幅）方向直接相关：标量模传播速度偏离光速正是标量-张量理论中速度约束的核心，可借用其能量损失率公式评估 Rao 关注的模型是否被切伦科夫辐射排除。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.25071",
+   "title": "Cosmic birefringence tomography with radio galaxies II: Constraints on dark energy induced birefringence and its frequency independence",
+   "cn_title": "射电星系宇宙双折射层析 II：暗能量诱导双折射及其频率无关性的约束",
+   "authors": "Fumihiro Naokawa, Toshiya Namikawa",
+   "link": "https://arxiv.org/abs/2612.25071",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "score": 5.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "宇称破缺引力",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文用射电星系样本约束暗能量诱导的宇宙双折射红移演化，排除非零整数 $n$ 的 $n\\pi$ 相位歧义解，并给出最严格的谱指数约束。",
+   "cn_summary": "宇宙双折射指线偏振光在传播中偏振面旋转，CMB 观测已报告约 $0.3^\\circ$ 量级的旋转角，但其起源（轴子类场、暗能量、系统误差）仍有争议。暗能量诱导的双折射预言旋转角随红移演化，且与频率无关，因此需要红移层析数据来区分机制；此前射电星系样本已用于层析，但相位歧义与频率依赖尚未系统处理。\n\n作者采用 Battye、Jackson 与 Browne（2026）的标准交叉样本，约束暗能量诱导双折射的红移演化。结论：对应 $n\\pi$ 相位歧义的非零整数 $n$ 的暗能量诱导双折射被排除；若 $n=0$，得 $\\beta_{\\mathrm{CMB}}=-0.3\\pm1.3~\\mathrm{deg}$，仍可能含校准角系统误差，与零一致，也与 CMB 观测报告的 $\\beta_{\\mathrm{CMB}}$ 在 $1\\sigma$ 内相符。进一步用该数据集检验频率依赖，得到晚期宇宙双折射谱指数的最严格约束 $d=-0.11^{+0.39}_{-0.33}$，以超过 $5\\sigma$ 排除法拉第旋转（$d=-2$）。",
+   "cn_review": "【创新点】把 $n\\pi$ 相位歧义显式纳入暗能量双折射的红移层析约束，排除所有非零整数 $n$ 分支；同时给出谱指数 $d=-0.11^{+0.39}_{-0.33}$，以 $>5\\sigma$ 排除法拉第旋转，是晚期双折射频率无关性的最强检验。\n【局限性】结果依赖射电星系交叉样本的校准角，$n=0$ 分支仍含系统误差；约束针对暗能量诱导机制，对轴子类场诱导的双折射不直接适用；摘要未说明样本量与选择效应。\n【对 Rao 的意义】与 Rao 的宇称破缺引力/CMB TB-EB 旋转方向相关，属现象学拟合类，方法新意有限；但 $n\\pi$ 相位歧义与频率无关性检验可作为 Rao 评估宇称破缺模型（如 Nieh–Yan、Chern–Simons 类）观测约束时的参照。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.23837",
+   "title": "Quasinormal Modes and Greybody Factors of Charged de Sitter Black Holes in Conformal Killing Gravity",
+   "cn_title": "共形 Killing 引力中带电 de Sitter 黑洞的准正规模与灰体因子",
+   "authors": "Yi-wen Liu, Zong-Yao Zhang, Qing-Quan Jiang",
+   "link": "https://arxiv.org/abs/2612.23837",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文用伪谱法与 WKB 计算共形 Killing 引力耦合非线性电动力学下带电 de Sitter 黑洞的标量准正规模与灰体因子，并分析 NED 参数的影响。",
+   "cn_summary": "准正规模刻画黑洞对扰动的动力学响应，灰体因子刻画散射性质，二者是黑洞热力学与引力波观测之间的桥梁。共形 Killing 引力是近年提出的修正引力，耦合非线性电动力学（NED）后带电 de Sitter 黑洞的扰动谱尚不清楚，而 NED 修正参数对谱与散射的影响需要定量刻画。\n\n作者用伪谱法与 WKB 近似研究无质量中性标量场扰动下的准正规模与灰体因子。结果：以 $Q$ 为横轴时，$\\mathrm{Re}(\\omega)$ 与 $-\\mathrm{Im}(\\omega)$ 曲线随 $f_k$ 增大先下移后上移；增大 $a_0$ 抑制灰体因子，增大 $f_k$ 增强灰体因子，与有效势垒的变化一致；由光子球模的基频与第一泛音重构的灰体因子与六阶 WKB 结果吻合良好，且随角量子数增大吻合改善。",
+   "cn_review": "【创新点】首次在共形 Killing 引力耦合 NED 的带电 de Sitter 黑洞中系统给出标量准正规模与灰体因子，并发现 $f_k$ 对谱的非单调影响及 $a_0$、$f_k$ 对灰体因子的相反作用。\n【局限性】仅考虑无质量中性标量扰动，未涉及电磁或引力扰动扇区；伪谱法与 WKB 均为数值近似，未讨论 NED 参数的理论允许范围；属现象学类，方法新意有限。\n【对 Rao 的意义】与 Rao 的黑洞热力学/修正引力主线擦边，同领域参考；其用光子球模频率重构灰体因子的做法可作为黑洞散射计算的工具参考，但共形 Killing 引力不在 Rao 当前课题卡内。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.23387",
+   "title": "Observational predictions and constraints for USR in Singular {\\alpha}-Attractor models",
+   "cn_title": "奇异 $\\alpha$-吸引子模型中超慢滚阶段的观测预言与约束",
+   "authors": "Michael Bacchi, Luiz Filipe Guimar\\~aes, Felipe Tovar Falciano",
+   "link": "https://arxiv.org/abs/2612.23387",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文在奇异 $\\alpha$-吸引子暴胀模型中系统扫描参数空间，用 ACT 数据、再加热不确定性与 PBH 丰度约束超慢滚阶段。",
+   "cn_summary": "超慢滚（USR）阶段偏离慢滚吸引子，放大小尺度标量功率谱，可产生原初黑洞（PBH）与标量诱导引力波（SIGW），是暴胀小尺度增强的常用机制。以往 USR 模型多通过基准参数选择来研究，缺乏系统参数扫描；而最新 ACT 数据偏好更大的谱指数，需要检验奇异 $\\alpha$-吸引子模型能否同时满足大尺度 CMB 约束与小尺度增强。\n\n作者在势能中加入高斯凸起诱导 USR 阶段，系统探索参数空间：计算背景演化、功率谱与双谱，在 CMB 尺度施加大尺度约束并计入再加热持续时间的不确定性，再用 PBH 丰度进一步约束参数空间，最后筛选出产生显著增强的参数区域。",
+   "cn_review": "【创新点】把此前用于多场模型的系统参数扫描方法移植到奇异 $\\alpha$-吸引子 USR 模型，并同时计入再加热时长不确定性与 PBH 丰度约束，而非只给基准点。\n【局限性】摘要未给出具体约束数值与允许参数区间；双谱计算与 PBH 丰度约束依赖若干近似；属现象学类，方法新意有限。\n【对 Rao 的意义】与 Rao 的暴胀微扰/原初谱主线擦边，同领域参考；其计入再加热不确定性的 CMB 尺度约束流程，可在 Rao 处理暴胀扰动与原初手征谱时作为约束方法参照。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2612.23173",
+   "title": "Simplicity of correlators in inflationary models",
+   "cn_title": "暴胀模型中关联函数的简洁性",
+   "authors": "Yang Li, Yingxuan Xu",
+   "link": "https://arxiv.org/abs/2612.23173",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "matched_keywords": [
+    "宇称破缺"
+   ],
+   "one_liner": "该文分析暴胀时间依赖如何破坏等时宇宙学关联函数相对波函数系数的符号字母简化，并给出字母回归的阶数规律。",
+   "cn_summary": "等时宇宙学关联函数由波函数系数构造，已知在共形耦合立方三角形中，28 个波函数符号字母有 16 个不出现在关联函数里：9 个需要 in–in 围道中不可能出现的传播子组合，7 个在时间反射分支间相消。但这一简洁性是否在真实暴胀时间依赖下保持，此前没有系统回答，而它直接关系到关联函数的解析结构与计算复杂度。\n作者在共形耦合立方三角形中引入时间依赖的相互作用轮廓，发现反射相消被破坏，7 个相消字母在一阶回归，另 9 个仍缺失；当内部模函数也演化时，围道限制被解除，全部 16 个字母在一阶回归。同一围道组装机制还推迟了仅由模修正产生的字母。在宇称奇 Goldstone 五点交换中，选定的折叠字母在形变参数二阶、三阶进入波函数，在关联函数中晚一阶出现。",
+   "cn_review": "【创新点】把“关联函数比波函数系数更简单”这一静态结论推广到含时间依赖的暴胀背景，并定量区分两类字母缺失机制（围道限制 vs 反射相消）在不同阶的回归行为，给出“模函数演化解除围道限制”这一明确判据。\n【局限性】分析限于共形耦合立方三角形与宇称奇 Goldstone 五点交换等特定拓扑，结论的阶数规律是否对一般质量、一般相互作用轮廓成立未在摘要中体现；也未讨论 de Sitter 等距不变性破缺后的重整化与边界项处理。\n【对 Rao 的意义】与 Rao 的暴胀微扰、原初手征谱研究线（宇称奇 Goldstone 五点、手征分配）相关，可作为检验 P1 中 NYTG 不规则联络宇宙标量—张量纠缠计算时关联函数解析结构的参照；符号字母与围道组装方法可迁移到非标准模函数的计算。"
+  },
+  {
+   "id": "2612.23298",
+   "title": "Worldsheet perspective on non-supersymmetric AdS$_{3}$ vacua",
+   "cn_title": "非超对称 AdS$_3$ 真空的世界面视角",
+   "authors": "Camille Eloy, Michele Galli",
+   "link": "https://arxiv.org/abs/2612.23298",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "该文构造了对应非超对称 AdS$_3\\times S^3\\times T^4$ 形变背景的世界面理论，并发现环面世界面规范不变性使连续形变参数离散化。",
+   "cn_summary": "此前用例外场论在超引力极限构造了一个纯 NSNS 背景，它是 AdS$_3\\times S^3\\times T^4$ 的形变：压扁 $S^3$ 并把一个环面方向与 $S^3$ 角混合，破坏全部超对称但在 II 型超引力中微扰稳定。该解在弦论层面是否有世界面描述、其连续形变参数是否受量子条件约束，是判断它是否为真正弦论真空的关键。\n作者把两个自由场耦合到 $\\mathrm{SU}(2)\\times\\mathrm{U}(1)$ WZW 模型，再对等距群的一个特定零子群做规范，构造出世界面理论。结果显示环面世界面上的量子规范不变性把连续形变参数离散化，这一效应在超引力中即使计入 $\\alpha'$ 修正也看不到；随后通过适当施加 BRST 约束，在世界上直接重现了文献中的 Kaluza–Klein 谱。",
+   "cn_review": "【创新点】首次给出该非超对称形变背景的显式世界面构造，并指出量子规范不变性导致的参数离散化是超引力（含 $\\alpha'$ 修正）无法察觉的效应，同时用 BRST 约束复现 KK 谱作为一致性检验。\n【局限性】构造依赖纯 NSNS 背景与特定零子群规范，是否适用于更一般的形变或含 RR 通量背景未体现；摘要未说明离散化后允许的参数取值及对应的谱是否仍微扰稳定。\n【对 Rao 的意义】属纯弦论/世界面技术，与 Rao 的引力热力学、修正引力主线无直接接口；仅在高维统一与 KK 谱降维方法上有背景参考价值，同领域参考。"
+  },
+  {
+   "id": "2612.25146",
+   "title": "Shockwaves in type IIB warped compactifications and graviton mediated amplitudes",
+   "cn_title": "IIB 型翘曲紧化中的冲击波与引力子媒介振幅",
+   "authors": "Naman Agarwal, Ratul Mahanta",
+   "link": "https://arxiv.org/abs/2612.25146",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "该文在 Calabi–Yau 定向折叠的 IIB 翘曲通量紧化中构造精确引力冲击波解，并由时间延迟提取含整个 KK 引力子塔的树级高能小角散射振幅。",
+   "cn_summary": "引力冲击波是研究高能小角散射与经典 Regge 增长的经典工具，但此前多在纯 AdS 或简单翘曲背景中构造，缺少在带通量与模稳定的真实 IIB 紧化中的精确解，也缺少来自弦论自身而非点粒子的冲击波源。\n作者在 Calabi–Yau 定向折叠上的 IIB 翘曲通量紧化中构造精确冲击波解，除常规无质量点粒子外，还识别出填充 D3 膜上的零规范场构型作为弦论内部源（需成对取相反符号）。利用无质量探针穿过冲击波的时间延迟，提取高能小角区树级引力子媒介散射振幅，包含整个 Kaluza–Klein 引力子塔交换；翘曲与通量效应通过 4D 牛顿常数及 KK 引力子的质量与内部波函数进入。文中还讨论未稳定模作为额外冲击波源的可能，以及对经典 Regge 增长猜想的含义。",
+   "cn_review": "【创新点】给出带通量翘曲紧化中的精确冲击波解，并首次把 D3 膜零规范场构型作为弦论内部冲击波源；振幅计算系统纳入整个 KK 塔，使翘曲与通量效应以 4D 牛顿常数和 KK 波函数形式显式出现。\n【局限性】结果限于树级、高能小角区，未涉及圈修正与 Regge 极限下的非微扰行为；未稳定模作为源的讨论停留在定性层面，摘要未给出对 Regge 增长猜想的定量结论。\n【对 Rao 的意义】属纯弦论/振幅形式技术，与 Rao 的引力热力学与修正引力主线无直接接口；KK 塔交换与翘曲波函数的处理方式对高维统一降维有背景参考价值，同领域参考。"
+  }
+ ]
+}
