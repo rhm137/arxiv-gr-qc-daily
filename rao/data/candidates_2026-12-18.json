@@ -1,0 +1,307 @@
+{
+ "listing_date": "2026-12-18",
+ "no_update": false,
+ "total_new_unseen": 118,
+ "passed_prefilter": 16,
+ "candidates": [
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
+   "link": "https://arxiv.org/abs/2612.28281",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28281v1 Announce Type: new Abstract: The gauge fields that source a chiral gravitational wave (GW) background in axion inflation also generate inflaton fluctuations. If these fluctuations appreciably modify gauge production, GW predictions based on a homogeneous inflaton become unreliable. We ask whether a non-canonical kinetic term can enhance the GW signal while keeping inflaton gradients small, even in the presence of significant gauge backreaction. To test the homogeneous approximation, we monitor the fractional change in the inflaton kinetic density due to spatial gradients. We first compare canonical and non-canonical models with nearly identical histories of the gauge production parameter $\\xi$ in the absence of backreaction. Including backreaction yields a GW peak about seventeen times higher in the non-canonical model, with small gradients in both cases. We then scan the gauge coupling and the potential slope for a canonical inflaton and three non-canonical benchmarks with power-law kinetic terms. All three non-canonical benchmarks admit nearly maximally chiral signals with present-day peak amplitudes $\\Omega_{\\mathrm{GW},0}h^2\\sim10^{-8}$ while the gradient correction stays below $5\\%$ throughout the evolution. At fixed gauge coupling, the largest GW peak consistent with this bound can be more than an order of magnitude higher in the non-canonical case. These results further motivate searches for circular polarization as a probe of parity violation during inflation.",
+   "authors": "Jun'ya Kume",
+   "id": "2612.28281",
+   "version": "2612.28281",
+   "kscore": 10,
+   "ktags": [
+    "宇宙学",
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Imprint of a transient resonance in gravitational waves from a chaotic orbit",
+   "link": "https://arxiv.org/abs/2612.28222",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28222v1 Announce Type: new Abstract: Bound orbits in non-integrable spacetimes can linger temporarily near resonant islands and move in a nearly regular manner, and whether the orbital information carried by such a transient resonance survives in gravitational radiation has remained unclear. We report the first recovery of a resonant frequency ratio from the gravitational-wave spectrum of a transient resonance. For a neutral test particle orbiting a magnetized Schwarzschild black hole, we identify an interval of near-$3{:}5$ motion and compute both gravitational-wave polarizations in the mass quadrupole approximation. After we align the initial azimuthal angles of successive return segments, both polarizations recur in nearly the same pattern, which reflects the approximate recurrence of the radiating source configuration. The complex Fourier amplitudes of the original waveforms further reveal that selected frequency components accumulate coherently across successive returns, while the corresponding spectral peaks lie near integer linear combinations of the mean orbital frequencies. Once we identify the harmonic indices from orbital information, three spectral peak frequencies yield a radial-to-polar frequency ratio of 0.60001, close to the resonant value of 3/5. These results demonstrate that the gravitational-wave spectrum retains the dynamical information of a transient orbital resonance through coherent harmonic structures, and they offer a probe of orbital non-integrability in gravitational radiation.",
+   "authors": "Wenfu Cao, Li Huang, Hongsheng Zhang",
+   "id": "2612.28222",
+   "version": "2612.28222",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "quant-ph"
+   ],
+   "title": "Smoothing the Page Curve of Reflected Entropy",
+   "link": "https://arxiv.org/abs/2612.27356",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.27356v1 Announce Type: new Abstract: The classical holographic prescription for reflected entropy jumps when the entanglement wedge disconnects. For semiclassical coherent states, we propose $S_R=2p_c\\,EW_c$ at leading order, with $p_c$ the probability that the minimal surface bounds a connected wedge and $EW_c$ its cross-section in Planck units. An $O(\\sqrt G)$ spread in the area gap smooths the jump and suppresses sectors that are leading for fixed-area states. We derive the formula in a two-tensor model of a four-boundary AdS$_3$ wormhole with Gaussian heavy OPE coefficients and predict the transition profile for two vacuum intervals in holographic CFT$_2$.",
+   "authors": "Pratik Rath",
+   "id": "2612.27356",
+   "version": "2612.27356",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Emergent Spacetime from Bilocal Fields in AdS$_3$ and dS$_3$",
+   "link": "https://arxiv.org/abs/2612.28664",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28664v1 Announce Type: new Abstract: In bilocal holography the higher-spin dual of a large-$N$ vector model is reconstructed from the boundary theory. Its fields are the bilocal collective field written in new variables, and its interactions, order by order in $1/N$, are the vertices of the collective action. To see how spacetime emerges, we determine for a two-dimensional boundary where the bulk field built from a given bilocal is located. Matching the conformal generators of a bilocal on a Lorentzian boundary with the isometries of AdS$_3$, we construct the change of variables that carries a wave packet of the bilocal field at two points to a wave packet of the bulk field at one point. For a scalar family the image of the bilocal with the charges of a local operator lies at the maximum of the exact bulk wavefunction. For free constituents the matching has two kinds of solutions. A pair of opposite chiralities goes to a null ray of a bulk scalar, and a pair of the same chirality to a chiral field of higher spin on the boundary, as expected in three dimensions, where such fields do not propagate. Off shell, a bilocal whose image has zero spin goes to the geodesic that ends on its two points, and proper length along it is a rapidity of the boundary momenta. The entanglement entropy of an interval is $c/6$ times the range of this rapidity, the holographic UV cutoff bounds its Lorentz factor, and the $i\\pi c/6$ of the timelike entanglement entropy comes from its imaginary part. The bilocals in the domain of dependence of an interval fill its entanglement wedge, and their momenta decide which bulk states they reach. On a Euclidean boundary the matching with $SO(1,3)$ gives maps to dS$_3$ that send a pair of points at future infinity either to the bifurcation circle of a static-patch horizon, half of which gives the real part of the de Sitter pseudo entropy, or to the worldlines of the static-patch observers.",
+   "authors": "Vatsal Garg, Euihun Joung, Kyung-Sun Lee, Nohhyun Myung, Junggi Yoon",
+   "id": "2612.28664",
+   "version": "2612.28664",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Emergent Spacetime from Bilocal Fields beyond the Vacuum",
+   "link": "https://arxiv.org/abs/2612.28767",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28767v1 Announce Type: new Abstract: In bilocal holography the higher-spin dual of a large-$N$ vector model is reconstructed from the boundary theory by a change of variables from the bilocal collective field to bulk fields. For a two-dimensional boundary it carries a bilocal wave packet at two points to a bulk wave packet at one point, and so locates the reconstructed field in AdS$_3$. It is fixed by the conformal group and not by the state, so it can be carried beyond the vacuum, to other geometries and to excited states. We write it in global AdS$_3$, conical defects, BTZ black holes and patches of dS$_3$, in the coordinates and momenta of each geometry. For a bilocal whose image has zero spin it takes the same form in every chart of AdS$_3$, with the image given by the null vectors of the two points weighted by their masses. Such a bilocal goes to the geodesic that ends on its two points, which gives the entanglement entropy on the circle, around a defect and at finite temperature. The horizon of the black hole and the worldline of a defect emerge as images of bilocals at the fixed points of the identification, and a pair with one point on each boundary goes to the geodesic through the Einstein-Rosen bridge. For the state created by a local operator, we find in closed form the equal-time bilocal that carries its six conformal charges. Its image is the infalling particle of the momentum/complexity correspondence, and for a scalar operator on the line it follows the maximum of the exact bulk wavefunction. On the line, on the circle and at finite temperature, the proper radial momentum of the particle is a difference of two corner energies of the bilocal measured at the particle, and the rate of the spread complexity is exactly $-2\\hat\\alpha$ times this momentum, with $\\hat\\alpha$ the hopping scale of the Lanczos coefficients. The complexity itself is the size of the bilocal, with each endpoint weighted by its energy.",
+   "authors": "Vatsal Garg, Euihun Joung, Kyung-Sun Lee, Nohhyun Myung, Junggi Yoon",
+   "id": "2612.28767",
+   "version": "2612.28767",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Chern--Simons origin of Sen's action and its non-Abelian generalisation",
+   "link": "https://arxiv.org/abs/2612.29136",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.29136v1 Announce Type: new Abstract: We derive Sen's action for self-dual fluxes on the boundary of a doubled Chern-Simons theory. Starting from the gauge-invariant edge action of arXiv:2212.11412, we show that the difference of two copies with the same boundary chirality reduces to Sen's action, with the two Chern-Simons fields supplying the physical and the shadow flux separately. Keeping the boundary Stueckelberg field explicit one obtains in addition the potential-flux action of arXiv:2511.23350, arXiv:2606.18013, whose gauge choices relate Sen's formulation to the description in terms of gauge potentials. We extend the construction to curved spacetime, with independent metrics for the two sectors, and to Abelian twisted self-duality. Finally, starting from three-dimensional non-Abelian Chern-Simons theory we derive a two-dimensional non-Abelian Sen-type action with a Wess-Zumino term, in which the physical and shadow sectors are now described by two decoupled chiral WZW models.",
+   "authors": "Klaus Bering, Subhroneel Chakrabarti, Ond\\v{r}ej Hul\\'ik",
+   "id": "2612.29136",
+   "version": "2612.29136",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Self-Dual Higher-Spin Holography on Squashed Spheres",
+   "link": "https://arxiv.org/abs/2612.29374",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.29374v1 Announce Type: new Abstract: We show that a deformation of the conformal boundary can generate nontrivial higher-spin Weyl curvatures in four-dimensional self-dual higher-spin gravity, even when the corresponding gauge connections are consistently truncated. Using the reduced equations of Didenko and Korybut, we consider the regular Euclidean Taub--NUT-AdS filling of the squashed three-sphere and obtain the exact nonlinear scalar response for both admissible boundary quantizations. Comparing with the free and critical $O(N)$ vector models at large $N$, we identify a universal relation between the scalar responses in the two quantizations and isolate normalization-independent observables that distinguish the self-dual theory from conventional vector-model holography. At quadratic order in the squashing, we explicitly reconstruct the induced positive-helicity spin-two and spin-four Weyl curvatures and derive a selection rule restricting their contributions to the homogeneous scalar response at cubic order. Finally, we discuss the implications of these results for a possible parity-even completion and for the holographic interpretation of the self-dual theory.",
+   "authors": "Felipe Diaz",
+   "id": "2612.29374",
+   "version": "2612.29374",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Chaos bound restoration and near-Nariai saturation for spinning particles in Kerr-Newman-de Sitter spacetime",
+   "link": "https://arxiv.org/abs/2612.27928",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.27928v1 Announce Type: new Abstract: In this paper, we investigate the chaos bound for unstable circular orbits of neutral spinning test particles in Kerr--Newman--de Sitter spacetime. As the cosmological constant increases, the bound can be violated and subsequently restored, with the occurrence of restoration depending on the particle spin. In the cold limit, the radial Lyapunov exponent can remain finite and nonzero as the event-horizon surface gravity vanishes. In the Nariai limit, however, we analytically show that the ratio of the exponent to the surface gravity approaches unity independently of the particle spin and angular momentum. The coefficient of the first relative correction can change sign with the particle spin, determining whether the bound is approached from the satisfied or violated side. For the parameters considered, switching from fixed total angular momentum to matched orbital angular momentum reverses the linear spin response of the critical charge. The spin-induced reversal of the approach to saturation, however, persists under both constraints.",
+   "authors": "Xiaowei Li, Guoping Li",
+   "id": "2612.27928",
+   "version": "2612.27928",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Near-horizon instabilities in parametrized beyond-Teukolsky equations",
+   "link": "https://arxiv.org/abs/2612.28840",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28840v1 Announce Type: new Abstract: We show that the parametrized beyond-Teukolsky framework can give rise to a novel class of near-horizon instabilities of tachyonic nature once its deviations parameters exceed a threshold. The unstable frequencies depend on the horizon angular frequency and surface gravity, the spin weight $s$ and azimuthal number $m$, and the horizon value of the deformed potential. They coalesce at the Kerr horizon-mode frequency when the deformation vanishes. (2+1)-dimensional scattering experiments with Gaussian wave packets exhibit growing signals, whose onset and growth rate depend on the magnitude of the deformation to the Teukolsky potential. We implement an exterior hyperboloidal layer for the modified Teukolsky equation and extract waveforms directly at future null infinity. In the frequency domain, we identify the unstable modes with three methods that are in remarkable agreement with the time-domain simulations, and we further motivate them with a modified Regge-Wheeler equation in the spherically symmetric case. We identify these frequencies as square-root branch points of the Green's function. For generic compact exterior data, the unstable branch contribution at future null infinity grows exponentially with a $u^{-3/2}$ prefactor, where $u$ is retarded time. Its amplitude can be computed explicitly from the initial data. At late times, the hyperboloidal waveform agrees with the branch integral to a relative difference below $10^{-5}$, and the power-law correction explains the slow convergence of the growth rates extracted from the simulations.",
+   "authors": "Ciro De Simone, Sebastian H. V\\\"{o}lkel, Kostas D. Kokkotas, Salvatore Capozziello, An\\i l Zengino\\u{g}lu",
+   "id": "2612.28840",
+   "version": "2612.28840",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "title": "Probing modified gravity through the trapping of light",
+   "link": "https://arxiv.org/abs/2612.28899",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28899v1 Announce Type: new Abstract: We develop quantitative criteria for marginal-sphere recovery in spherical modified gravity, continuing the local trapping obstructions of a companion Letter through source-amplitude bounds and exact dynamical applications. Non-affine, boost-covariant transport laws separate longitudinal null focusing from the mixed channel that transports the opposite expansion. Their integrated forms specify the compensation needed to restore marginality, and a recovery-before-focusing obstruction bounds when that compensation can be completed within a regular segment. In metric $f(R)$ gravity with $F=df/dR>0$, the Wald-area variable $Fr^2$ removes scalaron acceleration from longitudinal focusing and all scalaron derivatives from weighted cross-transport. We establish the corresponding budgets and a Jordan-frame focusing bound, with an explicit conformal-normalization check. An established time-dependent vacuum $f(R)\\propto R^{3/2}$ background provides an exact application: area and Wald-area expansions recover at different positions on the same ingoing null generator while both longitudinal curvature channels remain positive. Closed recovery integrals locate the two marginal crossings before the central caustic. Reissner--Nordstr\\\"om, a charged nonconstant-curvature solution, and charged Vaidya provide complementary tests of compensation, off-horizon Wald-area marginality, and marginal-tube motion. The results concern regular null segments and do not imply global escape or Cauchy-horizon stability.",
+   "authors": "Francisco S. N. Lobo",
+   "id": "2612.28899",
+   "version": "2612.28899",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Four-Gluon Amplitudes in Global de Sitter Spacetime",
+   "link": "https://arxiv.org/abs/2612.27378",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.27378v1 Announce Type: new Abstract: We study four-gluon scattering processes in Yang-Mills theory in global de Sitter spacetime, with the gluon states in the Hilbert space of de Sitter symmetry group representations. At the tree level, the scattering amplitudes obey similar selection rules and conservation laws as their counterparts in Minkowski spacetime. All nonvanishing amplitudes describe the processes with MHV helicity configurations. They are functions of integer (or half-integer) quantum numbers and are finite for all values allowed by the selection rules. The MHV amplitudes have a simple form, similar to the conformal block decomposition of four-point functions in conformal field theory. We show that in the flat limit of infinite de Sitter radius, they reproduce standard MHV amplitudes.",
+   "authors": "Tomasz R. Taylor, Bin Zhu",
+   "id": "2612.27378",
+   "version": "2612.27378",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "title": "Full-Color Two-Loop Six-Gluon Amplitudes in $\\mathcal{N}{=}4$ Super Yang-Mills Theory",
+   "link": "https://arxiv.org/abs/2612.28027",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28027v1 Announce Type: new Abstract: We determine the symbols of the full-color two-loop six-gluon hard functions in $\\mathcal{N}{=}4$ super Yang--Mills (sYM) theory in both the maximally helicity-violating (MHV) and next-to-MHV (NMHV) sectors. We construct a candidate alphabet of 4,519 letters by combining known lower-point and planar alphabets with a Landau analysis of nonplanar six-point topologies, and obtain the color-dressed prefactors from four-dimensional cuts. After imposing symmetries and spurious-pole cancellation, we fix the ansatz uniquely using timelike collinear factorization and only the color structure of spacelike splitting for the same gluon pair. The results reproduce the timelike triple-collinear limit and the leading multi-Regge logarithm in all color components. We also extract full-color symbols for two-loop spacelike triple-collinear splitting corrections and double-soft gluon currents.",
+   "authors": "Qu Cao, Qinglin Yang, Liang Zhang",
+   "id": "2612.28027",
+   "version": "2612.28027",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "title": "Just a Phase? Dark Energy Transitions in Light of DESI",
+   "link": "https://arxiv.org/abs/2612.27368",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.27368v1 Announce Type: new Abstract: Does the observational preference for evolving dark energy imply a period of phantom-like behavior? We investigate whether a rapid phase transition converting a fraction of dark-sector vacuum energy into a redshifting fluid can accommodate this preference while maintaining $w_{\\rm eff}\\geq-1$ throughout cosmic history. Using CMB, DESI BAO, and three Type Ia supernova compilations, we find that the data primarily constrain the net dilution of dark-sector energy, with remarkably little sensitivity to the equation of state of the transition products. The preference for a recent transition is weakly localized and depends on the supernova compilation, with DES-Dovekie and Union3 favoring $z_{\\rm PT}\\sim 0.15$ and $0.2$, respectively. Despite their qualitatively different dynamics, transitions to matter and phantom-crossing $w_0w_a$ favor nearly identical epochs of matter--dark-sector equality and subsequent energy dilution across supernova compilations. Phase transitions better accommodate supernova distances, while $w_0w_a$ better accommodates DESI BAO and provides a modestly better overall fit. Much of the observational signature of phantom-crossing $w_0w_a$ can thus be reproduced by a dark sector with entirely non-phantom dynamics.",
+   "authors": "Seth Koren, Sai Chaitanya Tadepalli, Yuhsin Tsai",
+   "id": "2612.27368",
+   "version": "2612.27368",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
+   "link": "https://arxiv.org/abs/2612.28183",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.28183v1 Announce Type: new Abstract: We investigate the impact of baryon acoustic oscillation (BAO) tracers from the Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) on dark energy. We combine individual, leave-one-out, and multi-tracer BAO configurations with Type~Ia supernovae (DESY5 and Union3). To break parameter degeneracies, we also incorporate a \\textit{Planck} cosmic microwave background (CMB) acoustic scale prior $\\theta$ and a Big Bang Nucleosynthesis (BBN) prior, and quantify departures from the standard $\\Lambda$CDM cosmology under both the $w$CDM model and the Chevallier--Polarski--Linder (CPL) parameterization. We find that departures from $w=-1$ in the $w$CDM model are primarily driven by LRG2 and $\\mathrm{Ly}\\alpha$, whereas the preference for dynamical dark energy ($w_a<0$) in the CPL parameterization is mainly driven by LRG3+ELG1, ELG2, and QSO. In addition, the choice of supernova sample can significantly affect the results: for any combination, DESY5 shows a greater deviation from $\\Lambda$CDM than Union3. These findings reveal that the BAO tracers dominating departures from $\\Lambda$CDM are model dependent, underscoring the importance of tracer selection when testing dark energy and providing key guidance for future DESI analyses.",
+   "authors": "Kai-Lin Qin, Hai-Nan Lin",
+   "id": "2612.28183",
+   "version": "2612.28183",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Exact Multifield Perturbations Beyond de Sitter",
+   "link": "https://arxiv.org/abs/2612.29224",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.29224v1 Announce Type: new Abstract: We derive solutions for inflationary backgrounds with turns in field space that are exact in constant Hubble flow parameter, turn rate, and entropy mass. Identifying the curvature momentum and the entropy perturbation as relevant variables, we show that the mode equations obey a coupled Bessel system, with Bessel indices set by the Hubble flow parameter and entropy mass. We prove that systems with integer-shifted Bessel indices are canonically equivalent and {construct outgoing solutions for continuous shifts}. Imposing Bunch-Davies initial conditions, we construct the exact mode functions and calculate the late-time power spectra. It follows that turning suppresses the tensor-to-scalar ratio while leaving the curvature spectral index invariant. To our knowledge, this is the first exact solution for multifield inflation beyond slow roll that is compatible with CMB observations.",
+   "authors": "Margherita Putti, Diederik Roest",
+   "id": "2612.29224",
+   "version": "2612.29224",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "title": "Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints",
+   "link": "https://arxiv.org/abs/2612.29400",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.29400v1 Announce Type: new Abstract: The standard cosmological analysis of the cosmic microwave background (CMB) models reionization as a step-like transition. We show that current data disfavor this model, and that the optical depth $\\tau$, which is degenerate with the amplitude of the primordial fluctuations, depends on the assumed ionization history. We perform a principal-component analysis of reionization, which assumes no functional form for its history between $5 < z< 30$, with CMB data from Planck, ACT and SPT-3G, and find $\\tau=0.063\\pm0.006$, of which $\\tau_8=0.013\\pm0.008$ comes from $z>8$ ($\\tau<0.074$ and $\\tau_8<0.026$ at the $95\\%$ confidence level). We provide the resulting posterior as a normalizing flow effective CMB likelihood that can constrain any model for the ionization history in this range, orders of magnitude faster than a Boltzmann solver. We also build a likelihood for current astrophysical constraints on the neutral hydrogen fraction and for the kinetic Sunyaev--Zel'dovich (kSZ) amplitude. As worked examples we constrain four reionization models with both likelihoods. The CMB alone does not distinguish them. With the astrophysical data and the kSZ amplitude, the standard step-like transition is disfavored at $2.5\\sigma$ against a single transition that occurs significantly more slowly. Other, more flexible reionization histories, including ones with an additional early partial ionization, remain allowed: they keep $\\tau_8\\simeq0.006$-$0.007$, against $\\tau_8\\lesssim0.001$ for the single transitions, and improved data at $z>8$ can distinguish them.",
+   "authors": "Giorgio Tolomelli, Marco Raveri, Wayne Hu",
+   "id": "2612.29400",
+   "version": "2612.29400",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  }
+ ],
+ "errors": []
+}

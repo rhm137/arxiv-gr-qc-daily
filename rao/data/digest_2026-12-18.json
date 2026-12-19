@@ -1,0 +1,142 @@
+{
+ "listing_date": "2026-12-18",
+ "generated_at": "2026-12-19T10:44:38+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 118,
+  "candidates": 16,
+  "core": 2,
+  "radar": 3,
+  "keyword": 1
+ },
+ "papers": [
+  {
+   "id": "2612.29224",
+   "title": "Exact Multifield Perturbations Beyond de Sitter",
+   "cn_title": "超越 de Sitter 的精确多场扰动解",
+   "authors": "Margherita Putti, Diederik Roest",
+   "link": "https://arxiv.org/abs/2612.29224",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 6.0,
+   "must_read": false,
+   "one_liner": "该文在常哈勃流参数、常转向率与常熵质量下构造多场暴胀的精确模函数，证明转向压低张标比而不改变曲率谱指数。",
+   "cn_summary": "多场暴胀中转向（turn）会激发熵扰动并反馈到曲率扰动，但以往解析结果几乎都限于慢滚或 de Sitter 近似，无法同时处理非慢滚与转向。由于 CMB 观测已把张标比压得很低，转向能否在不改变曲率谱指数的前提下压低张标比，是一个可直接检验的解析问题，值得做精确解。\n作者取常哈勃流参数 $\\epsilon$、常转向率 $\\omega$ 与常熵质量 $M_{\\rm ent}$，以曲率动量与熵扰动为变量，把模方程化为耦合 Bessel 系统，Bessel 指标由 $\\epsilon$ 与 $M_{\\rm ent}$ 决定。文中证明指标相差整数的系统彼此正则等价，并对连续平移构造出射解；施加 Bunch–Davies 初条件后得到精确模函数与晚期功率谱。结果显示转向压低张标比 $r$ 而保持曲率谱指数 $n_s$ 不变，作者称这是首个与 CMB 观测相容、超越慢滚的多场精确解。",
+   "cn_review": "【创新点】把常 $\\epsilon$、常转向率、常熵质量三者同时保留，得到耦合 Bessel 系统的精确解，并给出“整数平移指标正则等价”这一结构性结论，使连续平移的出射解可构造；由此得到转向压低 $r$ 而 $n_s$ 不变的解析结论，而非数值拟合。\n【局限性】常转向率与常熵质量是强假设，真实转向通常随时间变化；只处理线性扰动与两场情形，未涉及非高斯性、等曲率模的观测约束，也未讨论强转向下的背景稳定性。摘要未给出与具体观测数据的定量拟合。\n【对 Rao 的意义】与 Rao 的暴胀微扰、规范—共形不变量与模函数线直接相关，可作为多场转向背景下模函数构造的解析模板；其 Bessel 指标平移等价性对处理非慢滚背景下的 Bogoliubov 系数有借鉴价值。",
+   "learn": "可借用两点：一是把曲率动量而非曲率本身作为变量，使二阶作用量在常转向率下化为耦合 Bessel 方程，这是处理非慢滚多场扰动的实用变量选择；二是 Bessel 指标整数平移等价性，可用于判断不同参数区间的模函数是否只差正则变换，避免重复计算。需警惕约定差异：文中 $\\epsilon$ 为常哈勃流参数（与慢滚 $\\epsilon$ 定义可能不同），转向率 $\\omega$ 的符号约定直接影响熵—曲率耦合项符号，与 Rao 现有规范—共形不变量记号对接时须先核对。",
+   "topics": "暂无"
+  },
+  {
+   "id": "2612.28281",
+   "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
+   "cn_title": "非正则轴子暴胀中带均匀反作用的增强手征引力波",
+   "authors": "Jun'ya Kume",
+   "link": "https://arxiv.org/abs/2612.28281",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "score": 5.0,
+   "must_read": false,
+   "one_liner": "该文比较正则与非正则轴子暴胀，发现非正则动能项在梯度修正低于 5% 时仍可把手征引力波峰值提高约十七倍。",
+   "cn_summary": "轴子暴胀中规范场既产生手征引力波背景，也激发暴胀子涨落；若涨落显著改变规范场产生，基于均匀暴胀子的引力波预言就不可靠。问题在于：能否用非正则动能项在保持暴胀子梯度很小的同时增强引力波信号，即便存在显著规范反作用。\n作者监测空间梯度引起的暴胀子动能密度相对变化以检验均匀近似。先比较无反作用时规范产生参数 $\\xi$ 历史几乎相同的正则与非正则模型，加入反作用后非正则模型的引力波峰值高约十七倍，两者梯度都小。再对正则暴胀子与三个幂律动能基准扫描规范耦合与势斜率：三个非正则基准都给出近最大手征信号，今日峰值振幅 $\\Omega_{\\mathrm{GW},0}h^2\\sim10^{-8}$，而梯度修正全程低于 $5\\%$；固定规范耦合时，满足该界的最大引力波峰值在非正则情形可高出一个量级以上。",
+   "cn_review": "【创新点】用“梯度引起的动能密度相对变化”作为均匀近似的定量判据，并据此在固定 $\\xi$ 历史下做正则/非正则对照，给出峰值高约十七倍、梯度修正低于 $5\\%$ 的具体数字，比只比较 $\\xi$ 曲线更有说服力。\n【局限性】属现象学/数值扫描类，三个非正则基准均为幂律动能，未给出一般动能函数的解析条件；均匀近似判据只监控动能密度梯度，未直接检验规范场方程中梯度项的贡献；未与 CMB 或脉冲星计时阵列数据做定量对比。\n【对 Rao 的意义】与 Rao 的宇称破缺引力、手征引力波与 CMB TB/EB 线相关，可作为手征引力波振幅上限与暴胀子梯度约束之间权衡的参考；其梯度监控量可直接借用到 Rao 评估均匀背景近似有效性的计算中。",
+   "learn": "可学到“均匀近似有效性”的定量诊断：用 $\\delta(\\dot\\phi^2)/\\dot\\phi^2$ 的空间梯度部分作为判据，比定性讨论更可操作。需注意非正则动能会改变 $\\xi\\propto\\dot\\phi/f$ 与势斜率的关系，比较模型时须固定 $\\xi$ 历史而非固定势参数，否则“增强”可能只是 $\\xi$ 变大所致。手征引力波振幅 $\\Omega_{\\mathrm{GW},0}h^2\\sim10^{-8}$ 可作为 Rao 讨论宇称破缺引力波可探测性的量级参照。",
+   "topics": "暂无"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2612.28899",
+   "title": "Probing modified gravity through the trapping of light",
+   "cn_title": "通过光的捕获探测修正引力",
+   "authors": "Francisco S. N. Lobo",
+   "link": "https://arxiv.org/abs/2612.28899",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "score": 5.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "Lobo 为球对称修正引力建立边际球恢复的定量判据，并在 $f(R)\\propto R^{3/2}$ 真空背景上给出精确应用。",
+   "cn_summary": "球对称修正引力中，光线捕获与边际球（marginal sphere）的存在性此前只有局部障碍的定性讨论，缺少能判断\"补偿能否在聚焦前完成\"的定量条件。这一问题直接关系到修正引力中视界/陷阱面结构的定义，也是把热力学视界概念搬到修正引力时必须先厘清的运动学前提。\n\n作者提出非仿射、boost 协变的输运律，把纵向零测地聚焦与输运相反展开的混合通道分开；其积分形式给出恢复边际性所需的补偿量，并给出\"聚焦前恢复\"障碍以界定补偿可在正则段内完成的条件。在 $F=df/dR>0$ 的度规 $f(R)$ 引力中，Wald 面积变量 $Fr^2$ 消去纵向聚焦中的标量子加速度以及加权交叉输运中的全部标量子导数，据此建立相应预算与 Jordan 框架聚焦界，并做了显式共形归一化检验。以已知的含时真空背景 $f(R)\\propto R^{3/2}$ 为精确算例，发现面积展开与 Wald 面积展开在同一入射光线上于不同位置恢复。",
+   "cn_review": "【创新点】把边际球恢复从局部障碍升级为带\"聚焦前恢复\"时间窗的定量判据，并指出 $Fr^2$ 这一 Wald 面积变量能同时消去标量子加速度与交叉输运中的标量子导数，使 $f(R)$ 中的聚焦预算可显式写出。\n【局限性】仅限球对称、零测地线运动学层面，未涉及能动张量与场方程约束；$f(R)\\propto R^{3/2}$ 是高度特殊的真空背景，结论能否推广到一般 $F(R)$ 与有物质情形摘要未体现。\n【对 Rao 的意义】与 Rao 的 Wald 熵/协变荷线及 P2 的 f(Q) 视界热力学直接相关：$Fr^2$ 作为有效面积变量的做法可迁移到 f(Q) 联络分支下视界面积的定义与比较，也提示\"面积展开\"与\"熵面积展开\"不必同时恢复这一约定差异。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.27368",
+   "title": "Just a Phase? Dark Energy Transitions in Light of DESI",
+   "cn_title": "只是一个相位？DESI 视角下的暗能量相变",
+   "authors": "Seth Koren, Sai Chaitanya Tadepalli, Yuhsin Tsai",
+   "link": "https://arxiv.org/abs/2612.27368",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "作者检验暗扇区真空能经快速相变转为红移流体的模型，发现数据主要约束净稀释而非相变产物状态方程。",
+   "cn_summary": "DESI 对演化暗能量的偏好引发一个疑问：这是否必然意味着宇宙曾经历 $w<-1$ 的 phantom 阶段？若暗扇区真空能的一部分经快速相变转为红移流体，则可在全程保持 $w_{\\rm eff}\\geq-1$ 的同时产生类似 phantom 的观测效应，这一替代解释此前缺少系统的数据检验。\n\n作者联合 CMB、DESI BAO 与三套 Ia 型超新星（DES-Dovekie、Union3 等）拟合该相变模型。结果显示数据主要约束暗扇区能量的净稀释，对相变产物状态方程几乎不敏感；近期相变的偏好定位很弱且依赖超新星样本，DES-Dovekie 与 Union3 分别偏好 $z_{\\rm PT}\\sim 0.15$ 与 $0.2$。尽管动力学定性不同，相变到物质与 phantom 穿越的 $w_0w_a$ 在各超新星样本下给出几乎相同的物质—暗扇区相等时期与后续稀释；相变更能拟合超新星距离，$w_0w_a$ 则更适应其他数据。",
+   "cn_review": "【创新点】指出\"演化暗能量偏好\"与\"phantom 穿越\"并非等价，数据实际只锁定暗扇区能量的净稀释历史，且相变模型与 $w_0w_a$ 在物质—暗扇区相等时期上给出近乎相同的预言。\n【局限性】现象学类，方法新意有限：相变被处理为瞬时过程，未给出具体场论实现，也未讨论相变对原初扰动与引力波谱的印记；结论对超新星样本选择的依赖较强。\n【对 Rao 的意义】属修正引力宇宙学一般项的风向类工作，与 Rao 的 P2（f(Q) 宇宙学 P-V 临界点）无直接模型重叠，但可作为暗能量演化拟合现状的背景参考，提醒在讨论 f(Q) 有效暗能量行为时区分\"净稀释\"与\"状态方程穿越\"。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.28183",
+   "title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
+   "cn_title": "不同 DESI DR2 BAO 示踪物对暗能量状态方程的影响",
+   "authors": "Kai-Lin Qin, Hai-Nan Lin",
+   "link": "https://arxiv.org/abs/2612.28183",
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "作者逐项拆分 DESI DR2 各 BAO 示踪物，发现 $w$CDM 偏离与 CPL 的 $w_a<0$ 偏好由不同示踪物驱动。",
+   "cn_summary": "DESI DR2 给出多个 BAO 示踪物（LRG、ELG、QSO、Ly$\\alpha$ 等），但此前分析多把 BAO 作为整体使用，不清楚暗能量偏离 $\\Lambda$CDM 的信号究竟由哪些红移段、哪些示踪物贡献，也不知道超新星样本选择会如何改变结论。\n\n作者把单个、留一（leave-one-out）与多示踪物 BAO 配置分别与 DESY5、Union3 超新星联合，并加入 Planck CMB 声学尺度先验 $\\theta$ 与 BBN 先验以打破参数简并，在 $w$CDM 与 CPL 参数化下量化对 $\\Lambda$CDM 的偏离。结果：$w$CDM 中 $w\\neq-1$ 的偏离主要由 LRG2 与 Ly$\\alpha$ 驱动；CPL 中 $w_a<0$ 的偏好主要来自 LRG3+ELG1、ELG2 与 QSO；超新星样本影响显著，任意组合下 DESY5 都比 Union3 给出更大的偏离。",
+   "cn_review": "【创新点】用留一与多示踪物拆分定位了驱动暗能量偏离的具体 BAO 示踪物，并显示 $w$CDM 与 CPL 两种参数化的信号来源并不重合，说明\"演化暗能量\"结论对示踪物与超新星样本组合敏感。\n【局限性】现象学类，方法新意有限：仅在 $w$CDM 与 CPL 两种参数化内比较，未涉及物理模型；结论依赖先验选择（$\\theta$、BBN），且未讨论示踪物间系统误差与协方差处理。\n【对 Rao 的意义】同领域参考：属修正引力宇宙学一般项的风向类工作，与 Rao 的 P2 无直接模型关联，但可作为 f(Q) 等模型做暗能量拟合时选择 BAO 数据集与超新星样本的对照依据。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2612.28853",
+   "title": "All-n BCJ Relations for AdS Correlators",
+   "cn_title": "AdS 关联函数的全阶 BCJ 关系",
+   "authors": "Jiawei Heng",
+   "link": "https://arxiv.org/abs/2612.28853",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "该文用 color-dressed perturbiner 从守恒流导出 AdS 中 YM、YM-BAS 与 SYM 胶子扇区任意树级多重度的基本 BCJ 关系。",
+   "cn_summary": "BCJ 关系最初在平直时空散射振幅中被发现，是色因子对称性的体现，也是双拷贝构造与引力振幅的基石。AdS 边界关联函数（尤其是自旋场）是否也存在类似的色因子对称性、其守恒流是什么，此前缺乏任意多重度的系统推导，这直接关系到 AdS 中双拷贝与全息振幅的构造。\n作者考虑 $\\mathrm{AdS}_{d+1}$（$d\\geq 3$）中的 Yang-Mills 与 YM 耦合无质量双伴随标量（YM-BAS），以及 $\\mathrm{AdS}_{d+1}\\times S^3$（$d\\geq 4$）中 SYM 的胶子扇区，后者涵盖若干弦论与 M 理论背景的大 $N$ 规范理论。借助 color-dressed perturbiner，作者识别出色因子对称性背后的守恒流：对双伴随标量，平移一组色因子给出另一组 Noether 流的散度；对规范场，外波选取 AdS 等距或内部球旋转的流，其守恒只留下固定场下 $e\\partial_e\\mathcal{L}$ 的梯度，该梯度在分离边界点处与横向外波解耦，由此直接得到基本 BCJ 关系。",
+   "cn_review": "【创新点】首次把 BCJ 色因子对称性提升到 AdS 边界关联函数并给出任意树级多重度的基本关系，且用守恒流（AdS 等距/内部球旋转）而非平直时空动量平移来刻画，覆盖 YM-BAS 与 $\\mathrm{AdS}\\times S^3$ 上 SYM 胶子扇区。\n【局限性】仅限树级、仅胶子扇区（未含 SYM 的标量与费米子），且依赖 $d\\geq 3$、$d\\geq 4$ 的维数条件；摘要未说明非基本 BCJ 关系与双拷贝构造是否同样成立。\n【对 Rao 的意义】属纯振幅/全息形式技术，与 Rao 的引力热力学、修正引力主线无直接接口；仅在其关注 AdS 全息纠缠或引力振幅双拷贝时作背景参考，同领域参考。"
+  }
+ ]
+}
