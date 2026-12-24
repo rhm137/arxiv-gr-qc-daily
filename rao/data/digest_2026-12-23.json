@@ -1,0 +1,229 @@
+{
+ "listing_date": "2026-12-23",
+ "generated_at": "2026-12-24T11:45:16+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 124,
+  "candidates": 31,
+  "core": 2,
+  "radar": 7,
+  "keyword": 1
+ },
+ "papers": [
+  {
+   "id": "2612.36226",
+   "title": "Quantum selection of torsion and anisotropic gravitational waves in 2+1 dimensions",
+   "cn_title": "2+1维中挠率与各向异性引力波的量子选择",
+   "authors": "Jiro Soda, Maki Takeuchi",
+   "link": "https://arxiv.org/abs/2612.36226",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文证明在2+1维含独立旋转联络的引力中，量子涨落产生正系数四次对数势，可选出非零挠率背景，并给出有质量振幅模与无质量引力波。",
+   "cn_summary": "2+1维引力中，面积保持微分同胚与独立空间旋转联络允许常挠率背景，但经典层面这些背景存在简并，且缺乏机制说明哪个背景被物理选中。量子涨落能否解除简并、以及非零挠率背景是否线性稳定，是判断该理论是否自洽的关键问题。作者对耦合的度规—联络模做一圈计算，得到在整个经典稳定耦合域内系数为正的四次对数项；对适当重整化耦合，有效势偏向非零挠率。保留经典作用与主导局域势后，作者证明每个非零空间动量处均线性稳定。一个解析耦合族给出有能隙的度规—挠率振幅模，以及携带空间曲率的无能隙引力波；后者沿背景扭率方向呈二次色散，横向呈线性色散。",
+   "cn_review": "【创新点】首次在2+1维面积保持微分同胚+独立旋转联络框架下，用一圈四次对数势解除常挠率背景简并，并给出非零挠率背景的逐动量线性稳定性证明及解析耦合族中的模谱。\n【局限性】仅限2+1维与常挠率背景，四次对数势的符号依赖重整化耦合选择；稳定性分析只保留经典作用与主导局域势，未含高阶量子修正，且未讨论背景挠率对色散关系的观测约束。\n【对 Rao 的意义】与 Rao 的 teleparallel/联络分支研究线（规则/不规则联络、gauge 选择 vs 理论对称性）直接相关：该文展示联络模与度规模耦合后如何产生有效势并决定背景选择，可迁移到 f(Q)/NYTG 联络分支的稳定性与背景选择问题。",
+   "learn": "可学习“联络模参与一圈有效势”的计算路径：把度规与联络涨落一起量子化，得到四次对数项，再用其符号判断背景选择。注意该文用面积保持微分同胚而非全微分同胚，与 Rao 熟悉的 f(Q) 联络方程依赖、NYTG 不规则联络的规范固定问题形成对照；其“沿背景扭率二次、横向线性”的色散结构可作为检验联络背景是否破坏洛伦兹不变性的具体反例。",
+   "topics": "1. 与 P2（f(Q) 宇宙学 P-V 临界点）衔接：在 f(Q) 中把联络涨落纳入一圈有效势，检查联络分支简并是否被量子修正解除；第一步写出联络模二次作用量并计算一圈行列式。2. 与 Q1（NYTG 静态球对称分支审计）衔接：把“联络模耦合产生有效势”的方法用于 NYTG 规则/不规则联络分支的稳定性判据；第一步在静态球对称背景上分解联络涨落并求二次作用量。"
+  },
+  {
+   "id": "2612.35652",
+   "title": "A unified framework for regular black holes and their thermodynamics",
+   "cn_title": "正则黑洞及其热力学的统一框架",
+   "authors": "Athanasios Bakopoulos, Thanasis Karakasis",
+   "link": "https://arxiv.org/abs/2612.35652",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文在平移与宇称对称的 beyond Horndeski 引力中，把原初标量毛正则化为次级标量毛，统一重现 Bardeen、Dymnikova 等正则黑洞，并发现热力学能量偏离 ADM 质量。",
+   "cn_summary": "正则黑洞通常靠引入标量毛或特殊密度分布消除奇点，但不同模型（Bardeen、Dymnikova、高斯/洛伦兹涂抹 Schwarzschild）各自独立构造，缺乏统一框架，且标量毛对热力学量的贡献常被忽略。作者在平移与宇称对称的 beyond Horndeski 引力中，从带原初标量毛的黑洞族出发，将标量参数与 ADM 质量关联使标量毛变为次级，质量仍为自由参数。对特定作用量泛函，可重现 Bardeen、Dymnikova、洛伦兹涂抹 Schwarzschild 及 Zhao 密度分布子类，高斯涂抹 Schwarzschild 在适当极限下恢复。欧氏方法显示标量场虽为次级，仍非平凡地贡献作用量边界项，导致热力学能量不同于 ADM 质量；熵满足 Bekenstein 面积律，温度完全由时空几何决定，且所有考察构型的温度均呈单峰。",
+   "cn_review": "【创新点】用单一 beyond Horndeski 框架统一多类正则黑洞，并指出次级标量毛仍通过边界项改变热力学能量，使热力学能量≠ADM 质量；温度单峰结构给出统一的热稳定性判据。\n【局限性】依赖平移与宇称对称的特定作用量族，正则化通过标量参数与 ADM 质量的特定关联实现，并非一般性证明；热力学分析限于欧氏方法，未讨论负热容区间的系综稳定性与动力学扰动。\n【对 Rao 的意义】与 Rao 的引力热力学主线（黑洞第一定律、Wald 熵、边界项歧义）直接相关：该文“次级标量毛改变边界项→热力学能量≠ADM 质量”正是 Rao 关注的协变荷/边界歧义问题的具体实例，可用于检验第一定律中质量项的定义。",
+   "learn": "可学习欧氏作用量中边界项如何因标量场而修正热力学能量：即使标量毛是次级（由质量决定），其边界项贡献仍不可忽略。这与 Rao 的 Wald 熵/Iyer–Wald 荷及辛势边界歧义学习模块直接对应；需警惕“ADM 质量=热力学能量”的默认约定在标量—张量理论中失效，温度由几何决定而熵仍满足面积律这一组合可作为检验第一定律的约束条件。",
+   "topics": "1. 与 P5（动态热流与协变荷通量）衔接：在 beyond Horndeski 正则黑洞中计算标量场边界项对应的协变荷，检查其与热力学能量差是否可写成通量形式；第一步用欧氏作用量变分提取边界项并对照 Iyer–Wald 荷。2. 与 Q1（NYTG 静态球对称分支审计）衔接：把“标量参数与 ADM 质量关联使毛次级”的正则化思路移植到 NYTG 静态球对称分支，检查无毛条件是否被正则化破坏；第一步写出 NYTG 球对称解并施加正则性条件。"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2612.36326",
+   "title": "Relativistic p-Poisson Gravity from Pure Torsion: Implications for Galactic Dynamics",
+   "cn_title": "纯挠率相对论性 p-Poisson 引力及其对星系动力学的意义",
+   "authors": "Sergio Mendoza, Sarah\\'i Silva",
+   "link": "https://arxiv.org/abs/2612.36326",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "teleparallel/f(T)",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "在 teleparallel 框架中构造拉氏量 $f(T)\\propto-|T|^{p/2}$ 的引力理论，弱场极限给出 p-Poisson 方程，$p=3$ 复现 MOND 深场动力学。",
+   "cn_summary": "MOND 在星系尺度拟合成功，但长期缺少一个从相对论引力理论自然导出的版本；teleparallel 框架用纯挠率标量 $T$ 描述引力，此前已有 $f(T)$ 推广，但尚未系统建立其弱场极限与非线性 Poisson 方程（p-Poisson）之间的对应。本文要回答的问题是：能否在纯挠率几何中找到一个相对论理论，使弱场极限恰好给出 p-Poisson 作用量与场方程，从而把牛顿引力与 MOND 型修正统一为同一参数 $p$ 的两个取值。\n作者证明存在这样的理论，其拉氏量密度为 $f(T)\\propto-|T|^{p/2}$。当 $p=2$ 时弱场极限回到牛顿引力，当 $p=3$ 时复现 MOND 深场区动力学，从而在 teleparallel 框架内给出 GR 的自然推广，并建立牛顿引力与 MOND 型修正引力之间的联系。摘要未给出星系旋转曲线的具体拟合数据或参数约束。",
+   "cn_review": "【创新点】把 p-Poisson 非线性 Poisson 方程嵌入纯挠率 teleparallel 框架，给出 $f(T)\\propto-|T|^{p/2}$ 这一简洁形式，并用单一参数 $p$ 同时覆盖 $p=2$ 的牛顿极限与 $p=3$ 的 MOND 深场极限，比此前 $f(T)$ 的 MOND 型推广更直接地对接弱场方程。\n【局限性】摘要只展示弱场极限的对应，未讨论强场/宇宙学行为、$f(T)$ 的洛伦兹不变性破坏与额外自由度、以及 $p\\neq2$ 时 $|T|^{p/2}$ 在 $T=0$ 处的非解析性；也未给出与星系观测的定量比较。\n【对 Rao 的意义】属 teleparallel/f(T) 近邻工作，与 Rao 的 teleparallel 等价几何表述主线相关；$f(T)\\propto-|T|^{p/2}$ 可作为检验联络分支与弱场极限对应关系的具体模型，但属现象学类，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.37376",
+   "title": "Coupled geometric quantum gravito-electromagnetic fluctuations in preinflation",
+   "cn_title": "预暴胀期耦合的几何量子引力—电磁涨落",
+   "authors": "Alan Sebasti\\'an Morales, Juan Ignacio Musmarra, Mauricio Bellini",
+   "link": "https://arxiv.org/abs/2612.37376",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "f(Q)/STG",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "在带非度规性的无挠流形上研究预暴胀期标量迹涨落与电磁势的耦合，由重合关联函数厄米性推出 $\\langle\\hat F_{12}\\rangle=0$ 并给出几何摩擦系数。",
+   "cn_summary": "预暴胀阶段的几何相变框架此前主要用于研究标量迹涨落与张量模的传播，电磁场与几何涨落的耦合及其对称性约束尚不清楚。本文在带边界项、无挠但含非度规性的扩展 Einstein–Hilbert 作用量中考察引力—电磁耦合涨落，关注的问题是：几何标量迹与电磁势的耦合是否允许非零的平均电磁场，以及各模的传播阻尼如何被背景几何修正。\n作者令 $\\hat\\Omega^\\mu=\\hat\\sigma^\\mu+a\\hat A^\\mu$，由重合电磁关联函数的厄米性 $C_{\\mu\\nu}^*=C_{\\nu\\mu}$ 定出 $A_{12}=0$，从而 $\\langle\\hat F_{12}\\rangle=0$、$d\\langle\\hat F\\rangle$ 的 $012$ 分量恒为零，但正交的方位角电场与极向磁场平均场仍存在，由不可积的量子导数 $\\hat\\partial_\\mu$ 提供源。在线性阶，标量迹 $\\delta\\hat\\sigma$ 与横向无迹张量模 $\\hat h^{TT}_{\\alpha\\beta}$（含 Lichnerowicz 曲率耦合）分别以几何摩擦系数 $\\gamma_\\sigma=\\gamma[3-\\bar\\theta(\\zeta)]$ 与 $\\gamma_h=\\gamma[2-\\bar\\theta(\\zeta)]$ 传播。",
+   "cn_review": "【创新点】把非度规性几何中的标量迹—电磁耦合显式写出，并用关联函数厄米性这一对称性条件直接排除 $\\langle\\hat F_{12}\\rangle$，同时给出标量模与张量模不同的几何摩擦系数，属于对预暴胀几何相变框架的细化。\n【局限性】摘要未说明非度规性几何的具体联络分支与约束结构，也未给出可观测预言；摩擦系数依赖背景函数 $\\bar\\theta(\\zeta)$，其物理来源与稳定性条件未在摘要中交代。\n【对 Rao 的意义】与 Rao 的 f(Q)/非度规几何主线及 P1（NYTG 不规则联络宇宙中的标量—张量纠缠）在“非度规背景 + 标量/张量模传播”上有方法上的近邻性，可参考其模分解与摩擦系数写法；但模型设定与 NYTG 不同，不能直接套用。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.37167",
+   "title": "A Tale of Multiple Observers: Quantum Reference Frames in Gauge Systems and Gravity",
+   "cn_title": "多观察者叙事：规范系统与引力中的量子参考系",
+   "authors": "Julian De Vuyst",
+   "link": "https://arxiv.org/abs/2612.37167",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "score": 5.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "综述量子参考系方法在规范系统与引力中的应用，指出交叉积 von Neumann 代数导致熵依赖于所选参考系（熵的相对性）。",
+   "cn_summary": "规范对称性带来描述冗余，使物理自由度难以界定；在引力中规范变换即微分同胚，物理信息变得非局域，如何定义子区域的规范不变代数与熵是长期难题。量子参考系（QRF）方法通过把场内容“修饰”到参考系上构造规范不变量，是近年处理该问题的主要工具，但不同参考系给出的熵是否一致此前缺乏系统讨论。\n本文在透视中性（perspective-neutral）框架下考察该构造，指出在微扰量子引力中修饰后的代数通过交叉积 von Neumann 代数实现内禀正则化并给出有限熵；作者进一步展示“熵的相对性”这一新现象——与量子自由度相关的熵依赖于所采用的 QRF。交叉积构造在具有闭合 Cauchy 切片的时空中尤其有动机，因为可避免线性化不稳定性。",
+   "cn_review": "【创新点】明确提出“熵的相对性”，即同一物理态在不同量子参考系下给出不同熵，并把交叉积 von Neumann 代数作为微扰量子引力中有限熵的来源加以系统化。\n【局限性】属综述/框架性工作，摘要未给出具体可检验的定量预言；闭合 Cauchy 切片的要求限制了在宇宙学或黑洞外部区域的直接应用。\n【对 Rao 的意义】与 Rao 的量子信息与引力线（广义熵、islands、Page 曲线）及 P3（相对熵模对视界熵的响应）相关，可作为理解“熵定义依赖参考系/边界条件”的参考；属风向类，方法新意有限，暂不构成直接工具。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.36976",
+   "title": "Towards bra-ket wormholes for inflation",
+   "cn_title": "面向暴胀的 bra-ket 虫洞",
+   "authors": "Alessandro Fumagalli, Victor Gorbenko, Oliver Janssen, Mattia Varrone",
+   "link": "https://arxiv.org/abs/2612.36976",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "score": 5.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "研究连接宇宙波函数 bra 与 ket 的 bra-ket 虫洞能否在暴胀初期主导，发现部分标量场模型给出被体积与 Hubble 尺度增强的大贡献。",
+   "cn_summary": "宇宙波函数的半经典近似通常由单个鞍点几何主导，但连接 bra 与 ket 的平滑虫洞几何也可能贡献，其是否主导取决于作用量与积分轮廓。此前这类构造多在无物质或简单物质下讨论，能否在暴胀初期实际主导尚未明确。本文要回答的是：在包含预暴胀流体相的模型中，bra-ket 虫洞能否给出主导贡献，以及解对短波扰动的稳定性如何。\n作者构造含预暴胀阶段的模型，该阶段由具有适当状态方程的流体主导以支撑虫洞，并用标量场实现物质。结果显示，依动能项、势能与度规积分轮廓的不同，部分模型给出被体积与 Hubble 尺度双重增强的大贡献；作者还讨论了这些解对短波长扰动的若干稳定性判据。",
+   "cn_review": "【创新点】把 bra-ket 虫洞从抽象几何推进到含预暴胀物质的具体模型，并指出贡献可同时被体积与 Hubble 尺度增强，给出了选择主导鞍点的参数条件。\n【局限性】结论依赖标量场动能项、势能与度规积分轮廓的选择，摘要未给出稳定性判据的具体阈值，也未讨论与观测到的暴胀扰动的兼容性。\n【对 Rao 的意义】与 Rao 的暴胀微扰与半经典/量子引力边界条件兴趣相关，可作为“波函数边界条件选择”的参考；属风向类，与 P1–P5 无直接接口，方法新意有限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.36977",
+   "title": "Defect entropy of derivative-coupled free-scalar interfaces I: Single interface, lattice regularization, and modular duality",
+   "cn_title": "导数耦合自由标量界面的缺陷熵 I：单界面、格点正则化与模对偶",
+   "authors": "Feiyu Deng, Zhe Feng, Zi-qian Hu, Jie-qiang Wu",
+   "link": "https://arxiv.org/abs/2612.36977",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "用格点正则化计算一阶导数耦合自由标量单界面的缺陷熵 $S_{\\mathrm{defect}}=\\frac12\\log(1+C^2)$，并证明与模变换结果一致。",
+   "cn_summary": "热配分函数中的有限项可区分共形界面，但在有限截断下这些有限项与体、边界及界面局域贡献纠缠在一起，难以分离出真正的缺陷熵。本文研究有限 Dirichlet 区间上的自由标量，两侧体场在单点通过无量纲一阶导数耦合相互作用且无独立缺陷自由度，目标是给出可明确定义的缺陷熵并检验其与模对偶的一致性。\n作者从 Hamiltonian 格点与欧氏时间切片行列式出发，先减去依赖截断的局域项再取连续极限，得到相对完全反射解耦界面的缺陷熵 $S_{\\mathrm{defect}}(C)=\\frac12\\log(1+C^2)$；若以相反顺序取连续极限，则得到同一有限部分的模变换。闭通道高斯路径积分与折叠边界态复现该结果，并据此固定边界态的零模归一化；格点基态中界面两侧区域的互信息也被讨论。",
+   "cn_review": "【创新点】明确给出“先减局域项再取连续极限”的正则化顺序，并证明与模变换结果一致，从而把缺陷熵从截断依赖项中干净分离，同时用折叠边界态固定零模归一化。\n【局限性】仅处理单界面、无独立缺陷自由度的自由标量一阶导数耦合，未涉及相互作用场或高维情形；摘要未给出互信息的具体数值结果。\n【对 Rao 的意义】与 Rao 的纠缠熵/相对熵与边界态方法（P3、量子信息与引力线）在技术上相邻，其“减局域项再取极限”的正则化思路可借鉴到视界熵的有限波长响应计算；属风向类，与引力热力学无直接接口。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.35744",
+   "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
+   "cn_title": "涌现暗能量中相互作用亚稳态的宇宙学意义",
+   "authors": "Himanshu Chaudhary, Salvatore Capozziello, Dhruba Jyoti Gogoi, G. Mustafa, Chengxun Yuan",
+   "link": "https://arxiv.org/abs/2612.35744",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "用 DESI DR2 BAO、Planck PR4 CMB 与三套超新星数据检验相互作用亚稳态涌现暗能量模型，拟合优于 ΛCDM 达 2.37σ–3.14σ。",
+   "cn_summary": "暗能量的本质仍是现代宇宙学最核心的未解问题之一。相互作用暗能量框架允许暗区内部存在能量交换，从而为宇宙加速的动力学演化提供物理动机，但此类模型此前多依赖单一数据源或较弱的拟合检验，缺乏与最新 DESI 重子声学振荡数据的系统对比。本文对相互作用亚稳态涌现暗能量（IMEDE）模型做了全面的观测检验，联合使用 DESI DR2 BAO、Planck PR4 CamSpec CMB 以及 Pantheon+、DES-Dovekie、Union3 三套独立的 Ia 型超新星数据。结果显示，在所有数据集组合下 IMEDE 的拟合都优于标准 ΛCDM，高斯显著性介于 $2.37\\sigma$ 与 $3.14\\sigma$ 之间；AIC、DIC 信息准则与贝叶斯模型比较均支持 IMEDE 优于 ΛCDM。",
+   "cn_review": "【创新点】首次将 IMEDE 这一含亚稳态衰变与暗区能量交换的模型放到 DESI DR2 BAO + Planck PR4 + 三套超新星的全组合下检验，给出 $2.37\\sigma$–$3.14\\sigma$ 的偏好度，并用 AIC/DIC 与贝叶斯证据三重佐证。【局限性】属现象学拟合类，方法新意有限；摘要未给出模型参数约束值、与 ΛCDM 的参数数目差异对信息准则的影响，也未讨论亚稳态衰变机制与微扰稳定性（如暗区相互作用引起的声学峰与 $\\sigma_8$ 张力）。【对 Rao 的意义】与你 P2 的 f(Q) 宇宙学 P-V 临界点课题同属修正引力/暗能量宇宙学的现象学检验层，可参考其 DESI DR2 + CMB + SNe 的数据组合与信息准则流程；但模型本身与 f(Q) 无直接对应，仅作同领域参考。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.36077",
+   "title": "Dual Shear-Feedback Anisotropic Cosmology: A Bianchi-I Universe with Dynamically Anisotropic Matter and Dark Energy",
+   "cn_title": "双重剪切反馈各向异性宇宙学：具有动力学各向异性物质与暗能量的 Bianchi-I 宇宙",
+   "authors": "R. Kanishka",
+   "link": "https://arxiv.org/abs/2612.36077",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "score": 4.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "在轴对称 Bianchi-I 时空中提出物质与暗能量各自带剪切依赖各向异性应力的 DSFAC 模型，并构造闭合自治方程组。",
+   "cn_summary": "晚期宇宙加速通常用空间各向同性的 ΛCDM 描述，但各向异性宇宙学提供了考察方向性应力如何影响宇宙背景演化的替代框架。现有各向异性暗能量模型多让单一组分承担各向异性，缺少物质与暗能量之间相互反馈的机制，因此难以刻画两扇区剪切响应的耦合。本文在轴对称 Bianchi-I 时空中提出双重剪切反馈各向异性宇宙学（DSFAC）模型：物质与暗能量各自发展出由密度依赖响应函数控制的、独立的剪切依赖各向异性应力，响应函数引入跨扇区反馈，使每一组分的各向异性响应同时依赖物质与暗能量的相对贡献；再引入相互作用项 $Q$ 描述两扇区能量交换，守恒方程同时计入各向异性反馈与扇区间能量转移。通过定义归一化密度与剪切变量，作者构造了闭合的自治动力系统。",
+   "cn_review": "【创新点】把各向异性应力从单一暗能量组分推广为物质—暗能量双扇区剪切反馈，响应函数显式依赖两扇区相对密度，并叠加相互作用项 $Q$，使守恒方程同时含各向异性反馈与能量转移，这在 Bianchi-I 暗能量模型中较少见。【局限性】摘要只到构造自治系统为止，未给出固定点稳定性分析、与观测（如 CMB 四极矩、BAO 各向异性）的约束，也未说明响应函数的具体形式与参数选择依据；属现象学类，方法新意有限。【对 Rao 的意义】与你 P2 的 f(Q) 宇宙学 P-V 临界点及联络分支（平/开/闭 FRW）课题同属修正引力宇宙学背景演化层，其归一化密度—剪切变量与自治系统构造可作各向异性背景分析的参考；但模型基于 Bianchi-I 而非 f(Q)，仅同领域参考。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2612.36756",
+   "title": "All tree-level correlators in AdS$_3\\times$S$^3\\times$K3 supergravity from 6d spinor helicity",
+   "cn_title": "从六维旋量螺旋度构造 AdS$_3\\times$S$^3\\times$K3 超引力中所有树级关联函数",
+   "authors": "Francesco Aprile, Michele Santagata, Alexander Tyukov",
+   "link": "https://arxiv.org/abs/2612.36756",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "作者用六维旋量螺旋度变量把 (2,0) 超引力的平直空间振幅提升为生成函数，得到 AdS$_3\\times$S$^3\\times$K3 中所有含自旋半 BPS 算符的树级四点关联函数。",
+   "cn_summary": "AdS$_3\\times$S$^3\\times$K3 是弦论中由 D1-D5 系统给出的经典全息对偶，其边界 CFT$_2$ 的关联函数原则上可由六维 (2,0) 超引力在 AdS$_3$ 上的 KK 约化得到。此前已知的结果多限于标量算符或低 KK 模，含自旋算符的完整树级四点函数以及所有 KK 模的统一组织方式仍然缺失，而这类结果正是检验全息对偶与隐藏共形对称性的直接对象。\n\n作者构造了平直空间旋量螺旋度变量的 AdS/CFT 类比：用边界算符的 R 对称旋量替代螺旋度旋量，并定义了一个把 (2,0) 超引力平直空间振幅提升为六维生成函数的映射，该生成函数包含全部 KK 模并使隐藏共形对称性显式化。在此形式下，引力子多重态中的标量与矢量算符在隐藏小群下组成三重态。由此得到 AdS$_3\\times$S$^3\\times$K3 超引力中所有树级四点关联函数，包括带自旋的半 BPS 算符。",
+   "cn_review": "【创新点】把平直空间旋量螺旋度方法推广到 AdS$_3$ 全息，用 R 对称旋量替代螺旋度旋量，使全部 KK 模打包进单一六维生成函数，并首次给出含自旋半 BPS 算符的完整树级四点函数；标量与矢量算符在隐藏小群下成三重态是这一形式带来的新结构。\n【局限性】仅限树级与四点、半 BPS 算符，未涉及圈图修正或非 BPS 算符；隐藏共形对称性在生成函数层面显式，但其在边界 CFT 中的算符对应与是否受有限 $N$ 修正影响，摘要未体现。\n【对 Rao 的意义】属纯振幅/超引力形式技术，与 Rao 的引力热力学、f(Q)/f(T) 与 NYTG 主线无直接接口；仅在其关注的 AdS/CFT 与高维统一背景层面有间接参考价值，同领域参考。"
+  }
+ ]
+}
