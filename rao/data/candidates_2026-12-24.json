@@ -1,0 +1,372 @@
+{
+ "listing_date": "2026-12-24",
+ "no_update": false,
+ "total_new_unseen": 81,
+ "passed_prefilter": 19,
+ "candidates": [
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields",
+   "link": "https://arxiv.org/abs/2612.39628",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39628v1 Announce Type: new Abstract: We investigate how the properties of self-gravitating spinor fields change when the fields obey second-order equations with a scalar self-interaction. The requirement that the fields satisfy the spinorial Klein--Gordon equation in curved spacetime fixes the nonminimal curvature coupling at $\\xi=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($\\Lambda=0$) recovers the corresponding $\\kappa$-Dirac stars. In the presence of self-interactions, the first-order radial relations are recovered in the weak-field limit, with the relative norm of their residuals decreasing as $(1-\\nu)^{3/2}$, where $\\nu$ is the frequency normalized by the mass scale of the spinor fields. By studying nodeless equilibrium families with different total angular momenta $j$, we find that the influence of the self-interaction on the matter distribution and geometry becomes less pronounced at larger $j$. The variational mass--charge relation shows the importance of the time component of the spin connection in the calculation of the Noether charge, and the stationary matter energy remains positive even in the presence of local violations of the energy conditions. For the shell solutions with $j=3/2$ and $5/2$, positive radial pressure allows pairs of light rings to appear at maximum compactness below $2/3$. For $j=1/2$, light rings are also found at $\\Lambda=0$ when the solutions are continued beyond the point at which the coefficient of the Ricci scalar in the action vanishes at the center, with their formation suppressed along the extended families as $\\Lambda$ increases beyond $\\Lambda_c\\simeq 2.28$.",
+   "authors": "T. M. Guimar\\~aes, R. de C. Lima, S. H. Pereira",
+   "id": "2612.39628",
+   "version": "2612.39628",
+   "kscore": 14,
+   "ktags": [
+    "Elko",
+    "引力热力学",
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Parameterized field regularization for black hole quasinormal modes",
+   "link": "https://arxiv.org/abs/2612.37839",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.37839v1 Announce Type: new Abstract: The quasinormal modes (QNMs) of perturbed black holes are a key tool in gravitational wave observation and tests of general relativity. However, in standard coordinates and tetrads, the QNM spatial functions diverge at the black hole event horizon and at infinity, thus presenting challenges for numerical and analytic relativity. We introduce parameterized field regularization (PFR), a boundary-condition-driven approach to gauge and tetrad fixing that removes these divergences. Whether this is possible is decided by counting degrees of freedom, which defines strong and weak geometric regularity. For Kerr QNMs, PFR selects the Cauchy-fixing hyperboloidal coordinates. Applied to thirteen black hole spacetimes, PFR finds five strongly and eight weakly geometrically regular cases, and yields the first regularizing gauges for Kerr-Taub-NUT and Kerr-Sen, and the first closed-form ones for Kerr-de Sitter and Myers-Perry. We expect PFR to be used to construct gauges for simulations and to decide, for new spacetimes and theories, whether a regularizing gauge exists. We also expect that PFR will be relevant to QNM orthogonality in those settings. PFR carries over to black holes beyond general relativity, including formulations in which the corrections enter as a source. There it identifies when no single gauge regularizes every mode.",
+   "authors": "Lionel London, Marica Minucci, Melize Ferrus, Michelle Foucoin, Rodrigo Panosso-Macedo, Alex Vano-Vinuales",
+   "id": "2612.37839",
+   "version": "2612.37839",
+   "kscore": 10,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Slow-roll inflation in modified cosmology inspired by generalized horizon entropy",
+   "link": "https://arxiv.org/abs/2612.38907",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38907v1 Announce Type: new Abstract: We investigate a modified cosmological model based on a recently proposed two-term generalized entropy-area relation \\cite{Luciano2026}. We first review the modified Friedmann equations obtained from the first law of thermodynamics at the apparent horizon and show that the same equations can be recovered through Padmanabhan's emergent space approach. We also examine the generalized second law of thermodynamics and find that the total entropy of the apparent horizon and the enclosed matter is non-decreasing under the adopted equilibrium conditions. We then study slow-roll inflation driven by the Starobinsky potential and obtain approximate expressions for the Hubble expansion rate and the slow-roll parameters. For the numerical analysis, we consider the regime in which the $\\delta$-dependent contribution dominates the modified Friedmann equation, so that the leading-order dynamics reduce to those of a single power-like entropy model. We calculate the inflationary observables, namely the scalar spectral index \\(n_s\\) and the tensor-to-scalar ratio, \\(r\\), for \\(N=50\\), \\(55\\), and \\(60\\). Imposing the observational constraints \\(0.961\\leq n_s\\leq0.969\\) and \\(r<0.032\\), we obtain the allowed intervals \\(0.91\\leq\\delta\\leq1.02\\), \\(0.90\\leq\\delta\\leq1.10\\), and \\(0.95\\leq\\delta\\leq1.10\\) for \\(N=50\\), \\(55\\), and \\(60\\), respectively. Our results show that variations in $\\delta$ can significantly affect the inflationary predictions and that specific ranges of this parameter are compatible with the adopted observational bounds within the leading-order approximation.",
+   "authors": "L. Liravi, A. Sheykhi, G. G. Luciano",
+   "id": "2612.38907",
+   "version": "2612.38907",
+   "kscore": 8,
+   "ktags": [
+    "宇宙学",
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Exact Charged Black Holes in Compactified Einstein-Maxwell-Chern-Simons Gravity",
+   "link": "https://arxiv.org/abs/2612.38969",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38969v1 Announce Type: new Abstract: Electric and magnetic fields can change the size of a compact dimension and excite scalar fields that a black-hole ansatz attempts to hold fixed. We examine these consistency conditions in a five-dimensional Einstein-Maxwell-Chern-Simons theory with a nonminimally coupled scalar. Circle reduction retains the original scalar, the independent radius of the compact direction, and the gauge potential along the circle. Conserved electric displacement charges yield a nonnegative charge potential whose derivatives determine the gauge sources in the radial scalar equations. Together with the scalar potential, this gives explicit conditions for constant-scalar solutions and regular horizon data for nonconstant profiles. The resulting framework accommodates electric and magnetic dilaton branches, a varying-radius Kaluza-Klein dyon with a finite-area extremal limit, and a charge parameterization of the known constant-radius dyonic class at arbitrary classical Chern-Simons coupling. At $\\lambda^2=128/27$ in our normalization, an Einstein-Maxwell embedding also gives rotating dyonic Kerr-Newman lifts. We distinguish local horizon regularity from global circle patching and establish agreement of stationary entropy between the five-dimensional nonminimal frame and the reduced Einstein frame. {In all exact backgrounds the original scalar vanishes and the metrics are independent of its nonminimal coupling. These solutions provide reference geometries on which the curvature contribution to the scalar equation can be identified explicitly.",
+   "authors": "Francisco S. N. Lobo, Manuel E. Rodrigues",
+   "id": "2612.38969",
+   "version": "2612.38969",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Second law of horizon thermodynamics",
+   "link": "https://arxiv.org/abs/2612.39171",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39171v1 Announce Type: new Abstract: In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process. In our approach, the black hole is a mixed state. The quantum tunneling process of Hawking radiation represents the quantum fluctuation, which is similar to the thermal fluctuation. This quantum fluctuation transforms the black hole into the less mixed state with the smaller entropy. However, the second law of thermodynamics is not violated. The further thermodynamic process either restores the initial entropy of the black hole or produces the state with the total entropy exceeding the initial entropy. This is illustrated on example of the energy exchange between two black holes and on example of the energy exchange between the black hole horizon and the cosmological horizons in the Schwarzschild-de Sitter black hole.",
+   "authors": "G. E. Volovik",
+   "id": "2612.39171",
+   "version": "2612.39171",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Energy Extraction from Kerr-AdS Black Holes by Rotating Strings: A Holographic Perspective on the Blandford-Znajek Process",
+   "link": "https://arxiv.org/abs/2612.38763",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38763v1 Announce Type: new Abstract: We investigate energy extraction from Kerr-AdS$_4$ black holes through stationary rotating strings and its holographic interpretation. By analyzing the effective horizons on the string worldsheets, we determine the allowed parameter region for energy extraction. We numerically construct string solutions extending from the AdS boundary into the black hole and demonstrate that energy extraction is possible for both small and large black holes. In the dual field theory, this process corresponds to the transfer of energy and angular momentum from a rotating thermal state to an external heavy quark. We calculate the forces acting on the quark and find that, in all the energy-extracting configurations examined, the azimuthal force acts in the direction of the quark's motion, while the transverse force is directed toward the equatorial plane. Our results provide a holographic perspective on the Blandford-Znajek process in terms of the interaction between the quark and the rotating thermal state.",
+   "authors": "Yasutaka Koga, Keiju Murata",
+   "id": "2612.38763",
+   "version": "2612.38763",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Multipartite Islands and the Handover of an Infalling Diary",
+   "link": "https://arxiv.org/abs/2612.38772",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38772v1 Announce Type: new Abstract: When does an infalling diary leave an old black hole's share of the interior? We propose an island formula for multi-entropy that partitions the interior among the black hole, recent and early radiation. In Jackiw-Teitelboim gravity, a pure diary in vacuum remains in the black hole's multipartite island until the horizon entropy returns to its pre-infall value. For a small diary this takes $1+r$ times the decoding delay, where $r=2$ is the ratio of radiated to lost entropy. At this handover the genuine multi-entropy and the Markov gap change slope; the three parties' entropies stay smooth.",
+   "authors": "Debarshi Basu, Qiang Wen, Mingshuai Xu",
+   "id": "2612.38772",
+   "version": "2612.38772",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "A gravitational phase space realization of $L_{\\Lambda}w_{1 + \\infty}$",
+   "link": "https://arxiv.org/abs/2612.39140",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39140v1 Announce Type: new Abstract: We construct an infinite tower of generalized gravitational detector observables, or charges, in four-dimensional (4d) asymptotically (anti-)de Sitter spacetimes which satisfy the $L_\\Lambda w_{1+\\infty}$ algebra on a restricted chiral gravitational phase space parametrized by a boundary fluctuating metric and its canonically conjugate component of the holographic stress tensor. We explain the relation between these classical observables and Weyl tensor components, whose dynamics is governed by a hierarchy of recursive differential equations arising from the Newman-Penrose equations to all orders in an asymptotic expansion and quadratic order in perturbations. The charges arise as solutions to this hierarchy to quadratic order in gravitational perturbations and linear order in $\\Lambda$. We show that they transform as primaries of dimension $\\Delta=3$ and positive integer spin $s$ with respect to the common $\\mathfrak{so}(3,1)$ subalgebra of the 4d (A)dS isometry algebras. We establish a representation theorem for the higher-spin symmetry action on the gravitational phase space which implies that the charges obey the $L_\\Lambda w_{1+\\infty}$ algebra. Finally, we derive a bulk-boundary dictionary relating the charges to non-local moments of the holographic stress tensor and explain their relation to the cosmological deformation of the 2d (celestial) graviton OPE identified by Taylor and Zhu.",
+   "authors": "Lorenzo Di Giacomo, Mait\\'a Micol, Daniele Pranzetti, Ana-Maria Raclariu",
+   "id": "2612.39140",
+   "version": "2612.39140",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Holographic entanglement entropy in quadratic gravity",
+   "link": "https://arxiv.org/abs/2612.39470",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39470v1 Announce Type: new Abstract: We study holographic entanglement entropy in general quadratic gravity in four bulk dimensions. For static, planar metrics described by a single metric function, we show that extremal area surfaces of boundary strip regions only remain extremal under quadratic corrections if the background metric is Einstein, or if it is of constant scalar curvature when the Ricci-squared coupling vanishes. The simplest examples outside of this class are charged backgrounds, for which we determine the entanglement entropy and evaluate the thermal strip $c$-function, considering the background to be fixed. We consider the backreacted geometry as well, using a field redefinition under which the entropy is given by an area, and show that the sign of the correction to the $c$-function depends on which thermodynamic quantities are held fixed and can differ from the fixed-background result. We show that in this setting, the way entanglement changes with higher-curvature corrections is governed mainly by how quadratic terms change the thermodynamic properties of the state, and that a consistent treatment of the bulk solution is essential for interpreting such corrections.",
+   "authors": "Ruolin Liu, Fil Simovic",
+   "id": "2612.39470",
+   "version": "2612.39470",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Back-reaction and the endpoint of black hole evaporation in four dimensions",
+   "link": "https://arxiv.org/abs/2612.39598",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39598v1 Announce Type: new Abstract: We study the back-reaction of Hawking radiation in four-dimensional anomaly induced gravity with the leading conformally invariant correction. Using a spherically symmetric ansatz, we numerically solve the full nonlinear fourth-order partial differential equations for the metric and two auxiliary scalar fields. We derive a finite expression for the energy at future null infinity as a function of retarded time. The luminosity agrees with the adiabatic prediction for much of the evaporation but remains finite and positive as the energy passes through zero. We discuss a possible thunderpop in which additional matter mediates a transition to a flat exterior over a finite interval of retarded time, terminating the Hawking radiation. If, instead, we continue the unmodified evolution the apparent horizon recedes to a minimum radius nearly independent of the initial mass and subsequently expands. If the late time scaling persists, future null infinity ends in a thunderbolt singularity at finite retarded time, with unbounded tidal forces at ever increasing radii.",
+   "authors": "David A. Lowe, Larus Thorlacius",
+   "id": "2612.39598",
+   "version": "2612.39598",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Gravitational Collapse at the Boundary",
+   "link": "https://arxiv.org/abs/2612.39745",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39745v1 Announce Type: new Abstract: Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that of an ideal fluid, thereby decoupling the four- and five-dimensional gravitational problems. This allows us to solve for the boundary dynamics independently of the bulk and follow the formation of a boundary black hole through gravitational collapse. We then reconstruct the dual bulk geometry using the fluid/gravity correspondence and show that the collapse is holographically encoded in the dynamical formation of a black funnel. Consequently, the area density of the bulk event horizon develops a divergence at the boundary horizon, even when the gradient expansion is parametrically controlled. We compare this divergence with that of entanglement entropy. In contrast, the area density of the bulk apparent horizon correctly reproduces the thermodynamic entropy density of the boundary fluid outside the black hole. Finally, we provide a geometrical explanation for why the formation of black droplets cannot be captured within the regime of validity of our fluid/gravity construction.",
+   "authors": "David Mateos, Alexandre Serantes, Pau Sol\\'e-Vilar\\'o",
+   "id": "2612.39745",
+   "version": "2612.39745",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Spacetime from a conformal spinor",
+   "link": "https://arxiv.org/abs/2612.38962",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38962v1 Announce Type: new Abstract: We show that spacetime geometry can arise as the broken phase of a conformal gauge theory with two null vectors, which in the Euclidean real form are bilinears of a single spinor. The theory is topological when the spinor vanishes. Generic values of the spinor break the conformal symmetry, and the covariant derivatives of the null vectors become the coframes of spacetime. A metric and its Einstein dynamics emerge on the branch where the two coframes are proportional. For an open set of couplings de Sitter space solves the complete field equations, and in a family of polynomial models the only additional degree of freedom is the spinor condensate, a scalar whose mass is set by the cosmological constant. Fermions acquire mass through Yukawa couplings to the null vectors, which also suppress the fifth force of the condensate, so that it may evolve as dark energy. Its equation of state is then related to the variation of particle mass ratios and to violations of the equivalence principle. The wider theory space contains Palatini $f(R)$ and Weyl-squared-type gravity, a dynamical Barbero--Immirzi parameter and a dark photon with dilaton and axion couplings to the condensate.",
+   "authors": "Tomi S. Koivisto, Joosep Lember, Manuel Hohmann",
+   "id": "2612.38962",
+   "version": "2612.38962",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.CT",
+    "math.MP",
+    "quant-ph"
+   ],
+   "title": "Morita Equivalence and Quantum Complementarity in M2-Branes",
+   "link": "https://arxiv.org/abs/2612.39764",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39764v1 Announce Type: new Abstract: A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials. Tannakian reconstruction recovers the finite central extension and its tensor structure. Subgroup projection modifies holonomy observables and quantum overlaps while preserving ordinary Morita equivalence. We further obtain a sufficient criterion for torsion-induced spectral multiplicities in a physical realization of the reduced algebra.",
+   "authors": "Fabi\\'an Caro-P\\'erez, Mar\\'ia Pilar Garc\\'ia del Moral, \\'Alvaro Restuccia",
+   "id": "2612.39764",
+   "version": "2612.39764",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th",
+    "math-ph",
+    "math.DG",
+    "math.MP"
+   ],
+   "title": "Rigidity of quasilocal mass with negative cosmological constant",
+   "link": "https://arxiv.org/abs/2612.38214",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.38214v1 Announce Type: new Abstract: In recent previous work, a new quasilocal mass was developed for generic, two-dimensional, spacelike surfaces in spacetimes with negative cosmological constant. It was shown the new quasilocal mass is non-negative, equal to the Misner-Sharp mass in spherical symmetry, equal to zero for every generic surface in AdS, has an appropriate form for gravity linearised about AdS and has an appropriate limit for large spheres in asymptotically AdS spacetimes. In this paper, rigidity properties of that quasilocal mass are studied further. In particular, it is shown that a surface has zero quasilocal mass if and only if the domain of dependence of any fill-in is maximally symmetric. In addition, it is shown that a certain matrix essential to defining the mass can become singular if and only if the domain of dependence is a Siklos wave. Finally, the quasilocal mass is calculated on the Kerr-AdS horizon to illustrate the physical significance of a mild condition on the mean curvature vector required in the quasilocal mass' definition.",
+   "authors": "Virinchi Rallabhandi",
+   "id": "2612.38214",
+   "version": "2612.38214",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math-ph",
+    "math.KT",
+    "math.MP"
+   ],
+   "title": "Type II on $\\mathbb{C}^4/\\Gamma$: K-theory, Symmetries, and Strings",
+   "link": "https://arxiv.org/abs/2612.39228",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39228v1 Announce Type: new Abstract: We consider the 2D quantum field theories engineered by type II strings on the Calabi-Yau fourfold orbifolds $X=\\mathbb{C}^4/\\Gamma$ and derive their 3D symmetry theories from the equivariant differential K-theory of the asymptotic boundary $\\partial X=S^7/\\Gamma$. The K-theory of Calabi-Yau fourfolds can differ from their cohomology by non-trivial extension structures reflecting brane annihilation effects, resulting in a necessarily K-theoretic characterization of D-brane constructed defects. For isolated orbifolds we derive abelian BF theories in IIA and abelian spin Chern-Simons theories in IIB, including their quadratic refinements, using McKay quivers and $\\eta$-invariants. We incorporate R-symmetries and construct symmetry surfaces associated to half-BPS line operators in IIA. At terminal singularities the localized perturbative spectrum comprises RR flux sectors in IIA and chiral bosons in IIB, for which we propose a lattice vertex operator algebra description. The McKay Euler pairing determines both fundamental string creation in IIA and vertex operator OPE exponents in IIB. We classify polarizations for terminal cyclic quotients, finding that IIB polarizations exist precisely for groups of perfect-square order. For crepant resolutions we study the BPS spectrum of wrapped D-branes and discuss the M-theory origin of the K-theoretic extensions.",
+   "authors": "Mirjam Cveti\\v{c}, Max H\\\"ubner, Jiahua Tian, Yi-Nan Wang, Hao N. Zhang",
+   "id": "2612.39228",
+   "version": "2612.39228",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "On the BRST formulation of fermionic higher spin fields in four dimensions",
+   "link": "https://arxiv.org/abs/2612.39383",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39383v1 Announce Type: new Abstract: We present the Lagrangian formulation for the $4d$ massless and massive fields of higher half-integer spin in the framefork used BFV-BRST methods. Fock space is constructed using Weyl spinor operators. All state vectors employed are described by fields upon which irreducible Lorentz representations are realized. Gauge Lagrangians have been constructed whose mass shell corresponds exclusively to massless or massive fields of fixed spin (helicity). In the massive case, a conversion procedure is employed that involves the addition of extra operators and states, as well as the use of St\\\"{u}ckelberg fields.",
+   "authors": "I. L. Buchbinder, S. A. Fedoruk, A. P. Isaev, V. A. Krykhtin",
+   "id": "2612.39383",
+   "version": "2612.39383",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+   "link": "https://arxiv.org/abs/2612.39412",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39412v1 Announce Type: new Abstract: How much can gravitational waves reveal about the expansion history of the inflationary Universe? We show that a rapid drop in the Hubble rate can produce a potentially observable gravitational-wave background through the amplification of scalar perturbations. We develop an analytical description of this mechanism and determine the largest signals compatible with perturbative control and causality. For a CMB-normalised initial spectrum, our consistency conditions limit the curvature power spectrum to approximately $10^{-3}$ in the absence of higher-derivative corrections, while leaving gravitational-wave signals within the projected reach of future detectors. We further establish when the expansion history alone determines the signal in multifield inflation. In two explicit models, the single-field prediction reproduces the induced peak to within 0.06% in one case and underestimates it by more than thirteen orders of magnitude in the other.",
+   "authors": "Huilong Tian, Anna Tokareva",
+   "id": "2612.39412",
+   "version": "2612.39412",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory",
+   "link": "https://arxiv.org/abs/2612.39440",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39440v1 Announce Type: new Abstract: We show that the three-dimensional Einstein-Gauss-Bonnet theory obtained by regularizing the Gauss-Bonnet invariant within Weyl geometry, a vector-tensor theory of the generalized Proca class, admits a holographic c-theorem for arbitrary values of the coupling. In the minisuperspace of domain wall solutions the equation of the Weyl vector is algebraic and a perfect square, which locks the vector to the gradient of the warp factor along any flow driven by matter obeying the null energy condition and allows the condition to be integrated into a monotonic c-function. The resulting central charge is linear in the coupling and matches the coefficient of the logarithmic divergence of the Euclidean on-shell action on the sphere, which we compute exactly. On gradient configurations the Weyl-regularized invariant is minus the conformally regularized one, so that the c-function is that of the scalar-tensor theory with the sign of the coupling reversed, with the shift-symmetry current of the scalar set to zero by the vector equation rather than by regularity. We extend the result to the theory containing both invariants, where the domain wall sector splits into four branches with effective couplings $0$, $-\\alpha$, $\\beta$ and $\\beta-\\alpha$, and the choice $\\alpha=\\beta$ that produces regular black holes is indistinguishable from general relativity. Relaxing the boost, we find that the AdS$_3$ vacuum is dressed by a one-parameter family of Weyl vectors of constant norm, the vacuum image of the global symmetry responsible for the hair of the black holes, and that neither the boost-breaking nor the null members of this family can support a flow: the hair is invisible to the c-theorem.",
+   "authors": "Hikmet \\\"Oz\\c{s}ahin",
+   "id": "2612.39440",
+   "version": "2612.39440",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "A Tale of Two Periodicities: Schwinger Effect in Rindler Space",
+   "link": "https://arxiv.org/abs/2612.39518",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.39518v1 Announce Type: new Abstract: We investigate Schwinger pair production in a constant electric field as seen by a uniformly accelerated observer, using worldline instantons together with exact Rindler modes in scalar QED. The instantons form a one-parameter family labeled by the Killing energy $\\omega$ of the produced charge; a horizon winding number $\\mathcal N=\\Theta(\\omega)$ links the proper-time and Unruh periodicities, and separates pairs nucleated across the horizon from those nucleated inside the wedge. Along the family, the action splits into an Unruh--Boltzmann factor and a tunneling factor, and predicts a flat spectrum that ends at the energy $\\omega_*$ of the static instanton. An exact calculation in the Rindler analogue of the Unruh state gives, remarkably, a Fermi--Dirac spectrum at the Unruh temperature with Fermi level $\\omega_*$, even though the field is bosonic; it reproduces the instanton plateau, prefactor included, and adds a Boltzmann tail above $\\omega_*$. In Schwinger's in-vacuum, on the other hand, past-wedge pairs fill in the Fermi edge and the spectrum is flat. A laboratory that switches the field on at a finite time excludes these pairs, and its late-time spectrum is expected to be Fermi--Dirac, as we show at leading semiclassical order. The setting is thus a flat-space model for pair production near charged horizons and in analogue systems.",
+   "authors": "Suprit Singh",
+   "id": "2612.39518",
+   "version": "2612.39518",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  }
+ ],
+ "errors": []
+}
