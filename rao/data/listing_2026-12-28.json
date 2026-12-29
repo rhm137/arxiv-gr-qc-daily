@@ -1,0 +1,18 @@
+{
+ "listing_date": "2026-12-28",
+ "feed_dates": [
+  "2026-12-28",
+  "2026-12-28",
+  "2026-12-28"
+ ],
+ "fetched_at": "2026-12-29T12:59:45+08:00",
+ "per_feed": {
+  "gr-qc": 0,
+  "hep-th": 0,
+  "astro-ph.CO": 0
+ },
+ "total_deduped": 0,
+ "already_seen": 0,
+ "no_update": true,
+ "papers": []
+}
