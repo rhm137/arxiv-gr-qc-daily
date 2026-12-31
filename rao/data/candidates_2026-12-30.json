@@ -1,0 +1,469 @@
+{
+ "listing_date": "2026-12-30",
+ "no_update": false,
+ "total_new_unseen": 106,
+ "passed_prefilter": 24,
+ "candidates": [
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Nonlinear Holst Gravity with Quadratic Torsion Invariants: Scalar-Tensor Equivalence, Physical Branches, and Fermionic Interactions",
+   "link": "https://arxiv.org/abs/2612.46293",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46293v1 Announce Type: new Abstract: We investigate Einstein-Cartan gravity with a functional of Holst curvature and three independent parity-even quadratic torsion invariants. Eliminating torsion on regular branches in the defined model parameter space yields an effective pseudo-scalar whose kinetic structure, field domain, and induced Dirac-fermion interactions are controlled by the quadratic torsion parameters. We classify the physical scalar branches and derive the effective fermionic interactions and coupled field equations. For a quadratic Holst model, we obtain three distinct cosmological potentials. The globally ghost-free branch gives a hyperbolic potential that supports slow-roll evolution but is insufficient to provide a viable inflationary scenario. A second branch yields a trigonometric-type potential restricted only to a finite field domain without periodicity, which can realize conventional natural inflation. We also observe that toward the domain boundaries, fermionic couplings to the pseudo- scalar can be drastically enhanced. A third branch produces a quintessential-exponential potential admitting accelerating scalar-dominated solutions. Thus, the quadratic torsion parameters connect the pseudo-scalar dynamics and its interactions with matter to various cosmological scenarios.",
+   "authors": "Jimin Wang, Taishi Katsuragawa, Shinya Matsuzaki, Shin'ichi Nojiri",
+   "id": "2612.46293",
+   "version": "2612.46293",
+   "kscore": 14,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Initial states and the purity of primordial perturbations in a contracting universe",
+   "link": "https://arxiv.org/abs/2612.45435",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45435v1 Announce Type: new Abstract: We study the quantum purity of scalar and tensor cosmological perturbations in a contracting universe within the framework of Horndeski scalar-tensor theory. Using exact mode functions, we derive the leading contribution of cubic interactions to the purity of a pair of scalar modes or tensor modes of fixed helicity with opposite momenta. Towards the past, adiabaticity improves, but mode frequencies approach the lowest interaction scale of the effective theory. We derive the resulting bounds on the initial time common to all modes in a given frequency band. For a narrow band around the pivot frequency, we compare a Gaussian initial state with an interacting state specified by a local adiabatic expansion of the cubic wavefunctional kernels. On the reference background, the scalar purity at freeze-out depends strongly on the preparation time for the Gaussian state and is nearly independent of it for the adiabatic state. We attribute this difference to destructive interference between initial and dynamically generated correlations. In both cases, scalar self-interactions dominate the scalar purity deficit. At the same frequency, the much smaller tensor deficit arises mainly from the coupling to two scalar modes. For the Gaussian state, widening the traced frequency band can invalidate the perturbative expansion of the scalar purity even when all retained modes remain below the interaction scale.",
+   "authors": "Yulia A. Ageeva, Zlata V. Evarovskaya",
+   "id": "2612.45435",
+   "version": "2612.45435",
+   "kscore": 13,
+   "ktags": [
+    "修正引力",
+    "宇宙学",
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Four-derivative corrections to doubly rotating charged black holes in 5D minimal ungauged supergravity",
+   "link": "https://arxiv.org/abs/2612.46598",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46598v1 Announce Type: new Abstract: We obtain the four-derivative corrections to the asymptotically flat Chong-Cveti\\v{c}-L\\\"{u}-Pope black hole in 5D minimal ungauged supergravity. We obtain the corrected metric and gauge potential in closed analytic form on the nonextremal branch, to first order in the four-derivative coupling and with full dependence on the electric charge and both independent angular momenta. The correction functions in the solution share a single $\\operatorname{arctanh}$ function $\\mathcal{K}_0$ and are otherwise rational. In the zero-charge limit, the metric reduces to the corrected Myers-Perry black hole in Einstein-Gauss-Bonnet gravity. We compute the thermodynamic potentials, Wald entropy and Euclidean on-shell action directly from the corrected solution. The results satisfy the first law and the quantum statistical relation. At fixed thermodynamic potentials, the action agrees with the Reall-Santos prediction. Its first-order correction equals minus the entropy correction at fixed conserved charges.",
+   "authors": "Peng-Ju Hu",
+   "id": "2612.46598",
+   "version": "2612.46598",
+   "kscore": 10,
+   "ktags": [
+    "修正引力",
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Hall viscosity of Carrollian fluids: a spin-connection origin and its dynamics",
+   "link": "https://arxiv.org/abs/2612.46845",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46845v1 Announce Type: new Abstract: We study the Hall viscosity $\\eta_H$ of Carrollian fluids in 2+1 dimensions, asking which systems have one and what it does to their dynamics. In electric Carrollian theories of spinless fields the stress tensor is pure pressure, and neither a shear nor a Hall viscosity is possible. Fields with spin are different, because they couple to the temporal component of the spin connection, which is invariant under Carroll boosts. The coupling is an analogue of the Wen--Zee term and leads to $\\eta_H=\\rho/2$, with $\\rho$ the spin density, while the shear viscosity still vanishes. The massive electric Carroll fermion is an explicit example, and black hole horizons in gravity with a dynamical $\\theta$-term provide strongly coupled ones. For the dynamics we start from the $c\\to0$ limit of parity-violating relativistic hydrodynamics. Depending on how the viscosities scale with $c$, either the flat-space spectrum is frozen and $\\eta_H$ is visible only in the response to a time-dependent geometry, or $\\eta_H$ rotates the momentum carried by the boost Goldstone field at the same order in gradients at which viscosity damps it. In the second case stability bounds $\\eta_H$ in terms of the other coefficients. Supertranslations rule out this regime for a fluid whose energy flux vanishes exactly, unless an Ehresmann connection is present as well. We construct an exactly Carroll-invariant system in which it is realized: a clock field provides the connection and shares the Carrollian energy with a thermal fluid of heavy particles. With gyroscopic forces between the particles the ratio of Hall to shear viscosity can take any value, and simulations confirm the coefficients that we derive.",
+   "authors": "Sangheon Yun",
+   "id": "2612.46845",
+   "version": "2612.46845",
+   "kscore": 10,
+   "ktags": [
+    "背景相关",
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "title": "Black hole energy extraction through massive fermions in Poincar\\'e gauge theory",
+   "link": "https://arxiv.org/abs/2612.46740",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46740v1 Announce Type: new Abstract: We investigate the black hole energy extraction mediated by torsion through massive Dirac fermions in the framework of Poincar\\'e gauge theory. Performing a multipolar expansion of the Dirac field, we show that the nonstationary axial mode of torsion can extract energy from rotating black holes through the scattered fermions within a certain range of frequencies, with no wave amplification. Furthermore, by means of the hydrogen-like approximation, we find that torsion modifies the frequencies and lifetimes of the excited quasibound states of the confined fermions, whose superposition enables the energy extraction via the interference of their ingoing modes.",
+   "authors": "Sebastian Bahamonde, Jorge Gigante Valcarcel",
+   "id": "2612.46740",
+   "version": "2612.46740",
+   "kscore": 8,
+   "ktags": [
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Accretion and Scalar Ringdown Signatures of Regular Black Holes in Nonminimal Einstein Yang Mills Gravity",
+   "link": "https://arxiv.org/abs/2612.45507",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45507v1 Announce Type: new Abstract: We study the thermodynamics, thin-disk accretion, and massless scalar ringdown of static, spherically symmetric regular black holes in nonminimal Einstein--Yang--Mills (EYM) theory. The stationary black hole branch ends at a degenerate horizon with vanishing Hawking temperature and positive fixed-charge heat capacity just above extremality. Over the parameter range studied, increasing the effective coupling at fixed magnetic charge shifts the disk inner edge inward and increases the Novikov--Thorne efficiency and peak flux. In a separate finite, optically thin disk model, the direct image dominates the face-on flux, while the relative contributions of the lensed and photon rings depend on the emissivity and disk outer edge. We fit the scalar potential locally with a Rosen--Morse barrier and independently compute the fundamental frequencies by direct integration of the wave equation. Stronger coupling increases the scalar oscillation frequencies and reduces the damping rates for the cases examined.",
+   "authors": "Sepehr Hassanabadi, Luis M. Nieto, Meng-Yao Zhang, Hao Chen, Farokhnaz Hosseinifar, Hassan Hassanabadi",
+   "id": "2612.45507",
+   "version": "2612.45507",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "title": "Causal Onset of Kerr Black Hole Ringdown",
+   "link": "https://arxiv.org/abs/2612.46420",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46420v1 Announce Type: new Abstract: Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking. For a point particle plunging into a Kerr BH of mass $M$, we show that a dominant interior fold $u'(r_f)=0$ of the retarded time along the trajectory fixes a common onset $U_f=\\Real[u(r_f)]$. Provided the remaining prefactors are subexponential, the QNM series of every gravitational multipole converges absolutely for $u>U_f$ and diverges for $u<U_f$. As the BH spin $a\\to0^+$, the equatorial fold $r_f\\simeq(2M)^{1/3}a^{2/3}\\to0^+$ continuously recovers the Schwarzschild onset $U_f=u_S=v_S$ at singularity impact, where $u_S$ and $v_S$ are the retarded and advanced times at which the particle reach the singularity, respectively. For plunges from inner most stable circular orbits (ISCO), the fold crosses the Cauchy horizon at $a/M\\simeq0.8903$ and for $a/M > 0.9108$ the onset precedes the light-ring crossing. In the extremal spin limit $a\\to M^-$, the scaled onset $\\kappa_{\\rm H} U_f^{\\rm ISCO}\\to1.0657$, where $\\kappa_{\\rm H}$ is the surface gravity.",
+   "authors": "Jingxu Wu, Zhen Pan",
+   "id": "2612.46420",
+   "version": "2612.46420",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Stable cosmologies in Horndeski theory with a vector field and the speed of gravity waves",
+   "link": "https://arxiv.org/abs/2612.46550",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46550v1 Announce Type: new Abstract: We revisit Horndeski theories with a $U(1)$ vector field, which were recently formulated via Kaluza-Klein compactification of five-dimensional Horndeski theory. We analyse parity-odd perturbations over a time-dependent, spherically symmetric background of a general form. In particular, we discuss the dipole modes in detail and summarise the set of stability constraints for higher multipoles.",
+   "authors": "M. Bakhlova, V. Volkova",
+   "id": "2612.46550",
+   "version": "2612.46550",
+   "kscore": 7,
+   "ktags": [
+    "修正引力",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Phase-Space Dynamics and Structure Growth in Ricci-Cubic Holographic Dark Energy",
+   "link": "https://arxiv.org/abs/2612.46724",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46724v1 Announce Type: new Abstract: We construct a rigorous two-dimensional autonomous dynamical system for Ricci-cubic holographic dark energy (RCHDE) in a spatially flat FLRW universe. Unlike earlier works that relied on perturbative binomial expansions of the dark energy density, our phase-space reconstruction preserves the exact non-linear structure of the curvature invariants along an invariant constraint manifold. The system admits an unstable past matter-dominated source $P_M$ characterized by standard dust deceleration ($q = 1/2$) and an asymptotic future de Sitter attractor $P_{\\text{dS}}$ ($q = -1$, $\\Omega_{\\text{DE}} = 1$) under a particular condition. Evaluating the Jacobian stability spectrum reveals that $P_{\\text{dS}}$ possesses an attractive transverse eigenvalue $\\mu_1 = -3$, ensuring stable late-time cosmological acceleration. When a dark sector interaction $Q = \\eta H \\rho_m$ is introduced, the stability eigenvalue shifts to $\\mu_1^{\\text{int}} = -(3 + \\eta)$, indicating that energy transfer from dark matter to dark energy steepens the attraction basin while maintaining a viable decelerating matter era for $\\eta > -1$. Furthermore, we formulate sub-horizon linear cosmological perturbation theory and evaluate the growth rate parameter $f\\sigma_8(z)$. We demonstrate that the model successfully reproduces the low-redshift growth rate while naturally suppressing matter clustering by $4$--$7\\%$ across $z \\in [0, 1.5]$, offering a viable dynamical resolution to the cosmic $\\sigma_8 / S_8$ tension.",
+   "authors": "Chayan Ranjit, Prabir Rudra, Sujata Kundu",
+   "id": "2612.46724",
+   "version": "2612.46724",
+   "kscore": 7,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "cond-mat.str-el",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Holographic equilibration, Part I: Conserved Charges and Beyond Membrane Theory",
+   "link": "https://arxiv.org/abs/2612.45419",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45419v1 Announce Type: new Abstract: In this paper we study how the initial thermal state influences the approach to local equilibrium following a homogeneous quench in a holographic conformal field theory with a conserved \\(U(1)\\) charge. We classify admissible transitions between thermal states and follow the evolution of entanglement entropy, spatial Wilson loops and two-point functions of neutral and charged operators from early times to saturation. To generalize the membrane description of entanglement growth to other nonlocal observables, we reformulate the macroscopic dynamics of the dual extremal surfaces in momentum space. Their critical configurations trace out a single curve in the plane of spatial and temporal momenta, even when the membrane tension is multivalued. The final state determines the curve, while the initial state selects a point on it. The geometry of the curve unifies the description of growth and saturation and reveals the relation between the characteristic velocities of equilibration and the butterfly velocity. For charged correlators, we find that the quasinormal spectrum of the final black hole defines an analogous momentum curve, with the initial screening momentum selecting a point on it.",
+   "authors": "Dmitry S. Ageev, Vladimir A. Bykov",
+   "id": "2612.45419",
+   "version": "2612.45419",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Multipartite entanglement in holographic quenches: formation, saturation and history dependence",
+   "link": "https://arxiv.org/abs/2612.45886",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45886v1 Announce Type: new Abstract: We study the dynamics of multipartite entanglement following global quenches in a holographic CFT on a spatial circle, described by one-sided AdS$_3$-Vaidya collapse. For an instantaneous quench, both genuine multi-entropy (GM) and the Markov gap initially grow as $t^4$, in contrast to the $t^2$ growth of ordinary entanglement entropy. Depending on the partition geometry, both quantities can continue to evolve after all ordinary entanglement entropies have saturated. For an equal tripartition in the large-system limit at fixed final temperature, GM develops an extensive contribution only after ordinary entropy saturation, and its saturation time is asymptotically at least $3/2$ times that of ordinary entanglement entropy. For short finite-duration quenches with the same final energy, we further show that GM can distinguish different energy-injection histories even after all ordinary entanglement entropies have saturated at history-independent values. Nevertheless, within the symmetric radial regime, the full time evolution of GM on this plateau encodes only two independent nonlinear functionals of the injection history. Our results reveal distinct time scales for the formation of bipartite and multipartite entanglement and establish both the sensitivity and the limitations of multipartite entanglement as a probe of nonequilibrium dynamics.",
+   "authors": "Yan Liu, Ya-Wen Sun, Ren-Jie Ying, Jun-Yuan Zeng",
+   "id": "2612.45886",
+   "version": "2612.45886",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Holographic R\\'enyi fidelity between thermal states on an interval",
+   "link": "https://arxiv.org/abs/2612.46048",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46048v1 Announce Type: new Abstract: We study the normalized R\\'enyi fidelity between the reduced density matrices of a single interval in two thermal states of a two-dimensional conformal field theory (CFT), and its negative logarithm, the R\\'enyi--Bhattacharyya distance. We evaluate the classical Einstein action on the connected alternating-temperature replica branch in three-dimensional anti-de Sitter gravity. The conformal map of the two-cylinder quotient reduces the problem to a single real modulus and yields a cutoff-independent expression for arbitrary temperatures and interval lengths. A direct CFT derivation based on the stress-tensor Ward identity on the genus-zero replica surface yields the same formula. The integer-index formula therefore applies to general unitary nonchiral two-dimensional CFTs with a unique normalizable vacuum separated by a gap from the rest of the discrete spectrum on the circle, not only to holographic CFTs. The universal integer-index result is exact at arbitrary central charge in the infinite-line single-interval setting. Its dependence on the continued replica index is encoded in two geometric functions. We obtain explicit short-interval, long-interval, small-temperature-contrast, and vacuum limits. The continued expression is strictly positive and strictly increasing with interval length for every positive index when the temperatures are unequal. The continued result agrees with the twist-operator expansion through order $\\ell^8$ and with the extensive global Gibbs limit.",
+   "authors": "Xiaohan Zhang, Jiaju Zhang",
+   "id": "2612.46048",
+   "version": "2612.46048",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Holographic entanglement entropy at large dimensions and temperatures",
+   "link": "https://arxiv.org/abs/2612.46603",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46603v1 Announce Type: new Abstract: We study holographic entanglement entropy at high temperature and large spacetime dimensions in asymptotically AdS black hole backgrounds. We first extend the strip analysis of a previous article to generalized spherical entangling regions, obtaining a thermal volume contribution together with a term proportional to the area of the entangling boundary. Furthermore, we develop a construction for arbitrary smooth entangling regions, showing that the leading finite correction depends on the geometry of the region only through its boundary area. The coefficient of the area term is independent of the local shape in any number of dimensions and agrees with the corresponding strip result, while dependence on boundary curvature enters at subleading orders in the high-temperature expansion. Taking the number of dimensions to be large, this area coefficient is determined by the thermodynamic properties of the state.",
+   "authors": "Mir Afrasiar, Matti J\\\"arvinen",
+   "id": "2612.46603",
+   "version": "2612.46603",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Holographic Complexity in Flat/CCFT",
+   "link": "https://arxiv.org/abs/2612.46618",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46618v1 Announce Type: new Abstract: In this paper, we investigate holographic CCFT complexity within the framework of flat/CCFT correspondence. Using three-dimensional AdS spacetime written in the BMS coordinate and extremal curves associated with a timelike interval on the boundary, we calculate the area of the region enclosed by spacelike and timelike curves and take its flat-space limit. Remarkably, we find that a particular section of the area approaches a finite value proportional to the product of the real and imaginary parts of the pseudo-entropy. Furthermore, using the Rindler transformation before and after taking the flat-space limit, we investigate the geometric interpretation of the area between extremal curves before the transformation, in relation to the area between the horizons of the BTZ black hole and the area outside the cosmological horizon of flat-space cosmology (FSC). Our results emphasize the importance of timelike entanglement entropy in AdS/CFT for identifying the corresponding quantity in flat/CCFT.",
+   "authors": "Reza Fareghbal, Abolfazl Hassani Majoulan",
+   "id": "2612.46618",
+   "version": "2612.46618",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Entanglement of Black Hole States in Quantum Spin Chains",
+   "link": "https://arxiv.org/abs/2612.46791",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46791v1 Announce Type: new Abstract: We investigate the complexity and thermal properties of the black hole state of the integrable SO(6) spin chain which encodes thermal one-point functions in holography. In particular, we prove that the state's R\\'enyi entropy has a phase transition as a function of the R\\'enyi index where its behavior changes from volume scaling to at most logarithmic scaling. We furthermore prove a lower bound on the average energy density of the state, and we calculate, in a saddle point approximation, the emptiness formation probability of the state in the infinite temperature ensemble. Finally, we study the Krylov complexity of the state. In a parallel line of investigation we carry out an analysis for the black hole state of the integrable SU(2) spin chain and point out similarities and differences between the two cases. In both cases, where relevant, we compare the results to results obtained in a chaotic version of the spin chain.",
+   "authors": "Emil Hedegaard, Charlotte Kristjansen, Konstantin Zarembo",
+   "id": "2612.46791",
+   "version": "2612.46791",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "title": "Extrahilltop Inflation",
+   "link": "https://arxiv.org/abs/2612.46085",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46085v1 Announce Type: new Abstract: We propose extrahilltop inflation, a class of hilltop-like inflation models based on the effective potential for the Wilson-line phase of a five-dimensional $U(1)$ gauge theory. By imposing algebraic relations among the charges and degrees of freedom of bulk matter fields with degenerate masses, we systematically cancel lower-order terms in the one-loop effective potential to realize flat maxima of arbitrary even order. We compare the minimal quartic, sextic, and octic models with current cosmic microwave background (CMB) and baryon acoustic oscillation constraints. For a vanishing field-independent contribution to the potential and our benchmark e-folding numbers, higher-order models are consistent with the CMB constraints over a broader range of the tensor-to-scalar ratio than the quartic model. The scalar perturbation amplitude constrains the bulk masses to be a few times larger than the compactification scale, which is typically of order $10^{-2} M_P$ for the parameters considered. Our estimates suggest that two-loop corrections are sufficiently suppressed in the relevant parameter regions and that higher-winding corrections are small for the minimal quartic model with sufficiently large bulk masses, whereas bulk mass splittings can restore the canceled lower-order terms. We also discuss the conditions under which the compactification radius can be treated as constant. When the field-independent contribution is fixed to reproduce the observed cosmological constant at the potential minimum, our potential slow-roll treatment with matter-like reheating gives $N_{\\max} \\simeq 57.4$ within the scanned parameter range. Within this approximation, the predictions of all three minimal models remain outside the current 95% observational contours even in the limit of instantaneous reheating.",
+   "authors": "Kentaro Kojima, Yuri Okubo, Yuki Yamamoto",
+   "id": "2612.46085",
+   "version": "2612.46085",
+   "kscore": 7,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "math.AT"
+   ],
+   "title": "Elliptic cohomology at the M2-M5 intersection",
+   "link": "https://arxiv.org/abs/2612.47171",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.47171v1 Announce Type: new Abstract: We relate spacetime and worldsheet approaches to the M2-M5 intersection through a protected coefficient-level correspondence between $2$-local elliptic cohomology and M-string elliptic genera. On a marked divisor-instanton probe, we determine the exact image of reduced primary operations from K-theory to elliptic cohomology and recover the resulting binary obstruction, measured by the first coefficient of the Real transfer of Kriz and the author, from worldsheet momentum-one parity. Comparing third and fifth logarithmic mass responses at windings one and two selects the nonzero three-torsion locus of the holonomy curve and recovers a level-three modular form of weight five, with a unique lift in the holomorphic coefficient lattice for the chosen orientation. A determinant Euler insertion gives an integral detector and extends the correspondence to windings $3k+2$, where the normalized odd mass responses of the leading rotation-pole coefficient are universal. Assuming completeness of the prescribed localization poles and fixing the residue and index conventions, we show that the complete Wilson-surface index detects the same obstruction at momentum two rather than one. Connected M-string indices in adjacent intervals between three parallel M5-branes provide a second reconstruction of the integral lift. We interpret the coefficients of this lift through a flag-family index and use extremal flavor charges to constrain its microscopic realization. These results link spacetime cohomological obstructions to worldsheet index data and motivate the construction of a global elliptic pushforward.",
+   "authors": "Hisham Sati",
+   "id": "2612.47171",
+   "version": "2612.47171",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Cosmological perturbations in interacting group field theory condensate cosmology: the geometric epoch, the bounce and cyclic repetition",
+   "link": "https://arxiv.org/abs/2612.45587",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45587v1 Announce Type: new Abstract: Group field theory (GFT) condensate cosmology with two interactions can yield a bounce, inflaton-free acceleration and recollapse. We construct its linear scalar perturbation theory in a relational frame of massless clock and reference fields, with an effectively reconstructed metric. The radial (volume) and Goldstone (clock-momentum) modes have a quadratic action fixed up to one gradient coefficient, constant in single-sector GFT. On the accelerating plateau they are solved exactly by Hankel functions. For a coefficient scaling as $\\rho^{p}$, the curvature perturbations on uniform clock and clock-density slices have spectral indices $n_s-1=-(4+3p)/(3-p)$ and $7(2-p)/(3-p)$, giving $(-4/3,14/3)$ for constant coefficient and $(-36,-14)$ for the relational general relativity scaling $a^4/\\pi_\\phi^2$, independently of where the vacuum is imposed. Long wavelengths follow separate-universe dynamics and are regular at the bounce; generation during contraction requires growth faster than $\\rho^3$; cyclic turnarounds amplify the volume perturbation. With constant coefficient, this perturbation has excessive large-angle CMB power and, under a standard later history, too little on (dwarf) galaxy halo scales. For interaction power $n$ and $p\\geq0$, its red tilt is at least $4/(n-2)$ in magnitude. Thus, in this early single-mode, scalar regime, the minimal model cannot source the primordial spectrum. This does not constrain late-time GFT dark-sector phenomenology.",
+   "authors": "Rikpratik Sengupta",
+   "id": "2612.45587",
+   "version": "2612.45587",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Parametrized isospectral black hole spectroscopy with the Einstein Telescope",
+   "link": "https://arxiv.org/abs/2612.45720",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45720v1 Announce Type: new Abstract: Black hole spectroscopy is a promising path to test General Relativity (GR) using gravitational-wave observations. These tests can follow three approaches: one can either check the consistency of the measured spectrum with GR, compute and fit QNM spectra predicted by specific modified theories of gravity, or constrain deviations from GR using a parametrized framework. While the first approach is theory-agnostic, it cannot go beyond a null hypothesis test. The latter two allow for constraints on deviations from GR, but generally break isospectrality, introducing independent axial and polar quasi-normal mode spectra and therefore additional frequencies and parameters to constrain. In this work, we propose a variant of the third approach: a theory-agnostic parametrization of deviations from GR that preserves isospectrality in the quasi-normal mode spectrum of slowly rotating black holes, at linear order in spin. This allows us to go beyond consistency tests of GR without introducing additional spectral parameters, and to apply usual black hole spectroscopy techniques to this setup. We compute the spectrum and use a Fisher-matrix analysis to investigate whether deformations can be expected to be measured by the Einstein Telescope. We identify one such deformation that cannot be mimicked by a change of the remnant mass and spin, which can be measured with a single \\enquote{golden event} as soon as deviations from General Relativity reach $\\simeq 8\\%$, and detected at $3\\sigma$ when they reach $\\simeq 20\\%$.",
+   "authors": "Eve Dones, Hugo Roussille",
+   "id": "2612.45720",
+   "version": "2612.45720",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Logarithmic and Noninteger Power-Law Tails of Massless Fields in Scalar-Tensor and Kalb-Ramond Theories",
+   "link": "https://arxiv.org/abs/2612.46414",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46414v1 Announce Type: new Abstract: We derive the late-time behavior of minimally coupled massless scalar and Maxwell test fields on two static black-hole geometries with slowly decaying hair: a logarithmic solution of quartic Horndeski scalar-tensor gravity and a power-law solution supported by a background Kalb-Ramond antisymmetric tensor field with spontaneous Lorentz-symmetry breaking. For the logarithmic metric $f(r)=1-2M/r+(q/r)\\ln(r/2M)$, the tortoise coordinate contains a squared logarithm. Its contribution to the effective potential changes the usual Schwarzschild tail into $t^{-(2\\ell+3)}\\ln t$. We obtain both terms at order $t^{-(2\\ell+3)}$, including an explicit harmonic-number constant, with the spatial amplitude expressed through a normalized zero-frequency solution. For the scalar monopole that solution is known exactly, giving a closed Green function at this order. Positive logarithmic hair can produce a late sign reversal on a timescale exponentially large in $M/q$. For $f(r)=1-2M/r+\\Upsilon/r^{p}$, with $0<p<1$, the tail instead decays as $t^{-(2\\ell+p+2)}$. We obtain its leading coefficient analytically, and the scalar monopole again admits a closed expression. The Schwarzschild law returns for $p>1$ and a nonzero mass term. The calculation uses the asymptotic Green-function method of Ching et al. We state separately the assumptions on the initial data, the nonuniform small-hair limits, and the distinction between test-field decay and stability of the gravitational theory supporting a metric. R\\'ediger \\'Ecrire \\`a Ahlem Mena",
+   "authors": "Mebarek Heddar",
+   "id": "2612.46414",
+   "version": "2612.46414",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Thermal aspects of quantum fields in a conical cylindrical shell",
+   "link": "https://arxiv.org/abs/2612.46418",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46418v1 Announce Type: new Abstract: We study a massless, minimally coupled scalar field in thermal equilibrium in a cylindrical-shell spacetime with a Minkowski interior and a conical exterior, bounded by an outer Dirichlet surface. We evaluate the response of a static Unruh--DeWitt detector, the thermal vacuum polarization, and the thermal energy--momentum tensor inside the shell. For the configurations considered, the thermal geometric contrast of the detector increases with temperature, whereas the relative contrast of the total responses has an intermediate-temperature maximum and approaches a finite high-temperature limit. At the symmetry axis, the thermal contrasts in the detector response and vacuum polarization become linear in temperature. For interaction durations shorter than the light round-trip time to the shell, we relate their slopes through a factor determined by the detector gap and switching function. The geometric coefficient is given by the regular relative static Green function. We also relate spectral moments of the thermal response to the polarization and a local combination of energy density and pressures. These relations connect complementary manifestations of the exterior geometry in local thermal observables.",
+   "authors": "Leonardo G. Barbosa, Victor Hugo M. Ramos, Jo\\~ao Paulo M. Pitelli, Ricardo A. Mosna",
+   "id": "2612.46418",
+   "version": "2612.46418",
+   "kscore": 5,
+   "ktags": [
+    "引力热力学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Homogeneous G\\\"odel-Type Solutions in Scalar-Gauss-Bonnet Gravity",
+   "link": "https://arxiv.org/abs/2612.46711",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.46711v1 Announce Type: new Abstract: We study four-dimensional Einstein gravity with a cosmological constant and one canonical real scalar coupled to the Gauss-Bonnet curvature invariant. The coupling is an arbitrary function of the scalar. We add no separate scalar potential, fluid, or other matter. We determine which coupling functions admit rotating homogeneous G\\\"odel-type solutions. Without assuming any symmetry for the scalar, we show that the field equations force it to vary linearly along the metric's flat spatial direction. Although the Gauss-Bonnet invariant vanishes on these geometries, the variation of the coupling term still contributes to the metric equations. These equations allow only coupling functions that are at most quadratic over the scalar values the solution reaches. A nonconstant exponential coupling therefore admits no rotating homogeneous G\\\"odel-type solution in the specified theory. The allowed couplings give a causal family of solutions and, for a quadratic coupling with a particular cancellation in the metric equations, an additional family that can contain closed timelike curves. This second case includes the original G\\\"odel geometry, supported by the scalar and its curvature coupling without a separate fluid. We explain which results recover earlier minimally coupled solutions and which restrictions follow from retaining the full Gauss-Bonnet contribution. The stability of the quadratic solutions remains to be studied.",
+   "authors": "Abubakir Shermatov, Mardon Abdullaev, Dilshodbek Bardiev",
+   "id": "2612.46711",
+   "version": "2612.46711",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "title": "Time Delays, Causality and Self-Duality in Nonlinear Electrodynamics",
+   "link": "https://arxiv.org/abs/2612.45438",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45438v1 Announce Type: new Abstract: To explore how classical scattering observables constrain effective field theories (EFTs), we study the propagation of light in the field of a charged source in four-dimensional nonlinear electrodynamics, for Lagrangians that depend algebraically on the field strength. Working at fixed charge in the geometric optics approximation, we compute the time delay, deflection angle and radial transit delay for each polarization, and identify sufficient conditions for all three to be non-negative. We apply our results to a parity-invariant bottom-up EFT through eight-derivative order, and ask to what extent causality and electric-magnetic self-duality constrain its Wilson coefficients. We compare with Born-Infeld theory, where they are fixed by the UV completion. We show that discrete self-duality suffices to determine the first subleading corrections to the time delays from the leading ones. Continuous self-duality further fixes the signs of both six-derivative couplings, independently of causality, and leads to an exact cancellation between the nonlinear correction to the electric field of the source and the next-order optical response, leaving only the contribution from the probe trajectory. Finally, we show that a simple combination of the time delay and deflection angle gives access to the six-derivative couplings of a generic EFT, while in continuously self-dual theories the helicity-flip probability is sensitive to the first possible departure from Born-Infeld theory, at eight-derivative order.",
+   "authors": "Sera Cremonini, Mohammad Moezzi",
+   "id": "2612.45438",
+   "version": "2612.45438",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
+   "link": "https://arxiv.org/abs/2612.45448",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.45448v1 Announce Type: new Abstract: We show that sub-solar mass primordial black holes (PBHs) can grow cosmologically stable dark photon clouds around them through rotational superradiance, even for the sub-percent level spin parameters expected in standard PBH formation scenarios. This holds for a broad range of dark photon masses above the well-studied ultralight regime. Primordial dark photon clouds are stable against self-gravitational scattering processes and gravitational wave emission in most of the parameter space, and superradiant growth is generically not quenched by medium effects given current bounds on the kinetic mixing with the Standard Model photon. Self-interactions potentially induced by electrons, a dark Higgs scalar or a dark fermion have a negligible effect for a small dark $U(1)$ gauge coupling above the Weak Gravity Conjecture bound. We further propose a potentially detectable signature of dark photon clouds in the $10-100\\,\\mu\\mathrm{eV}$ range and sub-planetary mass PBHs, corresponding to double ultra-fast radio bursts in rare PBH-neutron star encounters.",
+   "authors": "Nuno P. Branco, Jo\\~ao G. Rosa",
+   "id": "2612.45448",
+   "version": "2612.45448",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  }
+ ],
+ "errors": []
+}
