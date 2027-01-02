@@ -1,0 +1,370 @@
+{
+ "listing_date": "2027-01-01",
+ "no_update": false,
+ "total_new_unseen": 115,
+ "passed_prefilter": 19,
+ "candidates": [
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+   "link": "https://arxiv.org/abs/2612.51198",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51198v1 Announce Type: new Abstract: We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BTZ collapse. An ordinary ingoing shell changes the mass parameter while preserving the squared axial torsion $\\theta^2$. A $\\delta'$ contribution to the stress tensor permits the infalling contorsion current to change $\\theta^2$. We classify the solutions with matter according to the components of the contorsion current and examine scalar, spinor, electromagnetic, and ideal-fluid sources. In the sourced branch with nonzero axial torsion and vanishing contorsion current, the trace of the matter stress tensor diverges at a Killing horizon. The BTZ solutions exhibit this stress singularity even though the two-dimensional metric extends smoothly across the horizon. A massive real scalar yields an expanding two-dimensional de Sitter metric, while the internal sphere undergoes successive collapses. Finally, we include Polyakov-Liouville backreaction from a conformal scalar in the Hartle-Hawking state. We solve the reduced semiclassical equations without expanding in Planck's constant and obtain two Killing horizons where the Riemannian scalar curvature and the quantum stress trace diverge. For suitable parameters, the metric, dilaton, and $\\theta^2$ can be matched continuously across both horizons. The torsion invariant has no common finite limit across either horizon.",
+   "authors": "Stefan \\DJ or\\dj evi\\'{c}, Du\\v{s}an \\DJ or\\dj evi\\'{c}",
+   "id": "2612.51198",
+   "version": "2612.51198",
+   "kscore": 13,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "title": "Scalaron-Higgs Inflation and an Axion-like Mode from Fermion Condensation",
+   "link": "https://arxiv.org/abs/2612.49236",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.49236v1 Announce Type: new Abstract: Scalaron--Higgs inflation is a well-studied scenario, as both the $R^2$ term and the non-minimal scalar-curvature coupling are generically induced by one-loop quantum corrections in curved spacetime. In this paper, we propose a composite realization in which the Higgs-like scalar emerges dynamically as the radial mode of a fermion condensate coupled to the Wilsonian effective theory of the gravitational conformal factor. Starting from Einstein--Cartan--Holst gravity, integrating out non-propagating torsion induces four-fermion interactions that can support condensation in a selected attractive channel, described by a complex gap field $A \\equiv \\rho e^{i\\gamma^5\\theta}$ that shifts the effective curvature coupled to the conformal mode to $R_{\\rm eff} = R - \\rho^2/(2\\lambda M_{\\rm Pl}^2)$. Within a restricted local matching ansatz $f(R_{\\rm eff}) = R_{\\rm eff} + R_{\\rm eff}^2/(6M^2)$, the radial condensate acquires a non-minimal curvature coupling and a quartic interaction. Transforming from the Jordan frame to the Einstein frame yields a coupled two-field action on a curved field space with a deformed Starobinsky plateau. We further show how the angular mode of the same fermion condensate can acquire axion-like couplings to gauge and gravitational fields through axial anomalies.",
+   "authors": "Jinglong Liu, Tucker Manton, Antonino Marciano",
+   "id": "2612.49236",
+   "version": "2612.49236",
+   "kscore": 11,
+   "ktags": [
+    "宇宙学",
+    "背景相关",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "What Does Thermodynamic Geometry Know About the Kerr Horizon?",
+   "link": "https://arxiv.org/abs/2612.50940",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50940v1 Announce Type: new Abstract: The sign of the Ruppeiner scalar curvature has often been invoked to infer the nature of the interactions among the putative microscopic constituents of black holes. For asymptotically flat Kerr black holes, however, the Lorentzian signature of the Ruppeiner metric calls into question the statistical interpretation underlying this hypothesis. Can thermodynamic geometry nevertheless tell us something about a black hole without our knowing what it is made of? Curiously, while the Gaussian curvature at the poles of the Kerr horizon changes sign as the black hole spins up, the Ruppeiner scalar retains the same sign throughout the nonextremal family. This might suggest that there is no simple relationship between the two curvatures. This is, however, not the case. We show that the entropy derivative of the Ruppeiner scalar at fixed horizon angular velocity determines the minimum Gaussian curvature of the horizon, attained at the poles. At fixed nonzero angular velocity, the Ruppeiner scalar attains its unique maximum at Smarr's threshold for a global isometric embedding of the horizon in Euclidean three-space as a surface of revolution. Each value below the maximum belongs to two black holes, only one of which admits this embedding. The two solutions exchange the fractional contributions to the Smarr formula, and the relative errors of the inverse-radius estimate of their Hawking temperatures are reciprocals. We interpret the embedding obstruction using the Gauss map and the Gauss-Bonnet theorem. When the Euclidean embedding fails, the temperature error fixes the ratio of the largest admissible curvature radius of the hyperbolic embedding space to the horizon area radius. Thus Ruppeiner geometry knows about the black hole horizon, regardless of whether there exists an interaction interpretation for its scalar curvature.",
+   "authors": "Yen Chin Ong",
+   "id": "2612.50940",
+   "version": "2612.50940",
+   "kscore": 10,
+   "ktags": [
+    "修正引力",
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "title": "Cosmological Edge Modes and the Trace of Double-Scaled SYK",
+   "link": "https://arxiv.org/abs/2612.49186",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.49186v1 Announce Type: new Abstract: We show that edge modes at the cosmological horizon of de Sitter (dS)$_3$ space are counted by the type II$_1$ trace of the double-scaled SYK (DSSYK) model. We derive this relation without assuming a duality, and identify its counterparts in sine dilaton gravity and complex Liouville string. Dividing a Cauchy slice at the horizon requires edge modes, namely the location and Lorentz frame of the entangling surface. The corner symmetry algebra of their zero modes is U$_q(\\mathfrak{sl}_2)$ with $q=e^{-4\\pi G_N}$, whose Casimir corresponds to the DSSYK Hamiltonian. Chord states are neutral under this algebra, unlike edge modes, whose density is fixed by cyclicity of the trace with matter. Positive masses at static-patch centers make boosts at the horizon discrete. This constrains states of a slice glued from two subregions, so the edge-mode entropy deviates from the Gibbons-Hawking value at order $1/G_N$. When matter separates two horizons, the semiclassical subregion entropy is the smaller of their edge-mode entropies. When matter excitations scatter, zero modes produce, at order $G_N$, anti-scrambling of operators dressed to a static-patch observer. Finally, we discuss the edge-mode entropy as entanglement entropy between two SYK models before ensemble averaging.",
+   "authors": "Sergio E. Aguilar-Gutierrez",
+   "id": "2612.49186",
+   "version": "2612.49186",
+   "kscore": 9,
+   "ktags": [
+    "引力热力学",
+    "背景相关",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Tetrad Gravity with Fermions",
+   "link": "https://arxiv.org/abs/2612.50824",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50824v1 Announce Type: new Abstract: In a seminal paper, Nelson and Teitelboim derived the canonical formulation of General Relativity coupled to fermions in the second order formulation, that is, using the spin connection in the Lagrangian. This avoids torsion and thus perturbatively non-renormalisable 4-fermion interaction terms that are otherwise present in the first order formulation of General Relativity in which the connection is left as an independent variable in the Lagrangian. In this contribution we slightly modify canonical analysis in two aspects: First, in view of the chiral character of the standard model we work immediately with Weyl fermions rather than Dirac fermions. This makes the discussion of Dirac and Majorana mass terms as well as mixing matrices more transparent. Second, we insist on manifestly canonical (anti-) Poisson brackets throughout the canonical analysis which facilitates the classification of constraints into first and second class. This in particular displays the boost generator of the local Lorentz gauge symmetry as being a second class constraint as soon as fermionic Dirac mass terms are present. The second class partner constraint enforces that the zeroth tetrad vector field coincides with the future oriented timelike unit normal to the spacelike foliation of the manifold underlying the canonical analysis. This constraint is usually denoted by ``time gauge'' but when working with canonical rather than non-canonical Poisson brackets it acquires the role of a second class constraint which is a necessary integral part of the constraint analysis whenever there are Dirac mass terms present and not just a possible, convenient gauge condition.",
+   "authors": "Thomas Thiemann",
+   "id": "2612.50824",
+   "version": "2612.50824",
+   "kscore": 8,
+   "ktags": [
+    "自由度/稳定性",
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "A Sharp Lower Compactness Bound and Rigidity for Static Spherical Shells",
+   "link": "https://arxiv.org/abs/2612.51001",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51001v1 Announce Type: new Abstract: We study static, spherically symmetric shells around a Schwarzschild black hole or a regular centre. Suppose the energy density satisfies $\\rho\\ge0$ and the trace satisfies $T\\ge\\alpha\\rho$ for a constant $\\alpha>-1$. For finite shells supported on $[R_0,R_1]$ with $r^2p$ vanishing at both edges, we prove the sharp bound \\[ \\Gamma=\\sup_{R_0\\le r\\le R_1,\\ r>0}\\frac{2m(r)}r\\ge\\frac{2(1+\\alpha)}{3+2\\alpha}. \\] Equality holds precisely when $m(r)=(1+\\alpha)r/(3+2\\alpha)$ and $p\\equiv0$. For $-1<\\alpha<0$ these shells are the self-similar Einstein clusters studied by Riojas and Strassler. For $\\alpha=0$ the unique equality profile is the null cluster of the hillingar black hole. For asymptotically flat shells of finite mass and unbounded support, the inequality is strict if $\\liminf_{r\\to\\infty}r^3p\\le0$. The proof uses a monotonicity formula for the Tolman-Oppenheimer-Volkoff equation and requires no change of sign of $p$. We prove $\\Gamma>2/3$ for finite shells described by ordinary massless Vlasov distribution functions and realise the null cluster as a stationary, measure-valued weak solution of the massless Einstein-Vlasov system. For finite traceless shells with $p\\ge0$ we bound the shell radii. If the shell surrounds a black hole of mass $M_0$, $R_0>3M_0$ and $\\rho,p$ are continuous, we prove trapping of null geodesics in the matter. For a black hole surrounded by a finite shell with $p\\ge0$ and $T\\le0$, the Hawking temperature at infinity satisfies $T_\\infty\\ge1/(8\\pi M)$, where $M$ is the total mass. Equality holds precisely for the hillingar black hole.",
+   "authors": "H{\\aa}kan Andr\\'easson, Marcos Riojas",
+   "id": "2612.51001",
+   "version": "2612.51001",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc",
+    "hep-ph",
+    "quant-ph"
+   ],
+   "title": "Quantum Magic and Multipartite Entanglement in Cosmology: From Gluons and Gravitons to Qubits",
+   "link": "https://arxiv.org/abs/2612.49184",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.49184v1 Announce Type: new Abstract: Interactions in the early universe leave an imprint on the helicities of the fluctuations they produce. We develop a framework for reading this imprint with tools from quantum information theory. At fixed momenta, the tree-level Wavefunction of the Universe in de Sitter space assigns to three gluons or three gravitons a three-qubit state. We analyze this state across all momentum triangles using two complementary diagnostics: the phase-invariant order-two stabilizer R\\'enyi entropy $\\widetilde{M}_2$ (magic) and the order-two tripartite R\\'enyi multi-entropy $S_2^{(3)}$ (entanglement). For Yang-Mills theory and Einstein gravity, we derive closed-form expressions for both quantities and characterize their values on the equilateral triangle, their soft and folded limits, and their extrema, revealing distinct kinematic landscapes for magic and entanglement. Adding the parity-even Weyl-cubed ($W^3$) interaction to Einstein gravity sharpens this separation: reversing the sign of the interfering all-equal-helicity amplitude leaves $\\widetilde{M}_2$ symmetric about exact cancellation, whereas $S_2^{(3)}$ breaks this symmetry. On the equilateral triangle, $S_2^{(3)}$ consequently resolves two equal-magic minima into a product state ($S_2^{(3)}=0$) and a state locally equivalent to the GHZ state ($S_2^{(3)}=\\frac{3}{2}\\ln 2$), before reaching a state locally equivalent to the $W$ state ($S_2^{(3)}=\\ln 3$, the sharp upper bound we prove for every pure three-qubit state).",
+   "authors": "Jinwei Chu, Savan Kharel",
+   "id": "2612.49184",
+   "version": "2612.49184",
+   "kscore": 7,
+   "ktags": [
+    "宇称破缺/双折射",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "Krylov-Complexity in Top-Down Holographic $\\mathcal{M}$-theory inspired-QCD",
+   "link": "https://arxiv.org/abs/2612.51105",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51105v1 Announce Type: new Abstract: We study Krylov state complexity in a top-down holographic dual of thermal QCD-like theories: an $\\mathcal{M}$-theory uplift that is UV complete, IR confining, and includes $\\mathcal{O}(R^4)$ corrections. Following Caputa et al. arXiv:2410.23334, we read off the complexity from the proper radial momentum of a massive particle released from rest in the bulk. Above $T_c$, the particle falls towards the black-hole horizon without ever reaching it, and the complexity grows quadratically at first and then exponentially, with exponent $\\lambda_K=2\\pi T$ set by the surface gravity. Below $T_c$, the geometry caps off smoothly; the particle reaches the tip in finite time and bounces back, so the complexity stays bounded and oscillates. At leading order in $N$ we prove that the motion is periodic, give the period exactly as an elliptic-type integral, and find the trajectory in terms of Jacobi elliptic functions. The frequency is set by the Kaluza-Klein scale and depends on the release point. The non-conformal correction lowers the growth rate above $T_c$ and makes the oscillations longer and larger below it. At next-to-leading order in $N$, these effects can be written in terms of a single running coupling built from the type IIA dilaton. Above $T_c$, the non-conformal factor of the late-time amplitude obeys a Callan-Symanzik-type equation, while $\\lambda_K$ is untouched by the running. Below $T_c$, the bare cascade logarithm cancels, and only its cross term with the running dilaton survives. The higher-derivative corrections leave $\\lambda_K$ unchanged and slightly enhance the complexity, at a level suppressed in $1/N$.",
+   "authors": "Shivam Singh Kushwah",
+   "id": "2612.51105",
+   "version": "2612.51105",
+   "kscore": 7,
+   "ktags": [
+    "引力热力学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Integrable Horndeski Cosmological Models: Past-Incompleteness of General Bounce Solutions",
+   "link": "https://arxiv.org/abs/2612.50147",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50147v1 Announce Type: new Abstract: We propose a new class of integrable Horndeski cosmological models. From the requirement of scale-covariance, we construct a model with a non-minimally coupled scalar field whose Lagrangian contains three arbitrary functions. In the spatially flat Friedmann universe, the evolution equations are exactly solvable. Using a conformal transformation of the metric, we present integrable Einstein-frame models dual to $k$-/$G$-inflation or power-law inflation. The Lagrangian describing the early contracting phase of the Ageeva-Petrov-Rubakov bounce model belongs to this class of models. We explicitly construct its general solution for the spatially flat Friedmann universe and show that it admits no past-complete non-singular solutions besides the known power-law exact attractor. This demonstrates that past-completeness of a particular attractor solution does not guarantee past-completeness of the general solution.",
+   "authors": "Maxim Kotenko, Sergey Yu. Vernov",
+   "id": "2612.50147",
+   "version": "2612.50147",
+   "kscore": 6,
+   "ktags": [
+    "修正引力",
+    "宇宙学"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "math.DG"
+   ],
+   "title": "Regular singularities in Lorentzian geometry enjoy a hierarchy generically",
+   "link": "https://arxiv.org/abs/2612.50704",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50704v1 Announce Type: new Abstract: We tackle the problem of classifying gravitational singularities in general relativity, and consider a general flow of Riemannian metrics (for instance, an Einstein flow) describing the foliation of a Lorentzian manifold in the vicinity of a so-called crushing singularity hypersurface. Our main contribution is to identify a class of (suitably defined) generic and stable singularity hypersurfaces. We propose the notion of a crush tensor, defined by rescaling (with respect to their volume form) the extrinsic curvature of the slices and then taking a limit toward the singularity. The class of regular singularities is defined by requiring that the crush tensor is algebraically regular at each point. They are called blending singularities if, moreover, the crush tensor enjoys a non-integrability condition; for instance, in dimension three our condition is equivalent to the existence of a contact structure. In the proposed framework, our contribution is twofold. First, we establish an asymptotic hierarchy theorem, which reveals an ordering near the singularity hypersurfaces in suitably constructed generic frames. Second, we introduce the notion of STabLe variables consisting of the shear S, torsion T, metric exponent a, metric velocity b, lapse L, frame components e associated with the flow under consideration. This formulation is primarily motivated by Belinski, Khalatnikov, and Lifshitz's conjecture for the Einstein field equations. Our equivalence theorem establishes a correspondence between the asymptotic hierarchy expressed in the standard (metric, extrinsic curvature) tensorial variables and in the STabLe variables.",
+   "authors": "Bruno Le Floch, Philippe G. LeFloch",
+   "id": "2612.50704",
+   "version": "2612.50704",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Schwinger's variational principle in affine theory of gravitation",
+   "link": "https://arxiv.org/abs/2612.50928",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50928v1 Announce Type: new Abstract: A Lagrangian density for the gravitational field, entirely composed from the affine connection and its derivatives, is given by the contraction of the Ricci tensor with a tensor which is inverse to the symmetric contracted square of the torsion tensor, $k_{\\mu \\nu}=S^{\\rho}{ }_{\\lambda \\mu} S^{\\lambda}{ }_{\\rho \\nu}$. Varying the total action for the gravitational field and matter with respect to the affine connection, assuming that the matter fields are coupled to the connection only through $k_{\\mu \\nu}$, gives the field equations which are equivalent to the Einstein equations of general relativity with a nonzero cosmological constant if the metric tensor is defined as proportional to $k_{\\mu \\nu}$. By applying Schwinger's variational principle to the corresponding action for the gravitational field, we derive the quantum commutation relations between the metric and torsion tensors in this purely affine theory.",
+   "authors": "Nikodem Pop{\\l}awski",
+   "id": "2612.50928",
+   "version": "2612.50928",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "title": "Discrete teleparallel quantum cosmology",
+   "link": "https://arxiv.org/abs/2612.51003",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51003v1 Announce Type: new Abstract: We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\\mathrm{T}(4)$. Localized Burgers fluxes through dual faces encode Weitzenb\\\"ock torsion. In spatially flat Friedmann-Lema\\^itre-Robertson-Walker (FLRW) spacetime, the projection of each Burgers vector onto its hinge vanishes. Nevertheless, retaining isotropic inter-hinge cross terms in the squared torsion trace yields a discrete action with the correct classical FLRW normalization. In minisuperspace, the intensive dual-plane Burgers flux is proportional to the canonical momentum conjugate to the extensive hinge area. Polymer regularization of this flux reproduces the form of the effective Friedmann equation of standard loop quantum cosmology without introducing an $\\mathrm{SU}(2)$ connection. For ordinary matter, a quantum bounce replaces the Big Bang singularity. To describe local fluctuations beyond the homogeneous vacuum sector of the discrete Wheeler-DeWitt equation, we consider an ensemble of independent simplicial cells with areas uniformly distributed between the Planck area and the square of the present Hubble radius. Averaging zero-point torsion fluctuations over this ensemble suppresses the variance of the local expansion rate by a factor of approximately $10^{-122}$ relative to its value at the bounce. The residual variance scales inversely with the square of the horizon radius and can be of order $\\Lambda/3$, depending on the lattice parameters. A covariant minimal-area regulator preserves vacuum Lorentz invariance at one loop. We estimate that the same coarse-graining suppresses both radiative Lorentz violation and quadratic photon dispersion in the expanding universe to levels well below current observational bounds.",
+   "authors": "Rudranil Roy, Giovanni Otalora",
+   "id": "2612.51003",
+   "version": "2612.51003",
+   "kscore": 6,
+   "ktags": [
+    "非黎曼几何/挠率"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "title": "Modified gravity as a dissipative formulation of general relativity",
+   "link": "https://arxiv.org/abs/2612.49880",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.49880v1 Announce Type: new Abstract: We show that a broad class of modified theories of gravity follows from General Relativity (GR) by replacing Hamilton's variational principle with Herglotz's while keeping the complete Einstein action fixed. For a linear Herglotz law with integrating factor $\\psi$, a boundary term in the Hamiltonian's formulation with current $V^\\mu$ generates the bulk interaction $-V^\\mu\\partial_\\mu\\psi$. Formulations equivalent in GR can thus become inequivalent, and the field governing dissipation can itself become dynamical. A single gravitational Herglotz law suffices to recover Brans--Dicke gravity. We propose a generalization in which different contributions obey distinct Herglotz laws and the sum of their weighted fluxes is stationary. Dissipation confined to boundary terms then generates the regular derivative sectors of Horndeski and degenerate higher-order scalar--tensor theories, scalar--Gauss--Bonnet gravity and dynamical Chern--Simons gravity. For currents linear in scalar gradients with coefficients depending only on the scalars, the rank of the weight differentials bounds the number of positive kinetic directions. We also relate the dissipative weight non-minimally coupled to the Ricci scalar to scalar--tensor thermodynamics and gravitational-wave luminosity distances.",
+   "authors": "David S. Pereira",
+   "id": "2612.49880",
+   "version": "2612.49880",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "自由度/稳定性"
+   ]
+  },
+  {
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "title": "Relaxation-Driven Evolution of Gravitational-Wave Capture Kernels in Primordial Black Hole Clusters",
+   "link": "https://arxiv.org/abs/2612.50136",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50136v1 Announce Type: new Abstract: In isolated clusters of primordial black holes (PBHs), two-body relaxation reshapes the joint distribution of binary component masses. We couple a multimass Fokker--Planck model to a Smoluchowski solver to link mass segregation to hierarchical mergers and quantify how relaxation drives the evolution of the gravitational-wave capture kernel. In clusters with pronounced mass segregation, the evolving kernel predicts substantially more captures of massive pairs than a kernel frozen at cluster formation. Although fewer captures of light pairs partly offset this increase in the total count, the resulting stochastic gravitational-wave background peaks at a higher amplitude and a lower frequency.",
+   "authors": "Shenghong Li, Yizhi Liang, Jun Tao, Mian Zhu",
+   "id": "2612.50136",
+   "version": "2612.50136",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "M2-branes from algebras",
+   "link": "https://arxiv.org/abs/2612.50255",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50255v1 Announce Type: new Abstract: We propose a new dual description of $N$ coincident M2-branes with manifest $\\mathfrak{su}(4)$ flavour symmetry. The interacting sector of the membranes is the infrared limit of a three-dimensional $\\mathcal N=2$ sigma model into a smooth moduli stack of commutative algebras of rank $N$ with a choice of four elements. The positions of $N$ membranes are the same data as such an algebra, the functions on $N$ points, with the transverse coordinates as the four elements. The flavour symmetry rotates them, so no transverse directions are singled out. For $N\\le5$ we realise the sigma model concretely as a gauge theory, with a monopole superpotential and no Chern-Simons terms. The flavour symmetry acts linearly on the elementary fields, and the positions of the membranes are composite. We argue that the moduli space of vacua of the gauge theory is the space of relative positions of $N$ identical membranes. The superconformal index of the gauge theory agrees, to the orders we have computed, with that of the ABJM and ADHM theories once their free sector is divided out. With generic real masses, the number of massive vacua we find is the number of partitions of $N$.",
+   "authors": "Mathew Bullimore",
+   "id": "2612.50255",
+   "version": "2612.50255",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Static gravitational potential in scalar-tensor theory to twelfth order in Newton's constant",
+   "link": "https://arxiv.org/abs/2612.50261",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50261v1 Announce Type: new Abstract: In massless scalar-tensor gravity, the internal structure of compact bodies affects even their static interaction and leaves its imprint on gravitational waves. We use a hidden $O(2)$ symmetry to resolve exchanges into chains and compute the 22 coefficients left undetermined by general relativity. A Legendre transform then yields the exact static two-body potential through twelfth order in Newton's constant for arbitrary field-dependent masses. Nine of these coefficients vanish, so scalar repulsion balances gravity to this order when the self-consistent charge vectors are orthogonal.",
+   "authors": "Gabriel Luz Almeida, Zhengwen Liu, Xing-Bo Yuan",
+   "id": "2612.50261",
+   "version": "2612.50261",
+   "kscore": 5,
+   "ktags": [
+    "修正引力",
+    "背景相关"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "title": "Dilatation Symmetry and Hypergeometric Representations of Celestial Graviton Amplitudes",
+   "link": "https://arxiv.org/abs/2612.50797",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.50797v1 Announce Type: new Abstract: Loebbert, Mojaza, and Plefka [JHEP 05 (2018) 208] identified a hidden conformal symmetry in tree-level graviton scattering amplitudes in arbitrary spacetime dimensions. Motivated by this observation, we investigate the celestial interpretation of the associated dilatation symmetry. Starting from a cubic-graph decomposition, we derive a general Mellin-Barnes representation of tree-level n-graviton amplitudes in which the dependence on the external energies is explicitly factorized, making their homogeneity manifest. The momentum-space dilatation condition translates into a distributional constraint on the sum of celestial conformal dimensions. Within this framework, we obtain a multivariate hypergeometric representation of celestial graviton amplitudes and investigate its simplifications in four dimensions, particularly in the maximally helicity-violating sector. We further examine the compatibility of this scaling structure with the leading soft graviton theorem and discuss connections to AdS contact Witten diagrams and Liouville correlators.",
+   "authors": "Yoel Parra-Cisterna, Francisco Rojas",
+   "id": "2612.50797",
+   "version": "2612.50797",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+   "link": "https://arxiv.org/abs/2612.51138",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51138v1 Announce Type: new Abstract: We study the mechanism of topological mass generation in 3d topologically massive gravity (TMG). We establish a Topological Graviton Equivalence Theorem (TGRET) to uncover this mechanism. We formulate TMG in Weyl-transformed variables by introducing a compensating (unphysical) dilaton field that decouples in unitary gauge. In the Weyl-transformed TMG (WTMG), the massive graviton has one physical degree of freedom, which will be transferred to the dilaton field in the massless limit. We present the BRST quantization of the WTMG and prove the TGRET to all loop orders for the first time. The TGRET connects each $N$-point graviton scattering amplitude to the dilaton amplitude in the high-energy limit. Using the TGRET, we prove in general that the $N$-point Chern-Simons graviton amplitudes ($N \\geqslant 4$) have striking high-energy cancellations that ensure good ultraviolet behavior. In particular, the four-point and five-point graviton amplitudes respectively exhibit substantial high-energy cancellations at tree level, $E^{12}\\to E^1$ and $E^{15}\\to E^0$, in TMG.",
+   "authors": "Hong-Xu Liu, Zi-Xuan Yi, Hong-Jian He",
+   "id": "2612.51138",
+   "version": "2612.51138",
+   "kscore": 5,
+   "ktags": [
+    "宇称破缺/双折射"
+   ]
+  },
+  {
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "title": "de Sitter holography from a complex conjugate pair of CFTs",
+   "link": "https://arxiv.org/abs/2612.51176",
+   "announce_type": "new",
+   "abstract": "arXiv:2612.51176v1 Announce Type: new Abstract: We show that dS holography with a standard quantum mechanical interpretation arises from a complex conjugate pair of nonunitary CFTs. The key observation is that a unitary CFT with complex conjugate relevant couplings on the two sides of a Euclidean time reflection prepares a standard quantum state, while its IR is described by such a pair. Holographically, we focus on a pair dual to complex conjugate critical points of a scalar potential where the geometry is close to dS. We study the 2D interface CFT joining the pair and find that, when the pair is close to its collision, it is dual to a universe with a slow-roll inflation of $N\\simeq2\\pi/|{\\rm Im}\\,\\Delta|$ $e$-folds, where $\\Delta$ is the dimension of the operator dual to the scalar field. We also construct complex wormholes connecting the pair, and propose how to accommodate the resulting universes in the Hilbert space of a generic quantum mechanical system. The pair lives at complex asymptotic infinities instead of the future infinity, while the limit where it collides explains why the usual dS/CFT works in certain regimes.",
+   "authors": "Zixia Wei",
+   "id": "2612.51176",
+   "version": "2612.51176",
+   "kscore": 5,
+   "ktags": [
+    "宇宙学",
+    "背景相关"
+   ]
+  }
+ ],
+ "errors": []
+}

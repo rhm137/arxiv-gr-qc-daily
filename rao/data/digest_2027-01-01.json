@@ -1,0 +1,302 @@
+{
+ "listing_date": "2027-01-01",
+ "generated_at": "2027-01-02T11:45:01+08:00",
+ "generator": "deepseek-chat/deepseek-chat",
+ "stats": {
+  "total_new": 115,
+  "candidates": 19,
+  "core": 5,
+  "radar": 6,
+  "keyword": 3
+ },
+ "papers": [
+  {
+   "id": "2612.51003",
+   "title": "Discrete teleparallel quantum cosmology",
+   "cn_title": "离散远平行量子宇宙学",
+   "authors": "Rudranil Roy, Giovanni Otalora",
+   "link": "https://arxiv.org/abs/2612.51003",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "score": 8.0,
+   "must_read": true,
+   "one_liner": "该文用单纯形离散化把远平行引力写成 T(4) 规范理论，在 FLRW 迷你超空间得到聚合物正则化弗里德曼方程与量子反弹，并估计局域膨胀率方差被压低约 10⁻¹²²。",
+   "cn_summary": "远平行引力可视为非紧平移群 T(4) 的规范理论，Weitzenböck 挠率由对偶面上的 Burgers 通量编码；但此前缺少把该规范结构直接离散化并做量子宇宙学的方案，而圈量子宇宙学虽给出反弹却依赖 SU(2) 联络，二者如何衔接尚不清楚。本文在单纯形剖分上构造离散作用量：平直 FLRW 中每个 Burgers 矢量在铰链上的投影为零，但保留平方挠率迹中的各向同性铰链间交叉项后，离散作用量恢复正确的经典 FLRW 归一化。迷你超空间中，强度型对偶面 Burgers 通量正比于共轭于广延铰链面积的动量，对该通量做聚合物正则化即复现标准圈量子宇宙学有效弗里德曼方程的形式，且无需引入 SU(2) 联络；普通物质下量子反弹取代大爆炸奇点。为描述离散 Wheeler–DeWitt 方程均匀真空扇区之外的局域涨落，作者取面积在普朗克面积与当今哈勃半径平方之间均匀分布的独立单纯形胞元系综，对零点挠率涨落平均后，局域膨胀率方差相对反弹处被压低约 10⁻¹²²，残余方差与视界半径平方成反比，依晶格参数可量级为 Λ/3；协变最小面积正则化在一圈保持真空洛伦兹不变性，并估计同一粗粒化把辐射洛伦兹破坏与二次光子色散压到远低于现有观测限制。",
+   "cn_review": "【创新点】首次把远平行引力的 T(4) 规范结构做单纯形离散化，并指出平直 FLRW 中单个铰链投影为零、必须保留铰链间交叉项才能得到正确经典归一化；由此在不引入 SU(2) 联络的情况下复现圈量子宇宙学有效弗里德曼方程，并给出 10⁻¹²² 量级的方差压低估计。【局限性】核心量子化只在均匀迷你超空间完成，局域涨落靠独立胞元系综平均而非真正的非均匀微扰理论；10⁻¹²² 与 Λ/3 量级结果依赖晶格参数与均匀面积分布假设，摘要未给出与观测约束的定量对比细节。【对 Rao 的意义】与 Rao 的 teleparallel/f(T) 主线及联络分支意识直接相关：它把“挠率通量—正则动量—面积”的对应显式化，可作为 f(T)/NYTG 量子化或视界热力学中面积—熵关系的离散类比；对 P1 的 NYTG 不规则联络宇宙学，其“投影为零但交叉项非零”的观察值得警惕。",
+   "learn": "可学到：远平行引力的 T(4) 规范表述中，Burgers 矢量通量是挠率的对偶面编码，强度型通量与广延面积构成共轭对——这与 Rao 在 f(Q)/f(T) 中处理联络与动量共轭时的变量选择同构。需警惕的约定差异：平直 FLRW 中单个铰链的 Burgers 投影为零，若照搬连续极限的“逐点”挠率会误判作用量为零；交叉项（各向同性铰链间项）才是经典归一化的来源。聚合物正则化替代 SU(2) 联络的做法，可与 Rao 在 P2 中讨论 f(Q) 正则化/允许变分时对照。",
+   "topics": "1) 与 P2 衔接：把该文的“通量—面积共轭 + 聚合物正则化”搬到 f(Q) 宇宙学，检验在非度规联络分支下是否仍能复现修正弗里德曼方程并给出反弹条件；第一步是写出 f(Q) 迷你超空间作用量并识别与 Q 共轭的广延变量。2) 与 P1 衔接：在 NYTG 不规则联络 FRW 中检验“单铰链投影为零、交叉项非零”是否导致离散作用量的宇称奇项结构改变；第一步是在离散作用量中分离 Nieh–Yan 项并检查其在各向同性极限的存活情况。"
+  },
+  {
+   "id": "2612.51198",
+   "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+   "cn_title": "带挠率的五维 Chern–Simons 引力的球对称约化：黑洞、宇宙学与半经典反作用",
+   "authors": "Stefan \\DJ or\\dj evi\\'{c}, Du\\v{s}an \\DJ or\\dj evi\\'{c}",
+   "link": "https://arxiv.org/abs/2612.51198",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文把五维 SO(4,2) Chern–Simons 引力在三维球面上球对称约化为二维膨胀子理论，分类含 BTZ 型黑洞的真空解与物质源，并发现 Killing 视界处物质应力迹发散及 Polyakov–Liouville 反作用下的双视界结构。",
+   "cn_summary": "五维 Chern–Simons 引力是奇数维引力的重要候选，其把 vielbein 与自旋联络视为独立场，因而天然含挠率；但此前缺少在球对称约化下系统考察挠率自由度、黑洞坍缩与半经典反作用的分析，而这正是判断该理论是否自洽的关键。本文在三维球面上做球对称约化，得到二维膨胀子理论，并指出当二维 contorsion 为零时对称球面上的轴向挠率仍可非零。作者分类了含 Killing 矢量的真空解并识别出含 BTZ 型黑洞的分支，导出零壳连接条件并用于 BTZ 坍缩：普通入射壳改变质量参数但保持轴向挠率平方 θ² 不变，而应力张量的 δ′ 贡献允许入射 contorsion 流改变 θ²。按 contorsion 流分量对含物质解分类并考察标量、旋量、电磁与理想流体源；在轴向挠率非零且 contorsion 流为零的有源分支中，物质应力迹在 Killing 视界处发散，尽管二维度规可光滑延拓。大质量实标量给出膨胀的二维 de Sitter 度规而内球连续坍缩；最后加入 Hartle–Hawking 态共形标量的 Polyakov–Liouville 反作用，不做普朗克常数展开求解约化半经典方程，得到两个 Killing 视界，黎曼标量曲率与量子应力迹均发散，适当参数下度规、膨胀子与 θ² 可连续匹配，但挠率不变量在两视界处无共同有限极限。",
+   "cn_review": "【创新点】明确区分“二维 contorsion 为零”与“球面轴向挠率非零”，并给出零壳连接条件中 δ′ 项允许 θ² 跳变这一具体机制；同时在不做 ħ 展开下求解含 Polyakov–Liouville 反作用的半经典方程，得到双 Killing 视界与挠率不变量的不连续行为。【局限性】全部结论限于球对称约化后的二维膨胀子模型，高维非对称扇区与完整五维稳定性未涉及；应力迹发散与 θ² 无共同极限是约化层面的病态，摘要未说明是否可通过选择其他物质或边界条件消除。【对 Rao 的意义】与 Rao 的 Chern–Simons/宇称破缺引力主线及“联络分支意识”直接相关：它展示了独立联络下挠率在对称球面上“存活”的机制，可作为 NYTG 中不规则联络分支的类比；视界处应力迹发散与挠率不变量不连续，对 P5（动态热流与协变荷通量）和 Q1（静态球对称分支审计）是现成的反例素材。",
+   "learn": "可学到：在独立联络表述中，“约化后的 contorsion 为零”不等于“对称子流形上的挠率分量为零”，这是 Rao 处理 f(Q)/NYTG 联络分支时必须逐分量检查的陷阱。δ′ 型应力贡献改变挠率平方的机制，可与 Rao 在协变荷/辛势边界项中遇到的分布型源对照。Polyakov–Liouville 反作用不做 ħ 展开的求解方式，是半经典视界热力学中值得借用的技术；需警惕其“度规光滑但挠率不变量发散”的结论对热力学第一定律表述的影响。",
+   "topics": "1) 与 Q1 衔接：在标准 NYTG 静态球对称分支中逐分量检查“约化 contorsion 为零但球面挠率非零”是否出现，并审计无毛条件是否被此类分支绕过；第一步是写出球对称 ansatz 下联络各分量的约束方程。2) 与 P5 衔接：把该文“视界处应力迹发散、挠率不变量无共同极限”作为反例，检验 Rao 的动态热流—协变荷通量关系在分布型源下是否仍成立；第一步是计算含 δ′ 源时 Kodama 通量与视界熵变的匹配条件。"
+  },
+  {
+   "id": "2612.50940",
+   "title": "What Does Thermodynamic Geometry Know About the Kerr Horizon?",
+   "cn_title": "热力学几何对 Kerr 视界知道什么？",
+   "authors": "Yen Chin Ong",
+   "link": "https://arxiv.org/abs/2612.50940",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文证明固定视界角速度下 Ruppeiner 标量的熵导数决定 Kerr 视界极点的最小高斯曲率，且 Ruppeiner 标量在 Smarr 全局等距嵌入阈值处取唯一极大值。",
+   "cn_summary": "Ruppeiner 标量曲率的符号长期被用来推断黑洞微观组分的相互作用性质，但渐近平直 Kerr 黑洞的 Ruppeiner 度规为洛伦兹号差，使这一统计解释本身受质疑；同时 Kerr 视界极点的高斯曲率随自旋改变符号，而 Ruppeiner 标量在非极端族中符号不变，二者看似无关。本文证明并非如此：固定视界角速度下，Ruppeiner 标量对熵的导数决定视界的最小高斯曲率（在极点取得）。固定非零角速度时，Ruppeiner 标量在 Smarr 阈值处取唯一极大值，该阈值正是视界能作为旋转曲面全局等距嵌入欧氏三维空间的条件；每个低于极大值的取值对应两个黑洞，其中只有一个允许该嵌入。这两个解交换 Smarr 公式中的分数贡献，且其 Hawking 温度的反半径估计相对误差互为倒数。作者用 Gauss 映射与 Gauss–Bonnet 定理解释嵌入障碍；当欧氏嵌入失败时，温度误差确定双曲嵌入空间最大允许曲率半径与视界面积半径之比。结论是：无论 Ruppeiner 标量曲率是否存在相互作用解释，热力学几何仍编码了黑洞视界的几何信息。",
+   "cn_review": "【创新点】把 Ruppeiner 标量的熵导数与视界极点高斯曲率定量挂钩，并识别出 Smarr 全局等距嵌入阈值恰为 Ruppeiner 标量的唯一极大值；用 Gauss 映射/Gauss–Bonnet 给出嵌入障碍的几何解释，并给出温度误差与双曲嵌入曲率半径比的定量关系。【局限性】分析限于渐近平直 Kerr 族与固定角速度切片，未涉及带电/宇宙学常数或非 Kerr 度规；Ruppeiner 度规洛伦兹号差下的统计解释问题并未解决，只是绕开它建立几何对应。【对 Rao 的意义】与 Rao 的黑洞热力学模块（温度/熵/第一定律、系综）直接相关：Smarr 公式分数贡献的交换与温度误差互为倒数，是检验 Rao 在 f(Q)/NYTG 黑洞中 Smarr 关系与热力学第一定律一致性的现成判据；视界嵌入与 Gauss–Bonnet 方法可迁移到 P2 的 P-V 临界点几何分析。",
+   "learn": "可学到：Smarr 公式中各项分数贡献的交换对应两个不同黑洞解，这是 Rao 在修正引力黑洞中写 Smarr 关系时容易忽略的简并结构；温度的反半径估计误差互为倒数，可作为检验热力学第一定律数值一致性的廉价诊断。需警惕：Ruppeiner 度规在渐近平直 Kerr 中为洛伦兹号差，直接套用“曲率符号=相互作用”的统计解释会出错；Gauss–Bonnet 定理用于视界嵌入的约定（欧氏 vs 双曲嵌入空间）需与 Rao 在 FRW 视界几何中的约定区分。",
+   "topics": "1) 与 P2 衔接：在 f(Q) 宇宙学 P-V 临界点附近构造 Ruppeiner/热力学几何，检验“熵导数—视界曲率”对应是否在非度规联络分支下仍成立；第一步是写出 f(Q) 黑洞/宇宙学视界的 Smarr 关系并识别分数贡献项。2) 与 Q1 衔接：对 NYTG 静态球对称分支计算视界嵌入条件与温度误差比，作为无毛条件审计之外的几何自洽性判据；第一步是求视界二维度规的高斯曲率并检查极点行为。"
+  },
+  {
+   "id": "2612.50824",
+   "title": "Tetrad Gravity with Fermions",
+   "cn_title": "含费米子的标架引力",
+   "authors": "Thomas Thiemann",
+   "link": "https://arxiv.org/abs/2612.50824",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文用 Weyl 费米子与显式正则反对易括号重做 Nelson–Teitelboim 的二阶标架引力正则分析，证明有 Dirac 质量项时局域洛伦兹 boost 生成元成为第二类约束，时间规范成为约束分析的必要部分。",
+   "cn_summary": "Nelson 与 Teitelboim 曾给出二阶表述（自旋联络在拉氏量中）下广义相对论耦合费米子的正则形式，以避免一阶表述中由独立联络产生的微扰不可重整四费米子项；但标准模型是手征的，且此前分析未坚持显式正则括号，使约束分类不够透明。本文做两处修改：直接使用 Weyl 费米子而非 Dirac 费米子，使 Dirac/Majorana 质量项与混合矩阵的讨论更清晰；全程坚持显式正则（反）Poisson 括号，便于把约束分为第一类与第二类。关键结果是：一旦存在费米子 Dirac 质量项，局域洛伦兹规范对称性的 boost 生成元即成为第二类约束，其第二类伙伴约束强制标架第零分量与底层流形类空叶片的未来指向类时单位法向重合。该约束通常称为“时间规范”，但在正则括号下它不再是可选的便利规范条件，而是有 Dirac 质量项时约束分析的必要组成部分。",
+   "cn_review": "【创新点】把 Nelson–Teitelboim 分析改写为 Weyl 费米子 + 显式正则括号的形式，并明确指出 Dirac 质量项使 boost 生成元成为第二类约束、时间规范成为必要约束而非规范选择；这澄清了此前“时间规范只是便利选择”的模糊表述。【局限性】属于对已有二阶正则分析的修正与澄清，未给出新的量子化方案或物理预言；结论依赖 Dirac 质量项存在，无质量或纯 Majorana 情形的约束结构差异摘要未展开。【对 Rao 的意义】与 Rao 的“约束消元、Hamiltonian/Dirac 约束分析、gauge 选择 vs 理论对称性”主线直接相关：它给出“规范条件在正则括号下升级为第二类约束”的明确范例，可迁移到 P1 中 NYTG 不规则联络的约束分类，以及 f(Q) 联络方程依赖的约束审计。",
+   "learn": "可学到：正则括号与非正则括号下约束分类可以不同——同一条件（时间规范）在正则括号下成为第二类约束，这是 Rao 做 Dirac 约束分析时必须先固定括号约定再分类的原因。Weyl 费米子表述使 Dirac/Majorana 质量项与混合矩阵的约束效应更透明，对 P4（Elko 在 FLRW 的约化态）中质量项处理有参考价值。需警惕：二阶表述避免四费米子项的前提是自旋联络由标架解出，若在 NYTG/f(Q) 中保留独立联络，该结论不自动成立。",
+   "topics": "1) 与 P1 衔接：在 NYTG 不规则联络 FRW 中按该文流程用显式正则括号做约束分类，检查联络分支条件是否升级为第二类约束而非规范选择；第一步是写出含标量—张量耦合的标架—联络正则作用量并计算 boost 生成元的括号。2) 与 P4 衔接：把 Weyl 费米子 + 显式正则括号的流程用于 Elko 在 FLRW 的约化态，检查质量项是否改变约束结构；第一步是写出 Elko 质量项在标架正则变量下的形式并计算其与 boost 约束的括号。"
+  },
+  {
+   "id": "2612.50928",
+   "title": "Schwinger's variational principle in affine theory of gravitation",
+   "cn_title": "仿射引力理论中的 Schwinger 变分原理",
+   "authors": "Nikodem Pop{\\l}awski",
+   "link": "https://arxiv.org/abs/2612.50928",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc"
+   ],
+   "score": 7.0,
+   "must_read": false,
+   "one_liner": "该文用仅含仿射联络及其导数的拉氏量（Ricci 张量与挠率对称收缩平方的逆张量 k 缩并）导出等效于含宇宙常数爱因斯坦方程的场方程，并用 Schwinger 变分原理得到度规与挠率的量子对易关系。",
+   "cn_summary": "纯仿射引力试图只用仿射联络构造引力拉氏量，但如何从联络变分得到等效于广义相对论的场方程、以及如何在该框架下定义量子对易关系，此前缺少系统方案。本文取拉氏量密度为 Ricci 张量与张量 k_{μν}=S^ρ_{λμ}S^λ_{ρν}（挠率张量对称收缩平方）之逆的缩并，完全由联络及其导数构成。假设物质场仅通过 k_{μν} 与联络耦合，对总作用量关于仿射联络变分，所得场方程在把度规定义为正比于 k_{μν} 时等效于含非零宇宙常数的爱因斯坦方程。随后对相应引力作用量应用 Schwinger 变分原理，导出该纯仿射理论中度规张量与挠率张量之间的量子对易关系。",
+   "cn_review": "【创新点】给出一个完全由联络及其导数构成、且变分后等效于含宇宙常数爱因斯坦方程的纯仿射拉氏量，并首次在该框架下用 Schwinger 变分原理导出度规—挠率量子对易关系；把度规定义为 k_{μν} 的正比是使场方程闭合的关键步骤。【局限性】物质仅通过 k_{μν} 耦合是强假设，限制了可容纳的物质类型；摘要未说明对易关系的具体形式、是否满足 Jacobi 恒等式或与已知正则量子化一致，也未讨论该拉氏量在度规退化或 k 不可逆时的适用范围。【对 Rao 的意义】与 Rao 的 metric-affine/teleparallel 等价表述主线相关：它提供“度规由挠率平方定义”的极端例子，可作为 f(Q)/NYTG 中联络—度规关系讨论的对照；Schwinger 变分原理导出对易关系的做法，对 P5（动态热流与协变荷通量）中量子化协变荷有方法参考价值。",
+   "learn": "可学到：Schwinger 变分原理（作用量对场变分的期望值给出对易子）是绕过正则约束分析直接得到量子对易关系的工具，可与 Rao 在 P1/P4 中使用的正则括号方法对照，检验二者是否一致。需警惕：该文把度规定义为 k_{μν} 的正比，这与 teleparallel/f(Q) 中“度规独立、联络由非度规性决定”的约定相反，比较时须先统一变量定义；物质仅通过 k_{μν} 耦合的假设在标准模型物质下不成立，不能直接套用。",
+   "topics": "1) 与 P5 衔接：用 Schwinger 变分原理在 NYTG 或 f(Q) 中导出协变荷/通量算符的对易关系，检验其与正则 Dirac 括号结果是否一致；第一步是写出含边界项的协变作用量并对联络/标架变分取期望值。2) 与 Q1 衔接：检验“度规正比于挠率对称收缩平方”的仿射分支在静态球对称下是否给出与 NYTG 标准分支相同的无毛条件；第一步是写出球对称 ansatz 下 k_{μν} 并检查其可逆性与度规退化条件。"
+  }
+ ],
+ "radar": [
+  {
+   "id": "2612.49236",
+   "title": "Scalaron-Higgs Inflation and an Axion-like Mode from Fermion Condensation",
+   "cn_title": "标量子-Higgs 暴胀与来自费米子凝聚的类轴子模式",
+   "authors": "Jinglong Liu, Tucker Manton, Antonino Marciano",
+   "link": "https://arxiv.org/abs/2612.49236",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "score": 6.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文从 Einstein–Cartan–Holst 引力出发，通过积分掉挠率诱导四费米子凝聚，动态生成 Higgs 型标量并实现标量子-Higgs 暴胀。",
+   "cn_summary": "标量子-Higgs 暴胀是已被充分研究的方案：$R^2$ 项与非最小标量-曲率耦合在曲时空单圈量子修正中都会自然出现，但 Higgs 型标量通常被当作基本场引入，其动力学起源缺乏解释。该文试图回答：能否让 Higgs 型标量作为复合态从引力自身的费米子凝聚中动态产生，从而把暴胀与引力几何的量子效应联系起来。\n作者从 Einstein–Cartan–Holst 引力出发，积分掉非传播挠率得到四费米子相互作用，在选定的吸引道中支持凝聚，用复能隙场 $A\\equiv\\rho e^{i\\gamma^5\\theta}$ 描述，使与共形模耦合的有效曲率变为 $R_{\\rm eff}=R-\\rho^2/(2\\lambda M_{\\rm Pl}^2)$。在受限的局域匹配拟设 $f(R_{\\rm eff})=R_{\\rm eff}+R_{\\rm eff}^2/(6M^2)$ 下，径向凝聚获得非最小曲率耦合与四次相互作用；从 Jordan 框架变换到 Einstein 框架后得到标量子-Higgs 型暴胀作用，而相位 $\\theta$ 作为类轴子模式出现。摘要在此处截断，未给出暴胀观测量或轴子质量的具体数值。",
+   "cn_review": "【创新点】把标量子-Higgs 暴胀中的 Higgs 场替换为挠率诱导费米子凝聚的径向模，并用复能隙场 $A=\\rho e^{i\\gamma^5\\theta}$ 同时给出径向暴胀子与手征相位轴子，这一复合实现与通常把 Higgs 视为基本场的处理不同。\n【局限性】关键步骤依赖受限的局域匹配拟设 $f(R_{\\rm eff})=R_{\\rm eff}+R_{\\rm eff}^2/(6M^2)$，且凝聚道的选择与四费米子耦合强度需额外假定；摘要未给出暴胀参数、轴子质量或与 CMB 约束的对比，也未讨论相位 $\\theta$ 的稳定性与衰变。\n【对 Rao 的意义】与 Rao 的 Elko/特殊旋量线（P4）及宇称破缺引力线相关：$\\gamma^5$ 相位进入能隙场，是手征分配与宇称破缺的又一实现路径；Einstein–Cartan–Holst 积分掉挠率得到四费米子项的方法可迁移到 NYTG 联络分支的讨论中。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.50147",
+   "title": "Integrable Horndeski Cosmological Models: Past-Incompleteness of General Bounce Solutions",
+   "cn_title": "可积 Horndeski 宇宙学模型：一般反弹解的过去不完备性",
+   "authors": "Maxim Kotenko, Sergey Yu. Vernov",
+   "link": "https://arxiv.org/abs/2612.50147",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 5.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "标量-张量",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文构造一类可积 Horndeski 宇宙学模型，并证明 Ageeva–Petrov–Rubakov 反弹模型的一般解除已知幂律吸引子外不存在过去完备的非奇异解。",
+   "cn_summary": "反弹宇宙学中，一个精确的幂律吸引子解若在过去完备，常被当作整个模型无奇点的证据；但吸引子只是相空间中的一条轨道，一般解是否也过去完备并不显然。该文正是要检验这一推断是否成立，并给出可精确求解的模型类以便做此检验。\n作者从尺度协变性要求出发，构造含三个任意函数的非最小耦合标量场 Horndeski 拉氏量，在空间平坦 Friedmann 宇宙中演化方程可精确求解；通过度规共形变换给出对偶于 $k$-/$G$-暴胀或幂律暴胀的可积 Einstein 框架模型。Ageeva–Petrov–Rubakov 反弹模型早期收缩阶段的拉氏量属于此类，作者显式构造其一般解，证明除已知幂律精确吸引子外不存在过去完备的非奇异解，从而说明特定吸引子的过去完备性不保证一般解的过去完备性。",
+   "cn_review": "【创新点】给出含三个任意函数的可积 Horndeski 模型类并显式求出一般解，用具体反例证明“吸引子过去完备 $\\Rightarrow$ 一般解过去完备”不成立，这一结论对反弹模型的奇点论证有直接约束力。\n【局限性】分析限于空间平坦 Friedmann 背景，未涉及扰动与各向异性；可积性来自尺度协变这一强限制，结论能否推广到一般 Horndeski 或非平坦联络分支未讨论。\n【对 Rao 的意义】与 Rao 的 SVT 分解、约束消元及联络分支（平/开/闭 FRW）研究线相关：该文示范了“精确解 + 一般解相空间”的检验范式，可借用于 P2 中 f(Q) 宇宙学解的稳定性与允许性判断，也提醒在讨论反弹/无奇点解时区分吸引子与一般解。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.50261",
+   "title": "Static gravitational potential in scalar-tensor theory to twelfth order in Newton's constant",
+   "cn_title": "标量-张量理论中到牛顿常数十二阶的静态引力势",
+   "authors": "Gabriel Luz Almeida, Zhengwen Liu, Xing-Bo Yuan",
+   "link": "https://arxiv.org/abs/2612.50261",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "score": 4.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "标量-张量"
+   ],
+   "one_liner": "该文用隐藏 $O(2)$ 对称性把标量交换分解为链，算出 GR 未定的 22 个系数，并给出到牛顿常数十二阶的精确静态两体势。",
+   "cn_summary": "无质量标量-张量引力中，紧致天体的内部结构会影响其静态相互作用，并在引力波信号中留下印记；但两体势的高阶后牛顿展开中，广义相对论无法确定的系数随阶数迅速增多，此前缺少系统计算方法。该问题值得做，因为引力波观测对这类标量荷效应敏感。\n作者利用隐藏 $O(2)$ 对称性把标量交换分解为链，计算了广义相对论未定的 22 个系数，再经 Legendre 变换得到对任意场依赖质量都成立的、到牛顿常数十二阶的精确静态两体势。结果显示其中 9 个系数为零，因此当自洽电荷矢量正交时，标量排斥与引力在十二阶内精确平衡。",
+   "cn_review": "【创新点】用隐藏 $O(2)$ 对称性的链分解把高阶标量交换系统化，给出到 $G^{12}$ 的精确两体势与 22 个系数，并发现 9 个系数为零、正交电荷矢量下排斥与引力平衡，这是此前未见的精确结果。\n【局限性】限于无质量标量-张量、静态两体、场依赖质量的情形，未涉及动力学标量或辐射场；摘要未说明该势如何映射到具体引力波波形或 PPN 参数。\n【对 Rao 的意义】与 Rao 的标量-张量/mimetic 线及引力波双折射的振幅约束相关：链分解与 Legendre 变换是处理高阶标量交换的可借工具，正交电荷矢量下平衡的条件可用于检验标量荷模型的静态极限。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.51138",
+   "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+   "cn_title": "拓扑引力子质量产生与 Chern–Simons 引力子散射振幅",
+   "authors": "Hong-Xu Liu, Zi-Xuan Yi, Hong-Jian He",
+   "link": "https://arxiv.org/abs/2612.51138",
+   "source": "hep-th",
+   "categories": [
+    "hep-th",
+    "cond-mat.str-el",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "score": 4.0,
+   "relation": "same-family",
+   "relation_label": "近邻",
+   "radar_fields": [
+    "宇称破缺引力"
+   ],
+   "one_liner": "该文在 3d 拓扑大质量引力中建立拓扑引力子等价定理，证明 $N\\ge4$ 点 Chern–Simons 引力子振幅存在显著高能抵消。",
+   "cn_summary": "3d 拓扑大质量引力（TMG）通过 Chern–Simons 项给引力子质量，但其质量产生机制与高能散射行为长期缺少统一理解；若 $N$ 点振幅在高能不抵消，理论将出现不良紫外行为。该文旨在从等价定理角度给出一般性证明。\n作者在 Weyl 变换变量中引入在幺正规范解耦的补偿（非物理）膨胀子场，建立拓扑引力子等价定理（TGRET），并完成 WTMG 的 BRST 量子化，首次证明该定理到所有圈阶成立。TGRET 把每个 $N$ 点引力子振幅在高能极限下与膨胀子振幅联系起来；据此证明 $N\\ge4$ 的 Chern–Simons 引力子振幅存在显著高能抵消，四点与五点树级振幅分别从 $E^{12}\\to E^1$ 等大幅压低，保证良好紫外行为。",
+   "cn_review": "【创新点】首次把 TGRET 证明到所有圈阶，并借此一般性证明 $N\\ge4$ 的 Chern–Simons 引力子振幅高能抵消（四点 $E^{12}\\to E^1$），把质量产生机制与紫外行为联系起来。\n【局限性】结果限于 3d TMG 这一特殊维数与拓扑质量项，Weyl 变换与补偿膨胀子解耦依赖幺正规范；摘要未讨论 4d Chern–Simons 引力或宇称破缺引力波双折射的可迁移性。\n【对 Rao 的意义】与 Rao 的 Chern–Simons 对比、宇称破缺引力线相关：BRST 量子化与补偿场解耦是处理宇称奇算符与规范冗余的可借工具，高能抵消结论可作为评估 4d 宇称破缺引力紫外行为的参照。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.49880",
+   "title": "Modified gravity as a dissipative formulation of general relativity",
+   "cn_title": "作为广义相对论耗散表述的修正引力",
+   "authors": "David S. Pereira",
+   "link": "https://arxiv.org/abs/2612.49880",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "score": 5.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "标量-张量",
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "该文表明把 Hamilton 变分原理换成 Herglotz 原理、保持 Einstein 作用不变，即可导出 Brans–Dicke、Horndeski、标量-Gauss–Bonnet 与动力学 Chern–Simons 等一大类修正引力。",
+   "cn_summary": "修正引力通常通过修改作用量引入新场或高阶项，但许多理论在 GR 中彼此等价的表述（差边界项）在修改后变得不等价，这一现象缺少统一解释。该文提出：保持完整 Einstein 作用不变，只把 Hamilton 原理换成带耗散的 Herglotz 原理，是否足以生成这些修正项。\n作者证明对线性 Herglotz 律（积分因子 $\\psi$），Hamilton 表述中的边界项（流 $V^\\mu$）生成体相互作用 $-V^\\mu\\partial_\\mu\\psi$，使 GR 中等价的表述变得不等价，且控制耗散的场本身可成为动力学场；单一引力 Herglotz 律即可恢复 Brans–Dicke 引力。进一步提出不同贡献服从不同 Herglotz 律、加权通量之和驻定的推广，把耗散限制在边界项上即可生成 Horndeski 与 DHOST 的正则导数扇区、标量-Gauss–Bonnet 及动力学 Chern–Simons 引力；对标量梯度线性的流给出秩条件。",
+   "cn_review": "【创新点】把一大类修正引力统一为 GR 的 Herglotz 耗散表述，指出 GR 中等价表述在耗散下变得不等价，并说明边界项流如何生成 Horndeski/DHOST 正则扇区与标量-Gauss–Bonnet、动力学 Chern–Simons 项。\n【局限性】属现象学类，方法新意有限：构造性框架，未给出具体宇宙学解、稳定性或观测约束；Herglotz 律的物理来源与耗散是否对应真实非平衡过程未讨论，摘要中秩条件的具体内容被截断。\n【对 Rao 的意义】与 Rao 的引力热力学非平衡扩展（Eling–Guedens–Jacobson）及边界项/协变荷歧义线相关：Herglotz 耗散与边界项流的处理可对照 Jacobson 非平衡纲领中熵产生项的引入方式，也可用于讨论 P5 动态热流与协变荷通量的关系。",
+   "action": "暂无"
+  },
+  {
+   "id": "2612.51176",
+   "title": "de Sitter holography from a complex conjugate pair of CFTs",
+   "cn_title": "由一对复共轭 CFT 构造 de Sitter 全息",
+   "authors": "Zixia Wei",
+   "link": "https://arxiv.org/abs/2612.51176",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "score": 5.0,
+   "relation": "field",
+   "relation_label": "风向",
+   "radar_fields": [
+    "修正引力宇宙学一般项"
+   ],
+   "one_liner": "作者用一对复共轭非幺正 CFT 构造具有标准量子力学解释的 dS 全息，并给出慢滚暴胀 e 折数 $N\\simeq 2\\pi/|\\mathrm{Im}\\,\\Delta|$ 的对应关系。",
+   "cn_summary": "dS 全息的核心困难在于：dS 等距群没有正定的哈密顿量，静态片上的希尔伯特空间难以定义，因此如何给 dS 一个标准量子力学解释长期悬而未决。已有尝试多依赖复鞍点、复标量场或非幺正 CFT，但往往缺少清晰的希尔伯特空间构造，也说不清暴胀宇宙如何嵌入其中。\n\n本文指出，一个幺正 CFT 若在欧氏时间反射两侧取复共轭的相关耦合，就能制备出标准量子态，而其红外由一对复共轭非幺正 CFT 描述。全息上，这对 CFT 对偶于标量势的复共轭临界点，几何接近 dS。作者研究连接这对 CFT 的二维界面 CFT，发现在两临界点接近碰撞时，它对应一个慢滚暴胀宇宙，e 折数为 $N\\simeq 2\\pi/|\\mathrm{Im}\\,\\Delta|$，其中 $\\Delta$ 是对偶标量算符的维数；并构造连接该对的复虫洞，提出把所得宇宙嵌入一般量子力学系统希尔伯特空间的方式。该对 CFT 位于复渐近无穷而非未来无穷，碰撞极限解释了 dS 的退化情形。",
+   "cn_review": "【创新点】把“幺正 CFT 取复共轭耦合制备标准量子态、红外由复共轭非幺正 CFT 对描述”作为出发点，给出 dS 全息的量子力学解释；并用界面 CFT 的碰撞极限定量导出慢滚暴胀 e 折数 $N\\simeq 2\\pi/|\\mathrm{Im}\\,\\Delta|$，同时构造复虫洞与希尔伯特空间嵌入方案。\n\n【局限性】摘要未给出具体 CFT 或标量势模型，也未讨论该构造在一般维数、非微扰层面是否成立；$N$ 的公式依赖两临界点接近碰撞的极限，适用范围受限，且复虫洞的稳定性与可解析性未在摘要中体现。\n\n【对 Rao 的意义】属 hep-th 入口的 dS 全息与暴胀宇宙学交叉，与 Rao 的量子信息—引力线（Page 曲线/islands/广义熵）及暴胀微扰方向相邻，可关注其“复共轭 CFT 对 + 界面 CFT”的构造思路；本文非修正引力宇宙学，属同领域参考。",
+   "action": "暂无"
+  }
+ ],
+ "radar_note": null,
+ "keyword": [
+  {
+   "id": "2612.49243",
+   "title": "Orbital Dynamics and Thermal Disk Emission in a Parity-Violating Conformal Kerr Spacetime",
+   "cn_title": "宇称破缺共形 Kerr 时空中的轨道动力学与热吸积盘辐射",
+   "authors": "Mohammad Hassani, Sara Saghafi, Kourosh Nozari",
+   "link": "https://arxiv.org/abs/2612.49243",
+   "source": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "matched_keywords": [
+    "宇称破缺"
+   ],
+   "one_liner": "在宇称破缺共形 Kerr 时空中求解离赤道圆轨道与热吸积盘谱，发现耦合符号只镜像轨道面、不改变频率与热辐射。",
+   "cn_summary": "宇称破缺引力（如 Chern–Simons 型）在 Kerr 背景上会引入 Pontryagin 不变量驱动的形变，但此前多数工作只做赤道面或弱场近似，缺少对离赤道圆轨道、子午稳定性与吸积盘热谱的系统诊断。本文在共形 Kerr 解中保留 Pontryagin 不变量的完整位置依赖，用无量纲耦合 $\\varepsilon=\\alpha/(M\\Lambda)^4$ 参数化形变，检验旋转诊断量、圆类时测地线与热盘辐射。\n结果：ZAMO 角速度与 ZAMO 回转半径在固定坐标下仍严格为 Kerr 形式，而局域静止观测者的 Lense–Thirring 进动按共形因子的平方根反比缩放；作者同时求解径向与极向平衡构造离赤道圆轨道并给出耦合的子午稳定性，发现 $\\varepsilon$ 反号产生关于赤道镜像的轨道面，但在对称发射假设下轨道频率与局域热谱不变。对 $a/M=0.7$，$\\varepsilon$ 从 0 增至 0.5 使内稳定边界由 $r_{\\rm ISCO}/M\\simeq3.393128$ 向外移动（摘要在此截断）。",
+   "cn_review": "【创新点】首次在保留 Pontryagin 不变量完整位置依赖的共形 Kerr 中同时求解离赤道圆轨道与子午稳定性，并指出 $\\varepsilon$ 符号仅镜像轨道面、不改变频率与热谱这一对称性结论，比只做赤道面 ISCO 的既有分析更完整。\n【局限性】摘要未给出热谱的具体观测量（如谱线轮廓、连续谱拟合）与观测约束，且结论依赖“对称发射假设”；共形因子与 $\\varepsilon$ 的选取是否对应自洽的宇称破缺作用量也未在摘要中说明。\n【对 Rao 的意义】属宇称破缺引力（Chern–Simons/Pontryagin 型）的现象学类工作，方法新意有限，但离赤道轨道与子午稳定性的求解框架可作你宇称破缺引力线（双折射、手征 GW）之外的强场补充参考；与 P1–P5 无直接接口。"
+  },
+  {
+   "id": "2612.49392",
+   "title": "The (Kaluza-Klein, super) form-factor / periodic Wilson-loop duality",
+   "cn_title": "Kaluza–Klein（超）形状因子与周期 Wilson 环的对偶",
+   "authors": "Yichao Tang",
+   "link": "https://arxiv.org/abs/2612.49392",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "在平面 $\\mathcal N=4$ SYM 中提出与 KK 半 BPS 算符手征超形状因子对偶的规范不变周期 Wilson 环定义，并在弱耦合与强耦合两端证明该对偶。",
+   "cn_summary": "形状因子/Wilson 环对偶是平面 $\\mathcal N=4$ SYM 中联系散射振幅与关联函数的核心工具，但此前主要针对无质量算符；把时空紧化为 $\\mathbb R^{1,2}\\times S^1$ 后，Kaluza–Klein 塔的出现使对偶的规范不变定义与强耦合对应都未建立。\n作者提出：KK 半 BPS 算符的手征超形状因子对偶于紧化时空上绕行一次的周期 Wilson 环对某一平坦联络 holonomy 与复标量背景的线性响应。弱耦合端在 Lorentz 调和手征超空间中于被积函数层面证明该对偶；强耦合端用玻色与费米 T-对偶把该真空形变映射到由半 BPS 多重态手征顶分量源出的轴子–伸缩子模，从而给出对偶的强耦合表述。",
+   "cn_review": "【创新点】把形状因子/Wilson 环对偶推广到紧化时空的 KK 算符，并给出规范不变的周期 Wilson 环定义；强耦合端用玻色/费米 T-对偶将真空形变对应到轴子–伸缩子模，是此前无质量情形所没有的。\n【局限性】仅限平面极限与半 BPS 算符，弱耦合证明停留在被积函数层面而非积分后；强耦合端只给出映射关系，未做具体算符或振幅的定量检验。\n【对 Rao 的意义】属纯振幅/对偶形式技术，按画像属降权类；仅在你关注 Kaluza–Klein 降维与高维统一（雷达层“高维统一”标签）时作为背景了解，与引力热力学主线无接口。"
+  },
+  {
+   "id": "2612.51105",
+   "title": "Krylov-Complexity in Top-Down Holographic $\\mathcal{M}$-theory inspired-QCD",
+   "cn_title": "自顶向下全息 $\\mathcal M$-理论启发 QCD 中的 Krylov 复杂度",
+   "authors": "Shivam Singh Kushwah",
+   "link": "https://arxiv.org/abs/2612.51105",
+   "source": "hep-th",
+   "categories": [
+    "hep-th"
+   ],
+   "matched_keywords": [
+    "Kaluza-Klein"
+   ],
+   "one_liner": "在含 $\\mathcal O(R^4)$ 修正的 M-理论全息 QCD 对偶中计算 Krylov 复杂度：$T>T_c$ 时先二次后指数增长（$\\lambda_K=2\\pi T$），$T<T_c$ 时周期振荡且周期由 KK 标度决定。",
+   "cn_summary": "Krylov 复杂度是刻画量子混沌与热化的新诊断量，近期 Caputa 等提出在全息对偶中由体粒子径向动量读出复杂度；但已有计算多基于共形或简化背景，缺少对 UV 完备、IR 禁闭且含高阶修正的自顶向下模型（如 M-理论提升的类 QCD 理论）的检验。\n作者在该 M-理论提升背景（含 $\\mathcal O(R^4)$ 修正）中释放静止大质量粒子并读取其径向动量。$T>T_c$ 时粒子落向黑洞视界但永不到达，复杂度先二次增长后指数增长，指数 $\\lambda_K=2\\pi T$ 由表面引力决定；$T<T_c$ 时几何平滑封顶，粒子有限时间到达尖端并反弹，复杂度有界振荡。在 $N$ 领头阶证明运动周期，给出椭圆型积分形式的精确周期与 Jacobi 椭圆函数轨迹，频率由 Kaluza–Klein 标度设定并依赖释放点；非共形修正降低增长率（摘要在此截断）。",
+   "cn_review": "【创新点】首次在含 $\\mathcal O(R^4)$ 修正的自顶向下 M-理论全息 QCD 背景中给出 Krylov 复杂度的领头阶解析结果：精确周期（椭圆积分）、Jacobi 椭圆函数轨迹，以及非共形修正对增长率的压低。\n【局限性】复杂度由体粒子径向动量读出属特定全息处方，与边界场论复杂度的对应未独立验证；结果限于大 $N$ 领头阶与探针粒子近似，未讨论 $\\mathcal O(R^4)$ 修正的符号依赖。\n【对 Rao 的意义】属全息纠缠/复杂度方向（画像 hep-th 入口中的全息纠缠类），与你 P1 的纠缠熵/协方差方法无直接接口，但“几何封顶→有界振荡、视界→指数增长”的判据可作为热化与视界热力学讨论的类比参考。"
+  }
+ ]
+}
